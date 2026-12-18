@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mentoria Educacional Promover | ENEM</title>
+<meta name="description" content="Ciclo de estudos individual para o ENEM da Mentoria Educacional Promover.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261218f">
+<script>
+  /* Se algum arquivo falhar, mostra um aviso no lugar do "Carregando…" */
+  window.__erroSite = function (msg) {
+    var el = document.getElementById('app');
+    if (!el || window.APP_OK) return;
+    el.innerHTML = '<div style="max-width:520px;margin:60px auto;padding:22px;border:2px solid #1D2A44;border-radius:16px;background:#fff;font-family:system-ui,sans-serif">' +
+      '<h2 style="margin:0 0 8px">O site não carregou direito</h2>' +
+      '<p>Feche e abra a página de novo. Se continuar, mande um print desta tela para o professor.</p>' +
+      '<p style="font-family:monospace;font-size:12px;color:#4A5672;word-break:break-word">' + String(msg || '').replace(/</g, '&lt;') + '</p></div>';
+  };
+  window.addEventListener('error', function (e) { window.__erroSite((e.message || 'erro') + (e.filename ? ' · ' + e.filename.split('/').pop() : '')); });
+  setTimeout(function () { if (!window.APP_OK) window.__erroSite('tempo esgotado ao iniciar'); }, 8000);
+</script>
+</head>
+<body>
+<div id="app"><div class="vazio">Carregando…</div></div>
+<script src="js/mapa.js?v=20261218f"></script>
+<script src="js/motor.js?v=20261218f"></script>
+<script src="js/ui.js?v=20261218f"></script>
+<script src="js/onboarding.js?v=20261218f"></script>
+<script src="js/painel.js?v=20261218f"></script>
+<script src="js/missao.js?v=20261218f"></script>
+<script src="js/app.js?v=20261218f"></script>
+</body>
+</html>
