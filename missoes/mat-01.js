@@ -160,6 +160,13 @@ window.MISSOES['mat-01'] = {
       alternativas: { A: '4,68', B: '6,30', C: '9,30', D: '10,50', E: '10,65' },
       correta: 'B',
       comentario: 'Com a = azul e v = vermelho: a − v = v + 0,05, então a = 2v + 0,05. As cartelas dão 18a + 9v = 32,40. Substituindo: 45v + 0,90 = 32,40, logo v = 0,70. A cartela tem 9 tíquetes: 9 × 0,70 = R$ 6,30.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Uma estação de tratamento precisa filtrar completamente a água de um reservatório de 2,4 × 10<sup>3</sup> m³ para remover microplásticos. Análises indicaram uma concentração média de 2,5 × 10<sup>4</sup> partículas por litro de água, com massa média de 6 × 10<sup>−2</sup> µg por partícula (1 m³ = 10<sup>3</sup> L e 1 µg = 10<sup>−6</sup> g). Cada cartucho filtrante suporta reter, no máximo, 0,5 kg de microplásticos antes da troca.</p><p>A quantidade mínima de cartuchos filtrantes necessária para filtrar todo o reservatório é</p>',
+      alternativas: { A: '1.', B: '7.', C: '8.', D: '72.', E: '80.' },
+      correta: 'C',
+      comentario: 'Converta tudo antes: V = 2,4 × 10³ × 10³ = 2,4 × 10⁶ L. Total de partículas: (2,4 × 10⁶) × (2,5 × 10⁴) = 6,0 × 10¹⁰. Massa por partícula: 6 × 10⁻² × 10⁻⁶ = 6 × 10⁻⁸ g. Massa total: (6,0 × 10¹⁰) × (6 × 10⁻⁸) = 36 × 10² g = 3 600 g = 3,6 kg. Cartuchos: 3,6 ÷ 0,5 = 7,2; como 7 cartuchos retêm só 3,5 kg, são necessários no mínimo 8. A alternativa B arredonda 7,2 para baixo e a A esquece de converter m³ para litros.'
     }
   ]
 };

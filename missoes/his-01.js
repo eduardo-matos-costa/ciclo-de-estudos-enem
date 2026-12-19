@@ -141,6 +141,13 @@ window.MISSOES['his-01'] = {
       alternativas: { A: 'estabelecer as normativas ideológicas aos periódicos.', B: 'propagar as diretrizes administrativas às capitanias.', C: 'divulgar as conquistas às metrópoles europeias.', D: 'integrar as regiões territoriais ao poder central.', E: 'difundir as publicações às elites lusitanas.' },
       correta: 'D',
       comentario: 'Com a corte no Rio, era preciso governar um império a partir da América. Imprimir e fazer circular atos e notícias ligava as regiões ao novo centro de poder.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Em 5 de janeiro de 1785, a rainha D. Maria I assinou um alvará determinando a extinção de todas as fábricas e manufaturas de ouro, prata, sedas, algodão, linho e lã existentes no Estado do Brasil, mantendo apenas a produção de panos grossos de algodão destinados ao vestuário de escravizados e ao enfardamento de mercadorias. O documento justificava a medida afirmando que a expansão das oficinas retirava braços da lavoura e da mineração e prejudicava o comércio do reino.</p><p>No contexto do Antigo Sistema Colonial, a medida adotada pela Coroa portuguesa visava</p>',
+      alternativas: { A: 'incentivar a diversificação industrial nas regiões mineradoras.', B: 'eliminar o trabalho compulsório nas lavouras de exportação.', C: 'preservar o exclusivo comercial favorável aos interesses metropolitanos.', D: 'assegurar a autonomia fiscal das câmaras municipais coloniais.', E: 'ampliar a concorrência entre mercadores de diferentes impérios.' },
+      correta: 'C',
+      comentario: 'O Alvará de 1785 traduz a lógica do pacto colonial (exclusivo metropolitano): impedir que a colônia produzisse manufaturas concorrentes, mantendo-a como fornecedora de gêneros primários e mercado cativo da metrópole. As alternativas A e E vão no sentido oposto ao mercantilismo.'
     }
   ]
 };

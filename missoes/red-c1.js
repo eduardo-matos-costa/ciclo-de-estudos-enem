@@ -184,6 +184,18 @@ window.MISSOES['red-c1'] = {
       },
       correta: 'A',
       comentario: '"Porque o investimento se concentra nas capitais" não se sustenta sozinha: é a causa da frase anterior. O ponto final corta o período ao meio (truncamento). Corrigindo: "…salas de cinema, porque o investimento se concentra nas capitais." O "têm" com acento está correto (plural de "ter").'
+    },
+    {
+      ano: 'Diagnóstico · concordância verbal',
+      enunciado: '<p>Identifique o desvio de norma culta no trecho abaixo:</p><blockquote>Ainda que hajam campanhas educativas nos meios de comunicação, falta investimentos contínuos para ampliar o atendimento nas unidades básicas de saúde.</blockquote>',
+      alternativas: {
+        A: 'Uso inadequado da locução "Ainda que" no início do período.',
+        B: 'Falta de crase em "nos meios de comunicação".',
+        C: 'Desvio de concordância apenas em "falta investimentos", pois "hajam" está correto.',
+        D: 'Dois desvios de concordância: "haja" (verbo impessoal) e "faltam investimentos" (sujeito plural posposto).'
+      },
+      correta: 'D',
+      comentario: 'O verbo "haver" no sentido de "existir" é impessoal e permanece no singular ("Ainda que haja campanhas"). Já em "faltam investimentos contínuos", o sujeito posposto ("investimentos contínuos") está no plural e exige o verbo no plural. "Ainda que" está correto (concessão) e "nos" (em + os) não admite crase.'
     }
   ]
 };

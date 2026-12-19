@@ -143,6 +143,13 @@ window.MISSOES['his-02'] = {
       alternativas: { A: 'valorizar um sentimento burguês.', B: 'afirmar uma identidade coletiva.', C: 'edificar uma memória nacional.', D: 'criar uma comunidade cívica.', E: 'definir uma tradição popular.' },
       correta: 'B',
       comentario: 'A festa servia para dar "unidade política e cultural" à classe operária, ou seja, construir uma identidade de grupo. Não é nacional (C) nem espontânea (E): o texto diz que foi um ato deliberado.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Ao longo do Estado Novo (1937–1945), a legislação trabalhista consolidou direitos há muito reivindicados pelo operariado urbano, como a jornada de oito horas, as férias remuneradas e o salário mínimo. No mesmo movimento, porém, o governo estabeleceu a unicidade sindical, condicionou o funcionamento dos sindicatos ao reconhecimento do Ministério do Trabalho, criou o imposto sindical obrigatório e declarou a greve recurso antissocial, nocivo ao trabalho e ao capital.</p><p>No projeto político varguista, o arranjo jurídico descrito tinha como efeito articular a ampliação de direitos sociais ao(à)</p>',
+      alternativas: { A: 'fortalecimento da autonomia política das associações operárias.', B: 'substituição do trabalho urbano pela economia agroexportadora.', C: 'democratização do acesso ao Poder Legislativo federal.', D: 'desregulamentação das relações contratuais entre patrões e empregados.', E: 'enquadramento institucional da representação dos trabalhadores.' },
+      correta: 'E',
+      comentario: 'O trabalhismo do Estado Novo combinou concessão de direitos com controle corporativista: os sindicatos perderam autonomia (o que elimina A) e passaram a operar sob tutela do Estado. O Congresso estava fechado (eliminando C) e as relações de trabalho foram fortemente reguladas (eliminando D).'
     }
   ]
 };

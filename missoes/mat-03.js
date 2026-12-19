@@ -157,6 +157,13 @@ window.MISSOES['mat-03'] = {
       },
       correta: 'E',
       comentario: 'Equipe sem cargo é combinação. Casos: 3 cardio + 2 neuro, 4 + 1, 5 + 0. Dentro de cada caso multiplica, entre os casos soma. A alternativa D troca as somas pelas multiplicações; a B considera só o primeiro caso.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Uma fábrica produz sensores eletrônicos em três linhas de montagem (A, B e C). O quadro resume a participação de cada linha na produção diária total e o percentual de sensores defeituosos registrados em cada uma:</p><table class="q-tab"><tr><th>Linha</th><th>Participação na produção</th><th>Taxa de defeito</th></tr><tr><td>A</td><td>50%</td><td>2%</td></tr><tr><td>B</td><td>30%</td><td>5%</td></tr><tr><td>C</td><td>20%</td><td>10%</td></tr></table><p>Ao final do dia, um sensor escolhido ao acaso dentre toda a produção foi reprovado no teste por apresentar defeito.</p><p>A probabilidade de esse sensor ter sido produzido na linha C é</p>',
+      alternativas: { A: '1/50.', B: '1/10.', C: '1/5.', D: '4/9.', E: '10/17.' },
+      correta: 'D',
+      comentario: 'Suponha 1 000 sensores produzidos: a linha A faz 500 (com 2% = 10 defeituosos), a B faz 300 (com 5% = 15 defeituosos) e a C faz 200 (com 10% = 20 defeituosos). Ao todo são 10 + 15 + 20 = 45 defeituosos, dos quais 20 vieram da linha C: 20/45 = 4/9. A alternativa A (1/50 = 20/1 000) esquece de restringir o total aos defeituosos, e a E (10/17) soma as taxas ignorando o tamanho de cada linha.'
     }
   ]
 };

@@ -152,6 +152,13 @@ window.MISSOES['geo-01'] = {
       alternativas: { A: '1 : 12 500.', B: '1 : 125 000.', C: '1 : 1 250 000.', D: '1 : 12 500 000.', E: '1 : 125 000 000.' },
       correta: 'E',
       comentario: '2 500 km = 250 000 000 cm. Escala = 2 ÷ 250 000 000 = 1 ÷ 125 000 000. Errar um zero na conversão de km para cm leva às outras alternativas.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p><b>Comparação entre duas projeções cartográficas cilíndricas</b></p><table class="q-tab"><tr><th>Projeção</th><th>Propriedade preservada</th><th>Principal distorção</th><th>Exemplo de efeito visual</th></tr><tr><td>Mercator (1569)</td><td>Ângulos e formas locais (conforme)</td><td>Exagera áreas em latitudes médias e altas</td><td>Groenlândia (2,16 milhões km²) parece do tamanho da África (30,3 milhões km²)</td></tr><tr><td>Gall-Peters (1973)</td><td>Proporção real das áreas (equivalente)</td><td>Alonga formas no sentido norte-sul perto do Equador</td><td>Destaca a real extensão da África, da América do Sul e do sul da Ásia</td></tr></table><p>A comparação entre as duas projeções evidenciada no quadro indica que a escolha de uma representação cartográfica envolve</p>',
+      alternativas: { A: 'eliminação completa das deformações ao passar da esfera para o plano.', B: 'adoção de um critério estritamente neutro e livre de intenções políticas.', C: 'seleção de propriedades geométricas compatíveis com finalidades técnicas ou ideológicas.', D: 'substituição das coordenadas geográficas por medidas arbitrárias de altitude.', E: 'ampliação simultânea da fidelidade de áreas, distâncias e ângulos no planisfério.' },
+      correta: 'C',
+      comentario: 'Nenhuma projeção consegue representar uma superfície esférica em um plano sem distorcer alguma propriedade (o que elimina A e E). Mercator prioriza ângulos para a navegação, mas amplia visualmente o Hemisfério Norte; Peters prioriza áreas proporcionais para evidenciar o Sul Global — logo, escolher a projeção nunca é neutro (eliminando B).'
     }
   ]
 };

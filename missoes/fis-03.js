@@ -1,5 +1,5 @@
 /* Missão · Física 03 · Ondas e óptica
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas). */
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto, tabela ou gráfico por dados). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['fis-03'] = {
   id: 'fis-03',
@@ -152,10 +152,33 @@ window.MISSOES['fis-03'] = {
     },
     {
       ano: 'ENEM 2024',
-      enunciado: '<p><b>Mirascópio 3D: produtor de ilusão instantânea</b></p><p>O equipamento é composto por dois espelhos côncavos E₁ e E₂, apoiados um sobre o outro por suas bordas, de tal forma que o vértice de E₁ coincide com o foco de E₂ e vice-versa. Na abertura circular de E₂, é formada uma imagem tridimensional de um objeto posicionado sobre o vértice de E₁. Essa imagem é formada a partir dos raios procedentes do objeto, refletidos por E₂ e E₁, respectivamente. Os observadores julgam visualizar o objeto quando estão, de fato, visualizando sua imagem. O efeito só é possível porque as superfícies de ambos os espelhos são de extrema qualidade.</p><p>No esquema em corte, cada espelho tem 3,8 cm de profundidade, a abertura de E₂ tem 5 cm de diâmetro e o equipamento tem 23 cm de largura.</p><p>A natureza da imagem formada e a distância vertical entre cada ponto objeto e seu correspondente ponto imagem são</p><p class="q-fonte">A figura original foi substituída pela descrição das medidas.</p>',
+      enunciado: '<p><b>Mirascópio 3D: produtor de ilusão instantânea</b></p><p>O equipamento é composto por dois espelhos côncavos E₁ e E₂, apoiados um sobre o outro por suas bordas, de tal forma que o vértice de E₁ coincide com o foco de E₂ e vice-versa. Na abertura circular de E₂, é formada uma imagem tridimensional de um objeto posicionado sobre o vértice de E₁. Essa imagem é formada a partir dos raios procedentes do objeto, refletidos por E₂ e E₁, respectivamente. Os observadores julgam visualizar o objeto quando estão, de fato, visualizando sua imagem. O efeito só é possível porque as superfícies de ambos os espelhos são de extrema qualidade.</p><p>Em suas especificações técnicas, cada espelho côncavo tem 3,8 cm de profundidade, a abertura circular de E₂ tem 5 cm de diâmetro e o equipamento possui 23 cm de largura.</p><p>A natureza da imagem formada e a distância vertical entre cada ponto objeto e seu correspondente ponto imagem são</p>',
       alternativas: { A: 'real e 5 cm.', B: 'real e 3,8 cm.', C: 'real e 7,6 cm.', D: 'virtual e 7,6 cm.', E: 'virtual e 3,8 cm.' },
       correta: 'C',
       comentario: 'O objeto está no foco de E₂: os raios refletem paralelos, chegam a E₁ e convergem no foco dele, que é o vértice de E₂ (a abertura). Os raios se cruzam de verdade: imagem real. A distância vertical é a soma das duas profundidades: 3,8 + 3,8 = 7,6 cm.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Em uma demonstração de laboratório sobre propagação ondulatória, uma corda tensionada é posta a oscilar por uma fonte vibratória de frequência constante igual a 50 Hz. O gráfico registra o perfil transversal da corda (deslocamento vertical y em função da posição x) em determinado instante.</p><p>Em seguida, essa onda atravessa uma emenda e passa a se propagar em um segundo trecho de corda mais espesso, no qual a velocidade de propagação cai exatamente à metade da velocidade no primeiro trecho.</p><p>A frequência e o comprimento de onda no segundo trecho da corda valem, respectivamente,</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Perfil instantâneo da onda no primeiro trecho da corda',
+        xLabel: 'Posição x (cm)',
+        yLabel: 'Deslocamento y (cm)',
+        suave: true,
+        zero: false,
+        x: [0, 5, 10, 15, 20, 25, 30, 35, 40],
+        y: [0, 4, 0, -4, 0, 4, 0, -4, 0]
+      },
+      alternativas: {
+        A: '25 Hz e 20 cm.',
+        B: '25 Hz e 10 cm.',
+        C: '50 Hz e 40 cm.',
+        D: '50 Hz e 10 cm.',
+        E: '100 Hz e 5 cm.'
+      },
+      correta: 'D',
+      comentario: 'Pelo gráfico, a distância entre duas cristas consecutivas (x = 5 cm e x = 25 cm) é λ₁ = 20 cm = 0,20 m, logo v₁ = λ₁ · f = 0,20 × 50 = 10 m/s. Ao mudar de meio (refração), a frequência depende apenas da fonte e permanece 50 Hz — o que derruba A, B e E. Com v₂ = 5 m/s, temos λ₂ = v₂ / f = 5 / 50 = 0,10 m = 10 cm.'
     }
   ]
 };

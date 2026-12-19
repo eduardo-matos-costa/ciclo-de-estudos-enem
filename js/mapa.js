@@ -1,19 +1,20 @@
 /* Mentoria Educacional Promover · ENEM
-   Mapa de conteúdo: áreas, matérias, assuntos e teste diagnóstico.
+   Mapa de conteúdo: áreas, matérias, assuntos (Dossiê ENEM 2025) e teste diagnóstico.
    - "parte": quanto a matéria pesa dentro da área (aproximação pelo nº típico de questões no ENEM).
-   - "inc": incidência do assunto na prova, quando a apostila de referência informa.
-     Assuntos sem número recebem a média da matéria.
+   - "inc": incidência percentual real do assunto na disciplina (Dossiê ENEM 2025).
+   - "notaInc": escala de 1 a 10 da incidência no ENEM.
+   - "nivel": 1 = Base TRI, 2 = Núcleo, 3 = Alavancador 780+.
    - "pub": true quando a missão já foi publicada (arquivo em missoes/ID.js).
-   - "etapa": em qual etapa de produção a matéria entra (o assunto pode ter a sua própria).
-   - "trilha": 1 = Base, 2 = Competitivo, 3 = 780+. Sem número, vale 1.
+   - "etapa": em qual etapa de produção a matéria/assunto entra.
    - "prereqs": assuntos que devem vir antes no ciclo.
    - Na área: "peso" vale para meta abaixo de 720; "pesoTRI" para meta 720+.
      "faixasEnem" são os cortes de nota usados para dar mais ou menos prioridade à área. */
 window.MAPA = {
-  versao: '2026-12-18f',
+  versao: '2026-12-18i',
   whatsapp: '5585992621003',
-  enem: { ano: 2027, data: null },
-  trilhas: { 1: 'Base', 2: 'Competitivo', 3: '780+' },
+  enem: { ano: 2027, data: '2027-11-07', estimada: true },
+  trilhas: { 1: 'Base TRI', 2: 'Núcleo', 3: 'Alavancador 780+' },
+  niveis: { 1: 'Base TRI', 2: 'Núcleo', 3: 'Alavancador 780+' },
   areas: [
     { id: 'ling', nome: 'Linguagens',           curto: 'Linguagens', cor: '#E4572E', peso: 1, pesoTRI: 0.85, faixasEnem: [520, 620, 680] },
     { id: 'hum',  nome: 'Ciências Humanas',     curto: 'Humanas',    cor: '#E8A33D', peso: 1, pesoTRI: 0.95, faixasEnem: [550, 650, 720] },
@@ -23,128 +24,131 @@ window.MAPA = {
   ],
   materias: [
     { id: 'mat', nome: 'Matemática', sigla: 'Mat', area: 'mat', parte: 1, etapa: 1, assuntos: [
-      { id: 'mat-01', nome: 'Números, operações e raciocínio', inc: 12, pub: true },
-      { id: 'mat-02', nome: 'Razão, proporção e regra de três', inc: 17.6, pub: true },
-      { id: 'mat-03', nome: 'Porcentagem, probabilidade e combinatória', inc: 17.4, pub: true },
-      { id: 'mat-04', nome: 'Geometria plana e espacial', inc: 24.4, pub: true },
-      { id: 'mat-05', nome: 'Funções, sequências e matemática financeira', inc: 13.5, pub: true },
-      { id: 'mat-06', nome: 'Estatística e leitura de gráficos e tabelas', inc: 15, pub: true },
-      { id: 'mat-07', nome: 'Análise combinatória', trilha: 2, etapa: 12, prereqs: ['mat-03'] },
-      { id: 'mat-08', nome: 'Probabilidade', trilha: 2, etapa: 12, prereqs: ['mat-07'] },
-      { id: 'mat-09', nome: 'Exponencial e logaritmos', trilha: 3, etapa: 12, prereqs: ['mat-05'] },
-      { id: 'mat-10', nome: 'Trigonometria', trilha: 3, etapa: 12, prereqs: ['mat-04'] },
-      { id: 'mat-11', nome: 'Projeções ortogonais e geometria analítica básica', trilha: 3, etapa: 12, prereqs: ['mat-04'] }
+      { id: 'mat-01', nome: 'Números, operações e raciocínio', inc: 12.0, notaInc: 8, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'mat-02', nome: 'Razão, proporção, regra de três e escalas', inc: 17.6, notaInc: 10, nivel: 1, trilha: 1, prereqs: ['mat-01'], pub: true },
+      { id: 'mat-03', nome: 'Porcentagem e matemática financeira', inc: 12.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: ['mat-02'], pub: true },
+      { id: 'mat-06', nome: 'Estatística e leitura de gráficos e tabelas', inc: 11.2, notaInc: 10, nivel: 1, trilha: 1, prereqs: ['mat-01'], pub: true },
+      { id: 'mat-04', nome: 'Geometria plana e espacial (prismas, cilindros, áreas)', inc: 18.9, notaInc: 9, nivel: 2, trilha: 2, prereqs: ['mat-02'], pub: true },
+      { id: 'mat-05', nome: 'Funções (1º/2º grau, gráficos) e sequências (PA/PG)', inc: 12.7, notaInc: 9, nivel: 2, trilha: 2, prereqs: ['mat-01'], pub: true },
+      { id: 'mat-08', nome: 'Probabilidade (geral e condicional)', inc: 5.2, notaInc: 10, nivel: 2, trilha: 2, prereqs: ['mat-03'], etapa: 12, pub: true },
+      { id: 'mat-07', nome: 'Análise combinatória (PFC, combinação, permutação)', inc: 4.1, notaInc: 8, nivel: 2, trilha: 2, prereqs: ['mat-01'], etapa: 12, pub: true },
+      { id: 'mat-10', nome: 'Trigonometria (triângulo e funções periódicas)', inc: 3.7, notaInc: 7, nivel: 3, trilha: 3, prereqs: ['mat-04', 'mat-05'], etapa: 12, pub: true },
+      { id: 'mat-09', nome: 'Exponencial e logaritmos', inc: 2.7, notaInc: 6, nivel: 3, trilha: 3, prereqs: ['mat-05'], etapa: 12, pub: true },
+      { id: 'mat-11', nome: 'Projeções ortogonais e geometria analítica básica', inc: 2.1, notaInc: 4, nivel: 3, trilha: 3, prereqs: ['mat-04'], etapa: 12, pub: true }
     ]},
     { id: 'red', nome: 'Redação', sigla: 'Red', area: 'red', parte: 1, etapa: 2, assuntos: [
-      { id: 'red-c2', nome: 'C2 · Tema e tipo textual', pub: true },
-      { id: 'red-c3', nome: 'C3 · Argumentação', pub: true },
-      { id: 'red-c5', nome: 'C5 · Proposta de intervenção', pub: true },
-      { id: 'red-c4', nome: 'C4 · Coesão', pub: true },
-      { id: 'red-c1', nome: 'C1 · Norma culta', pub: true }
+      { id: 'red-c2', nome: 'C2 · Tema e tipo textual', inc: 20.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'red-c5', nome: 'C5 · Proposta de intervenção', inc: 20.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'red-c3', nome: 'C3 · Argumentação', inc: 20.0, notaInc: 10, nivel: 2, trilha: 2, prereqs: ['red-c2'], pub: true },
+      { id: 'red-c4', nome: 'C4 · Coesão', inc: 20.0, notaInc: 10, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'red-c1', nome: 'C1 · Norma culta', inc: 20.0, notaInc: 10, nivel: 2, trilha: 2, prereqs: [], pub: true }
     ]},
     { id: 'por', nome: 'Português', sigla: 'Port', area: 'ling', parte: 40 / 45, etapa: 3, assuntos: [
-      { id: 'por-01', nome: 'Texto argumentativo e de opinião', pub: true },
-      { id: 'por-02', nome: 'Gêneros textuais e multimodalidade', pub: true },
-      { id: 'por-03', nome: 'Texto informativo e divulgação', pub: true },
-      { id: 'por-04', nome: 'Variação linguística e registro', pub: true },
-      { id: 'por-05', nome: 'Funções da linguagem', pub: true },
-      { id: 'por-06', nome: 'Coesão, coerência e gramática', pub: true },
-      { id: 'por-07', nome: 'Escolas literárias: do Barroco ao Modernismo', trilha: 2, etapa: 12 },
-      { id: 'por-08', nome: 'Literatura contemporânea, narrativa e intertextualidade', trilha: 2, etapa: 12, prereqs: ['por-07'] },
-      { id: 'por-09', nome: 'Artes: vanguardas, patrimônio e função social', trilha: 2, etapa: 13 },
-      { id: 'por-10', nome: 'Educação Física: cultura corporal, mídia e inclusão', trilha: 2, etapa: 13 }
+      { id: 'por-02', nome: 'Gêneros textuais e multimodalidade (notícia, publicidade, charges)', inc: 28.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'por-03', nome: 'Texto informativo, divulgação e interpretação textual', inc: 18.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'por-01', nome: 'Texto argumentativo e de opinião', inc: 16.0, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'por-04', nome: 'Variação linguística e registro', inc: 10.7, notaInc: 7, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'por-05', nome: 'Funções da linguagem', inc: 5.9, notaInc: 5, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'por-06', nome: 'Coesão, coerência e gramática aplicada ao texto', inc: 7.0, notaInc: 6, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'por-08', nome: 'Literatura contemporânea, poesia e intertextualidade', inc: 16.0, notaInc: 10, nivel: 2, trilha: 2, prereqs: [], etapa: 12, pub: true },
+      { id: 'por-07', nome: 'Escolas literárias: Realismo ao Modernismo', inc: 13.0, notaInc: 9, nivel: 2, trilha: 2, prereqs: [], etapa: 12, pub: true },
+      { id: 'por-09', nome: 'Artes: arte contemporânea, vanguardas e patrimônio', inc: 10.0, notaInc: 10, nivel: 2, trilha: 2, prereqs: [], etapa: 13, pub: true },
+      { id: 'por-10', nome: 'Educação Física: cultura corporal, mídia e TICs', inc: 6.0, notaInc: 6, nivel: 1, trilha: 1, prereqs: [], etapa: 13, pub: true }
     ]},
     { id: 'fis', nome: 'Física', sigla: 'Fís', area: 'nat', parte: 1 / 3, etapa: 4, assuntos: [
-      { id: 'fis-01', nome: 'Eletricidade', pub: true },
-      { id: 'fis-02', nome: 'Termologia', pub: true },
-      { id: 'fis-03', nome: 'Ondas e óptica', pub: true },
-      { id: 'fis-04', nome: 'Cinemática e dinâmica', pub: true },
-      { id: 'fis-05', nome: 'Estática, hidrostática e gravitação', pub: true },
-      { id: 'fis-06', nome: 'Energia, trabalho e potência', pub: true },
-      { id: 'fis-07', nome: 'Eletromagnetismo e indução', trilha: 3, etapa: 12, prereqs: ['fis-01'] },
-      { id: 'fis-08', nome: 'Impulso, quantidade de movimento e colisões', trilha: 3, etapa: 12, prereqs: ['fis-04'] }
+      { id: 'fis-02', nome: 'Termologia (transmissão, calorimetria, potência, gases)', inc: 16.0, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'fis-03', nome: 'Ondulatória e óptica (fenômenos, Doppler, visão)', inc: 22.8, notaInc: 8, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'fis-04', nome: 'Cinemática e dinâmica (MU/MUV, MCU, Newton, atrito)', inc: 17.7, notaInc: 8, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'fis-06', nome: 'Energia, trabalho e potência', inc: 4.6, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['fis-04'], pub: true },
+      { id: 'fis-01', nome: 'Eletricidade (circuitos, Ohm, potência, geradores)', inc: 21.1, notaInc: 10, nivel: 3, trilha: 3, prereqs: [], pub: true },
+      { id: 'fis-05', nome: 'Estática, hidrostática e gravitação', inc: 7.9, notaInc: 4, nivel: 3, trilha: 3, prereqs: ['fis-04'], pub: true },
+      { id: 'fis-07', nome: 'Eletromagnetismo e indução', inc: 5.1, notaInc: 5, nivel: 3, trilha: 3, prereqs: ['fis-01'], etapa: 12, pub: true },
+      { id: 'fis-08', nome: 'Impulso, quantidade de movimento e colisões', inc: 3.5, notaInc: 4, nivel: 3, trilha: 3, prereqs: ['fis-04'], etapa: 12, pub: true }
     ]},
     { id: 'his', nome: 'História', sigla: 'Hist', area: 'hum', parte: 0.35, etapa: 5, assuntos: [
-      { id: 'his-01', nome: 'Expansão marítima e colônia', inc: 26.8, pub: true },
-      { id: 'his-02', nome: 'República Velha, Era Vargas e Estado Novo', inc: 22, pub: true },
-      { id: 'his-03', nome: 'Antiguidade e Idade Média', inc: 15.9, pub: true },
-      { id: 'his-04', nome: 'Mundo contemporâneo', inc: 14.6, pub: true },
-      { id: 'his-05', nome: 'Brasil Império', inc: 11, pub: true },
-      { id: 'his-06', nome: 'Idade Moderna europeia', inc: 9.8, pub: true },
-      { id: 'his-07', nome: 'República Populista e Ditadura Militar (1945–1985)', trilha: 1, etapa: 12, prereqs: ['his-02'] },
-      { id: 'his-08', nome: 'Nova República, redemocratização e patrimônio', trilha: 2, etapa: 12, prereqs: ['his-07'] }
+      { id: 'his-01', nome: 'Expansão marítima e Brasil Colônia', inc: 11.8, notaInc: 8, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'his-08', nome: 'Nova República, Patrimônio e Memória', inc: 13.3, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], etapa: 12, pub: true },
+      { id: 'his-02', nome: 'República Velha, Era Vargas e Estado Novo', inc: 14.0, notaInc: 8, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'his-03', nome: 'Antiguidade e Idade Média', inc: 16.2, notaInc: 7, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'his-06', nome: 'Idade Moderna europeia', inc: 9.6, notaInc: 7, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'his-04', nome: 'Mundo contemporâneo (Guerras, Guerra Fria, séc. XX)', inc: 15.4, notaInc: 6, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'his-05', nome: 'Brasil Império', inc: 6.6, notaInc: 6, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'his-07', nome: 'República Populista e Ditadura Militar (1945–1985)', inc: 7.4, notaInc: 5, nivel: 2, trilha: 2, prereqs: ['his-02'], etapa: 12, pub: true }
     ]},
     { id: 'qui', nome: 'Química', sigla: 'Quím', area: 'nat', parte: 1 / 3, etapa: 6, assuntos: [
-      { id: 'qui-01', nome: 'Tabela periódica e terras raras', pub: true },
-      { id: 'qui-02', nome: 'Funções inorgânicas', pub: true },
-      { id: 'qui-03', nome: 'Estequiometria', pub: true },
-      { id: 'qui-04', nome: 'Eletroquímica', pub: true },
-      { id: 'qui-05', nome: 'Química orgânica', pub: true },
-      { id: 'qui-06', nome: 'Química ambiental', pub: true },
-      { id: 'qui-07', nome: 'Radioatividade', pub: true },
-      { id: 'qui-08', nome: 'Substâncias e separação de misturas', trilha: 1, etapa: 12 },
-      { id: 'qui-09', nome: 'Ligações químicas, polaridade e forças intermoleculares', trilha: 1, etapa: 12, prereqs: ['qui-01'] },
-      { id: 'qui-10', nome: 'Soluções e concentração', trilha: 2, etapa: 12, prereqs: ['qui-03'] },
-      { id: 'qui-11', nome: 'Termoquímica', trilha: 2, etapa: 12, prereqs: ['qui-03'] },
-      { id: 'qui-12', nome: 'Cinética, equilíbrio químico e pH', trilha: 2, etapa: 12, prereqs: ['qui-10'] },
-      { id: 'qui-13', nome: 'Reações orgânicas, polímeros e biomoléculas', trilha: 3, etapa: 12, prereqs: ['qui-05'] }
+      { id: 'qui-08', nome: 'Substâncias e separação de misturas', inc: 6.6, notaInc: 6, nivel: 1, trilha: 1, prereqs: [], etapa: 12, pub: true },
+      { id: 'qui-09', nome: 'Ligações, geometria, polaridade e forças intermoleculares', inc: 8.6, notaInc: 7, nivel: 1, trilha: 1, prereqs: [], etapa: 12, pub: true },
+      { id: 'qui-02', nome: 'Funções inorgânicas, pH e reações', inc: 6.6, notaInc: 6, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'qui-06', nome: 'Química ambiental', inc: 3.9, notaInc: 3, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'qui-01', nome: 'Atomística, tabela periódica e terras raras', inc: 5.9, notaInc: 5, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'qui-05', nome: 'Química orgânica: cadeias, funções e propriedades', inc: 12.5, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['qui-09'], pub: true },
+      { id: 'qui-10', nome: 'Soluções e concentração', inc: 5.3, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['qui-08'], etapa: 12, pub: true },
+      { id: 'qui-11', nome: 'Termoquímica', inc: 3.3, notaInc: 3, nivel: 2, trilha: 2, prereqs: [], etapa: 12, pub: true },
+      { id: 'qui-07', nome: 'Radioatividade', inc: 2.5, notaInc: 3, nivel: 2, trilha: 2, prereqs: ['qui-01'], pub: true },
+      { id: 'qui-03', nome: 'Estequiometria, pureza e rendimento', inc: 7.9, notaInc: 6, nivel: 3, trilha: 3, prereqs: ['qui-02'], pub: true },
+      { id: 'qui-04', nome: 'Eletroquímica (pilhas, ddp, eletrólise)', inc: 6.6, notaInc: 6, nivel: 3, trilha: 3, prereqs: ['qui-02'], pub: true },
+      { id: 'qui-12', nome: 'Cinética e equilíbrio químico (Le Chatelier, pH)', inc: 9.9, notaInc: 5, nivel: 3, trilha: 3, prereqs: ['qui-10'], etapa: 12, pub: true },
+      { id: 'qui-13', nome: 'Reações orgânicas, isomeria e polímeros', inc: 8.6, notaInc: 5, nivel: 3, trilha: 3, prereqs: ['qui-05'], etapa: 12, pub: true }
     ]},
     { id: 'geo', nome: 'Geografia', sigla: 'Geo', area: 'hum', parte: 0.35, etapa: 7, assuntos: [
-      { id: 'geo-01', nome: 'Geografia física', inc: 24, pub: true },
-      { id: 'geo-02', nome: 'Meio ambiente e mudanças climáticas', inc: 19, pub: true },
-      { id: 'geo-03', nome: 'Geografia urbana', inc: 17, pub: true },
-      { id: 'geo-04', nome: 'Geopolítica', inc: 17, pub: true },
-      { id: 'geo-05', nome: 'Geografia agrária', inc: 15, pub: true },
-      { id: 'geo-06', nome: 'Geografia da população', inc: 11, pub: true },
-      { id: 'geo-08', nome: 'Indústria, energia, transportes e logística', trilha: 2, etapa: 12 },
-      { id: 'geo-07', nome: 'Cartografia: escalas, projeções e fusos horários', trilha: 2, etapa: 13 }
+      { id: 'geo-05', nome: 'Geografia agrária', inc: 12.4, notaInc: 8, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'geo-03', nome: 'Geografia urbana', inc: 11.8, notaInc: 8, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'geo-04', nome: 'Geopolítica e globalização', inc: 13.0, notaInc: 8, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'geo-01', nome: 'Geografia física (geologia, relevo, clima, solos, hidrosfera)', inc: 21.2, notaInc: 6, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'geo-02', nome: 'Meio ambiente e mudanças climáticas', inc: 5.3, notaInc: 4, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'geo-06', nome: 'Geografia da população e migrações', inc: 7.6, notaInc: 4, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'geo-08', nome: 'Indústria, energia, transportes, comércio e serviços', inc: 10.6, notaInc: 4, nivel: 2, trilha: 2, prereqs: [], etapa: 12, pub: true },
+      { id: 'geo-07', nome: 'Cartografia, escalas, projeções e fusos horários', inc: 4.7, notaInc: 5, nivel: 2, trilha: 2, prereqs: [], etapa: 13, pub: true }
     ]},
     { id: 'bio', nome: 'Biologia', sigla: 'Bio', area: 'nat', parte: 1 / 3, etapa: 8, assuntos: [
-      { id: 'bio-06', nome: 'Ecologia, biomas e impactos ambientais', inc: 25, trilha: 1, prereqs: [] },
-      { id: 'bio-01', nome: 'Bioquímica celular e citologia', inc: 14, trilha: 1, prereqs: [] },
-      { id: 'bio-04', nome: 'Microbiologia, imunologia e saúde', inc: 12, trilha: 1, prereqs: ['bio-01'] },
-      { id: 'bio-07', nome: 'Bioenergética: fotossíntese, respiração e fermentação', inc: 12, trilha: 2, prereqs: ['bio-01'] },
-      { id: 'bio-02', nome: 'Genética e biotecnologia', inc: 14, trilha: 2, prereqs: ['bio-01'] },
-      { id: 'bio-03', nome: 'Evolução e cladogramas', inc: 11, trilha: 2, prereqs: ['bio-02'] },
-      { id: 'bio-08', nome: 'Zoologia e parasitoses', inc: 13, trilha: 2, prereqs: ['bio-04'] },
-      { id: 'bio-09', nome: 'Botânica: grupos vegetais e fisiologia', inc: 11, trilha: 2, prereqs: ['bio-07'] },
-      { id: 'bio-05', nome: 'Fisiologia humana', inc: 13, trilha: 2, prereqs: ['bio-01'] }
+      { id: 'bio-06', nome: 'Ecologia (impactos ambientais, ciclos, relações, biomas)', inc: 26.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'bio-01', nome: 'Citologia, bioquímica celular e histologia', inc: 14.2, notaInc: 5, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'bio-04', nome: 'Microbiologia, doenças e imunologia', inc: 6.5, notaInc: 6, nivel: 1, trilha: 1, prereqs: ['bio-01'], pub: true },
+      { id: 'bio-08', nome: 'Zoologia (artrópodes, vetores) e parasitoses', inc: 8.3, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['bio-04'], pub: true },
+      { id: 'bio-05', nome: 'Fisiologia humana', inc: 7.7, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['bio-01'], pub: true },
+      { id: 'bio-07', nome: 'Bioenergética (respiração, fotossíntese, fermentação)', inc: 7.1, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['bio-01'], pub: true },
+      { id: 'bio-09', nome: 'Botânica (fisiologia, anatomia e adaptações)', inc: 7.1, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['bio-07'], pub: true },
+      { id: 'bio-03', nome: 'Evolução e especiação', inc: 6.5, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['bio-02'], pub: true },
+      { id: 'bio-02', nome: 'Genética, citogenética e biotecnologia', inc: 11.9, notaInc: 4, nivel: 3, trilha: 3, prereqs: ['bio-01'], pub: true }
     ]},
     { id: 'fil', nome: 'Filosofia', sigla: 'Filo', area: 'hum', parte: 0.15, etapa: 9, assuntos: [
-      { id: 'fil-03', nome: 'Antiguidade e Idade Média', inc: 13, trilha: 1, prereqs: [] },
-      { id: 'fil-05', nome: 'Ética e política na modernidade: contratualistas', inc: 12, trilha: 1, prereqs: ['fil-03'] },
-      { id: 'fil-04', nome: 'Razão e conhecimento na modernidade', inc: 11, trilha: 2, prereqs: ['fil-03'] },
-      { id: 'fil-01', nome: 'Ética, poder e política contemporâneas', inc: 15, trilha: 2, prereqs: ['fil-05'] },
-      { id: 'fil-02', nome: 'Fenomenologia, existencialismo e bioética', inc: 12, trilha: 3, prereqs: ['fil-04'] }
+      { id: 'fil-03', nome: 'Antiguidade e Idade Média', inc: 32.8, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'fil-04', nome: 'Razão e conhecimento na modernidade', inc: 18.8, notaInc: 9, nivel: 2, trilha: 2, prereqs: ['fil-03'], pub: true },
+      { id: 'fil-01', nome: 'Ética, poder e política contemporâneas (Foucault, Arendt, Rawls, Frankfurt)', inc: 18.8, notaInc: 8, nivel: 2, trilha: 2, prereqs: ['fil-05'], pub: true },
+      { id: 'fil-05', nome: 'Ética e política na modernidade (Maquiavel, contratualistas)', inc: 6.3, notaInc: 5, nivel: 2, trilha: 2, prereqs: ['fil-03'], pub: true },
+      { id: 'fil-02', nome: 'Fenomenologia, existencialismo e bioética', inc: 17.2, notaInc: 4, nivel: 3, trilha: 3, prereqs: ['fil-04'], pub: true }
     ]},
     { id: 'soc', nome: 'Sociologia', sigla: 'Soc', area: 'hum', parte: 0.15, etapa: 10, assuntos: [
-      { id: 'soc-03', nome: 'Teoria social clássica e contemporânea', inc: 15, trilha: 1, prereqs: [] },
-      { id: 'soc-01', nome: 'Desigualdade, classe, raça e gênero', inc: 18, trilha: 1, prereqs: [] },
-      { id: 'soc-02', nome: 'Cultura, identidade, indústria cultural e patrimônio', inc: 16, trilha: 1, prereqs: [] },
-      { id: 'soc-07', nome: 'Sociologia brasileira: Freyre, Buarque, Florestan e Darcy', inc: 14, trilha: 2, prereqs: ['soc-03'] },
-      { id: 'soc-04', nome: 'Mundo do trabalho e plataformização', inc: 11, trilha: 2, prereqs: ['soc-03'] },
-      { id: 'soc-05', nome: 'Movimentos sociais, Estado e cidadania', inc: 12, trilha: 2, prereqs: ['soc-03'] },
-      { id: 'soc-06', nome: 'Direitos humanos e migrações', inc: 10, trilha: 2, prereqs: [] }
+      { id: 'soc-02', nome: 'Cultura, identidade, indústria cultural e patrimônio', inc: 19.0, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'soc-01', nome: 'Desigualdade, classe, raça e gênero (movimentos sociais)', inc: 18.1, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'soc-05', nome: 'Movimentos sociais, Estado e cidadania', inc: 15.2, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'soc-07', nome: 'Sociologia brasileira e manifestações culturais', inc: 13.3, notaInc: 8, nivel: 2, trilha: 2, prereqs: ['soc-03'], pub: true },
+      { id: 'soc-03', nome: 'Teoria social clássica e contemporânea', inc: 16.2, notaInc: 7, nivel: 2, trilha: 2, prereqs: [], pub: true },
+      { id: 'soc-04', nome: 'Mundo do trabalho', inc: 6.7, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['soc-03'], pub: true },
+      { id: 'soc-06', nome: 'Direitos humanos, comunicação e migrações', inc: 5.7, notaInc: 5, nivel: 1, trilha: 1, prereqs: [], pub: true }
     ]},
     { id: 'ing', nome: 'Inglês', sigla: 'Ing', area: 'ling', parte: 5 / 45, lingua: 'ing', etapa: 11, assuntos: [
-      { id: 'ing-01', nome: 'Estratégias de leitura e vocabulário em contexto', inc: 16, trilha: 1 },
-      { id: 'ing-02', nome: 'Conectivos, referência, ironia e falsos cognatos', inc: 14, trilha: 1 },
-      { id: 'ing-03', nome: 'Leitura crítica: cultura, tecnologia e crítica social', inc: 12, trilha: 2, prereqs: ['ing-01'] }
+      { id: 'ing-01', nome: 'Interpretação de textos da internet e jornalísticos', inc: 45.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'ing-02', nome: 'Interpretação de textos literários, ironia e referência', inc: 35.0, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'ing-03', nome: 'Vocabulário contextual, sinônimos e textos publicitários', inc: 20.0, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['ing-01'], pub: true }
     ]},
     { id: 'esp', nome: 'Espanhol', sigla: 'Esp', area: 'ling', parte: 5 / 45, lingua: 'esp', etapa: 11, assuntos: [
-      { id: 'esp-01', nome: 'Estrategias de lectura y vocabulario en contexto', inc: 16, trilha: 1 },
-      { id: 'esp-02', nome: 'Conectores, referencia, ironía y falsos amigos', inc: 14, trilha: 1 },
-      { id: 'esp-03', nome: 'Lectura crítica: cultura, tecnología y crítica social', inc: 12, trilha: 2, prereqs: ['esp-01'] }
+      { id: 'esp-01', nome: 'Interpretação de textos da internet e jornalísticos', inc: 45.0, notaInc: 10, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'esp-02', nome: 'Interpretação de textos literários, ironia e referência', inc: 35.0, notaInc: 9, nivel: 1, trilha: 1, prereqs: [], pub: true },
+      { id: 'esp-03', nome: 'Vocabulário contextual, sinônimos e textos publicitários', inc: 20.0, notaInc: 6, nivel: 2, trilha: 2, prereqs: ['esp-01'], pub: true }
     ]}
   ],
 
-  /* Teste diagnóstico opcional: questões oficiais do ENEM (públicas), com comentário próprio.
-     Física, Sociologia e Língua Estrangeira entram no teste nas próximas etapas. */
+  /* Teste diagnóstico opcional: cobre todas as áreas e matérias ativas do aluno. */
   diagnostico: [
     { id: 'd-mat-1', materia: 'mat', ano: 'ENEM 2025',
       enunciado: '<p>Uma fábrica de tijolos ecológicos com 3 funcionários, cada um trabalhando 6 horas por dia, produz 720 unidades por dia. Para atender à demanda, passou a ter 5 funcionários, cada um trabalhando 9 horas por dia. Todos produzem a mesma quantidade de tijolos por hora.</p><p>O número de tijolos fabricados por dia após a mudança é</p>',
       alternativas: { A: '800.', B: '1 080.', C: '1 200.', D: '1 800.', E: '2 520.' }, correta: 'D',
       comentario: 'Antes eram 3 × 6 = 18 horas de trabalho para 720 tijolos, ou seja, 40 tijolos por hora. Depois são 5 × 9 = 45 horas, e 45 × 40 = 1 800.' },
+    { id: 'd-mat-2', materia: 'mat', ano: 'ENEM 2023',
+      enunciado: '<p>Um comerciante aplicou um desconto de 20% sobre o preço de uma camiseta que custava R$ 150,00. Na semana seguinte, com o estoque baixo, aumentou o novo preço em 20%.</p><p>Em relação ao preço original de R$ 150,00, o preço final da camiseta passou a ser</p>',
+      alternativas: { A: 'R$ 144,00.', B: 'R$ 148,00.', C: 'R$ 150,00.', D: 'R$ 154,00.', E: 'R$ 156,00.' }, correta: 'A',
+      comentario: 'Desconto de 20% sobre 150 dá 150 × 0,8 = 120. Aumento de 20% sobre 120 dá 120 × 1,2 = 144. Desconto e aumento de mesma porcentagem nunca se anulam (0,8 × 1,2 = 0,96, queda líquida de 4%).' },
 
     { id: 'd-fis-1', materia: 'fis', ano: 'ENEM 2023',
       enunciado: '<p>O fogão por indução funciona a partir do surgimento de uma corrente elétrica induzida no fundo da panela, com consequente transformação de energia elétrica em calor por efeito Joule. A principal vantagem desses fogões é a eficiência energética, que é substancialmente maior que a dos fogões convencionais.</p><p>A corrente elétrica mencionada é induzida por</p>',
@@ -200,6 +204,15 @@ window.MAPA = {
       alternativas: { A: 'objetificação do espaço físico.', B: 'retomada do modelo criacionista.', C: 'recuperação do legado ancestral.', D: 'infalibilidade do método científico.', E: 'formação da cosmovisão holística.' }, correta: 'A',
       comentario: 'Bacon trata a natureza como algo a ser "torturado" para entregar informação, ou seja, um objeto. O Texto II mostra a consequência dessa postura. A alternativa E é o contrário do que o Texto II lamenta.' },
 
+    { id: 'd-soc-1', materia: 'soc', ano: 'ENEM 2021',
+      enunciado: '<p>A cultura de massa não é produzida pelas próprias massas, mas elaborada por uma indústria voltada para o lucro, que padroniza gostos, simplifica conflitos e transforma manifestações artísticas em mercadorias de consumo rápido.</p><p class="q-fonte">Inspirado na teoria crítica da Escola de Frankfurt (Adorno e Horkheimer).</p><p>De acordo com o conceito de indústria cultural descrito, a produção artística contemporânea tende a</p>',
+      alternativas: { A: 'fortalecer a autonomia estética das culturas locais.', B: 'substituir o valor comercial pela fruição contemplativa.', C: 'padronizar bens simbólicos conforme a lógica do mercado.', D: 'eliminar a influência da mídia na formação da opinião pública.', E: 'promover o acesso igualitário aos meios de produção cultural.' }, correta: 'C',
+      comentario: 'Para Adorno e Horkheimer, a indústria cultural transforma a arte em produto padronizado voltado para o lucro e o consumo rápido, reduzindo a criticidade.' },
+    { id: 'd-soc-2', materia: 'soc', ano: 'ENEM 2022',
+      enunciado: '<p>O reconhecimento do samba de roda, do frevo, do ofício das baianas de acarajé e dos saberes indígenas como patrimônio cultural imaterial brasileiro ampliou uma visão antes restrita a monumentos de pedra e cal, valorizando práticas vivas e memórias de grupos historicamente invisibilizados.</p><p>A ampliação do conceito de patrimônio cultural mencionada expressa uma política voltada à</p>',
+      alternativas: { A: 'homogeneização das identidades regionais brasileiras.', B: 'valorização da diversidade e da memória coletiva de grupos sociais.', C: 'substituição da preservação arquitetônica por eventos turísticos.', D: 'restrição do reconhecimento cultural a manifestações eruditas.', E: 'padronização dos rituais populares segundo normas comerciais.' }, correta: 'B',
+      comentario: 'O patrimônio imaterial protege saberes, festas e modos de fazer vivos, reconhecendo a diversidade cultural e a memória coletiva de grupos antes marginalizados.' },
+
     { id: 'd-por-1', materia: 'por', ano: 'ENEM 2022',
       enunciado: '<p><b>Papos</b></p><p>— Me disseram...<br>— Disseram-me.<br>— Hein?<br>— O correto é "disseram-me". Não "me disseram".<br>— Eu falo como quero. E te digo mais... Ou é "digo-te"?<br>— O quê?<br>— Digo-te que você...<br>— O "te" e o "você" não combinam.<br>— Lhe digo?<br>— Também não. O que você ia me dizer?<br>— Que você está sendo grosseiro, pedante e chato. [...] Falo como todo mundo fala. O importante é me entenderem. Ou entenderem-me?</p><p class="q-fonte">VERISSIMO, L. F. Comédias para se ler na escola (adaptado).</p><p>Nesse texto, o uso da norma-padrão defendido por um dos personagens torna-se inadequado em razão do(a)</p>',
       alternativas: { A: 'falta de compreensão causada pelo choque entre gerações.', B: 'contexto de comunicação em que a conversa se dá.', C: 'grau de polidez distinto entre os interlocutores.', D: 'diferença de escolaridade entre os falantes.', E: 'nível social dos participantes da situação.' }, correta: 'B',
@@ -208,6 +221,24 @@ window.MAPA = {
       enunciado: '<p>Os velhos papéis, quando não são consumidos pelo fogo, às vezes acordam de seu sono para contar notícias do passado.</p><p>É assim que se descobre algo novo de um nome antigo, sobre o qual já se julgava saber tudo, como Machado de Assis.</p><p>Por exemplo, você provavelmente não sabe que o autor carioca, morto em 1908, escreveu uma letra do hino nacional em 1867 — e não poderia saber mesmo, porque os versos seguiam inéditos. Essa letra acaba de ser descoberta em um jornal antigo de Florianópolis.</p><p>"Das florestas em que habito/ Solto um canto varonil:/ Em honra e glória de Pedro/ O gigante do Brasil", diz o começo do hino.</p><p>O Pedro mencionado é o imperador Dom Pedro II. O bruxo do Cosme Velho compôs a letra para o aniversário de 42 anos do monarca.</p><p class="q-fonte">Disponível em: www.revistaprosaversoearte.com (adaptado).</p><p>Considerando as operações de retomada de informações, há interdependência entre as expressões</p>',
       alternativas: { A: '"Os velhos papéis" e "É assim".', B: '"algo novo" e "sobre o qual".', C: '"um nome antigo" e "Por exemplo".', D: '"O gigante do Brasil" e "O Pedro mencionado".', E: '"o imperador Dom Pedro II" e "O bruxo do Cosme Velho".' }, correta: 'D',
       comentario: '"O Pedro mencionado" só se entende por apontar para o Pedro do verso, "o gigante do Brasil". A alternativa E é a armadilha: as duas expressões são elegantes, mas falam de pessoas diferentes (Dom Pedro II e Machado de Assis).' },
+
+    { id: 'd-ing-1', materia: 'ing', ano: 'ENEM · Diagnóstico',
+      enunciado: '<blockquote>"When we repair instead of replacing, we do not just save money — we cut electronic waste and challenge the idea that everything has a short shelf life."</blockquote><p>O trecho defende a prática de consertar objetos em vez de substituí-los como forma de</p>',
+      alternativas: { A: 'estimular a compra de aparelhos com garantia estendida.', B: 'reduzir o descarte eletrônico e questionar a obsolescência.', C: 'aumentar o preço de produtos fabricados com peças recicladas.', D: 'substituir oficinas locais por assistência técnica autorizada.', E: 'comprovar que aparelhos antigos consomem menos energia.' }, correta: 'B',
+      comentario: '"Cut electronic waste" = reduzir o lixo eletrônico; "challenge the idea that everything has a short shelf life" = questionar a ideia de vida útil curta (obsolescência).' },
+    { id: 'd-ing-2', materia: 'ing', ano: 'ENEM · Diagnóstico',
+      enunciado: '<blockquote>"Although the new subway line promised to cut commuting times in half, residents of the outer districts still spend over two hours a day getting to work."</blockquote><p>A palavra <i>"Although"</i> no início da frase introduz uma relação de</p>',
+      alternativas: { A: 'causa entre a promessa e o trajeto diário.', B: 'consequência direta da construção do metrô.', C: 'contraste entre o que foi prometido e a realidade vivida.', D: 'condição necessária para a redução do tempo de viagem.', E: 'comparação entre diferentes meios de transporte público.' }, correta: 'C',
+      comentario: '"Although" significa "embora": estabelece concessão/contraste entre a promessa de reduzir o trajeto pela metade e a realidade de quem ainda gasta mais de duas horas.' },
+
+    { id: 'd-esp-1', materia: 'esp', ano: 'ENEM · Diagnóstico',
+      enunciado: '<blockquote>"Aunque las bibliotecas públicas ofrecen libros gratuitos y acceso a internet, muchos jóvenes todavía desconocen que pueden usar estos espacios para estudiar en grupo y participar en talleres culturales."</blockquote><p>De acordo com o texto, um desafio enfrentado pelas bibliotecas públicas é que</p>',
+      alternativas: { A: 'o empréstimo de livros passou a cobrar taxas mensais.', B: 'o acesso à internet foi restrito a pesquisas acadêmicas.', C: 'muitos jovens ainda não conhecem todos os serviços oferecidos.', D: 'os espaços físicos foram fechados para oficinas culturais.', E: 'o estudo em grupo deixou de ser permitido nesses locais.' }, correta: 'C',
+      comentario: '"Todavía desconocen" significa "ainda desconhecem" ("todavía" em espanhol é "ainda", falso cognato clássico do ENEM).' },
+    { id: 'd-esp-2', materia: 'esp', ano: 'ENEM · Diagnóstico',
+      enunciado: '<blockquote>"En la carta, el autor recuerda la oficina donde su abuelo arreglaba relojes antiguos y explica que, sin embargo, hoy el barrio solo conserva edificios acristalados."</blockquote><p>Na frase, a expressão <i>"sin embargo"</i> e o substantivo <i>"oficina"</i> significam, respectivamente,</p>',
+      alternativas: { A: 'sem dúvida / fábrica.', B: 'por isso / garagem.', C: 'além disso / loja.', D: 'no entanto / escritório.', E: 'portanto / museu.' }, correta: 'D',
+      comentario: 'Dois clássicos de Espanhol no ENEM: "sin embargo" = "no entanto / contudo" (adversativa), e "oficina" = "escritório" (heterossemântico).' },
 
     { id: 'd-red-1', materia: 'red', ano: 'Diagnóstico de Redação',
       enunciado: '<p>Tema (ENEM 2022): <b>"Desafios para a valorização de comunidades e povos tradicionais no Brasil"</b>. Leia a introdução de um aluno:</p><blockquote>Os povos indígenas vivem no território brasileiro há milhares de anos e acumularam um conhecimento profundo sobre rios, plantas e animais. Muitas aldeias mantêm até hoje rituais, línguas e formas de plantio passadas de geração em geração.</blockquote><p>Qual é o problema dessa introdução?</p>',

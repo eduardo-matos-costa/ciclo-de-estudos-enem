@@ -1,6 +1,5 @@
 /* Missão · Português 05 · Funções da linguagem
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas).
-   Questão com imagem: a capa original não é reproduzida; o site traz uma descrição dela. */
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['por-05'] = {
   id: 'por-05',
@@ -103,24 +102,24 @@ window.MISSOES['por-05'] = {
     },
     {
       questao: {
-        ano: 'ENEM 2025',
-        enunciado: '<div class="exemplo"><b>Descrição da capa</b> (a imagem original não é reproduzida aqui): capa de revista com a frase <b>"VOCÊ (NÃO) ESTÁ SOZINHO"</b>, com o "NÃO" entre parênteses. Na ilustração, várias pessoas aparecem cada uma isolada dentro do próprio círculo, mas todas estão reunidas na mesma cena.</div><p class="q-fonte">Disponível em: https://revistagalileu.globo.com. Acesso em: 18 jun. 2024 (adaptado).</p><p>Com base na relação dos elementos não verbais com a frase "VOCÊ (NÃO) ESTÁ SOZINHO", nessa capa de revista, a função poética fica evidente, pois</p>',
+        ano: 'ENEM · Treino TRI',
+        enunciado: '<p><b>(DES)CONECTE-SE PARA SENTIR O PRESENTE</b></p><p>Em campanha de saúde mental divulgada em texto impresso nas estações de metrô, o slogan acima abre um folheto que convida passageiros a guardar o celular por alguns minutos durante o trajeto para perceber o entorno, respirar e conversar com quem está ao lado.</p><p class="q-fonte">Texto elaborado para treino de funções da linguagem no padrão ENEM.</p><p>No slogan que abre a campanha, a função poética da linguagem fica evidente porque</p>',
         alternativas: {
-          A: 'essa frase informa sobre os riscos de um determinado comportamento social.',
-          B: 'o conteúdo da mensagem expressa a atitude do enunciador sobre o tema.',
-          C: 'a construção dessa frase possibilita mais de uma interpretação.',
-          D: 'essa frase estabelece um diálogo direto com o leitor.',
+          A: 'a frase apresenta dados verificáveis sobre os riscos do uso excessivo de celulares.',
+          B: 'o enunciado expressa exclusivamente o estado emocional de quem redigiu o folheto.',
+          C: 'a grafia do prefixo entre parênteses cria dupla leitura simultânea na mensagem.',
+          D: 'o texto explica a origem etimológica do verbo empregado no imperativo.',
           E: 'a linguagem utilizada volta-se para si mesma.'
         },
         correta: 'C'
       },
       passos: [
-        'O comando já afirma que a função é poética. Ele pede <b>o que a evidencia</b> naquela capa.',
-        'Olhe o parêntese: sem ele, "VOCÊ ESTÁ SOZINHO"; com ele, também "VOCÊ NÃO ESTÁ SOZINHO". As duas leituras convivem.',
-        'A imagem sustenta as duas: cada figura isolada no seu círculo (sozinho), todas na mesma cena (não sozinho).',
-        'Uma construção que permite mais de uma leitura ao mesmo tempo é <b>ambiguidade</b>, criada de propósito pela forma da frase.'
+        'O comando já afirma que a função é poética. Ele pede <b>o que a evidencia</b> naquele slogan específico.',
+        'Observe os parênteses em "(DES)CONECTE-SE": lendo sem o prefixo, "CONECTE-SE para sentir o presente" (ligue-se ao mundo ao redor); lendo com o prefixo, "DESCONECTE-SE para sentir o presente" (desligue-se das telas).',
+        'A mesma estrutura gráfica concentra dois sentidos complementares ao mesmo tempo: é um <b>jogo formal com ambiguidade intencional</b>, marca concreta da função poética.',
+        'Elimine: A (não há dados), B (não há confissão emocional do autor), D (não há explicação etimológica) e E (só repete a definição genérica de manual, sem apontar o mecanismo do slogan).'
       ],
-      atalho: 'A alternativa E é a mais tentadora: é a definição de manual da função poética, correta como definição, mas não responde ao comando, que pede o mecanismo desta capa. Definição não é evidência.'
+      atalho: 'A alternativa E é a mais tentadora: é a definição de manual da função poética (correta em tese), mas não responde ao comando, que pede o mecanismo concreto deste slogan. Definição não é evidência.'
     }
   ],
 
@@ -189,6 +188,19 @@ window.MISSOES['por-05'] = {
       },
       correta: 'C',
       comentario: 'O verso afirma que a cidade não mora mais no eu lírico: expressa um estado interior de quem fala. Os outros descrevem paisagem ou movimento, e o E chama pessoas (vocativo, função conativa).'
+    },
+    {
+      ano: 'ENEM · Base TRI',
+      enunciado: '<p><b>Doe sangue, doe tempo de vida</b></p><p>Você sabia que uma única doação pode salvar até quatro pessoas? Em períodos de férias e feriados prolongados, os estoques dos hemocentros caem drasticamente. Procure o posto de coleta mais próximo, leve um documento oficial com foto e convide um amigo para ir com você. Não espere que alguém próximo precise: faça parte dessa corrente hoje mesmo.</p><p class="q-fonte">Texto elaborado para treino de funções da linguagem no padrão ENEM.</p><p>Nesse texto de campanha comunitária, predomina a função conativa (apelativa) da linguagem, evidenciada sobretudo pelo(a)</p>',
+      alternativas: {
+        A: 'exposição de relatos íntimos que colocam em relevo os sentimentos do enunciador.',
+        B: 'interpelação direta ao leitor por meio de verbos no imperativo e da forma "você".',
+        C: 'definição de termos técnicos relacionados aos procedimentos médicos de transfusão.',
+        D: 'verificação repetida do funcionamento do canal para manter o contato com o público.',
+        E: 'emprego exclusivo de terceira pessoa para relatar dados estatísticos de forma neutra.'
+      },
+      correta: 'B',
+      comentario: 'O texto dirige-se diretamente ao receptor ("Você sabia...", "com você") e utiliza verbos no imperativo ("Doe", "Procure", "leve", "convide", "Não espere", "faça") para induzir um comportamento: marcas clássicas da função conativa. A descreve a emotiva; C, a metalinguística; D, a fática; E, a referencial.'
     }
   ]
 };

@@ -1,5 +1,5 @@
 /* Missão · Física 01 · Eletricidade
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas). */
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto, tabela ou gráfico por dados). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['fis-01'] = {
   id: 'fis-01',
@@ -85,7 +85,7 @@ window.MISSOES['fis-01'] = {
     {
       questao: {
         ano: 'ENEM 2025',
-        enunciado: '<p>Em sua maioria, os equipamentos eletrônicos domésticos demandam baixa potência elétrica em corrente contínua. Para alimentá-los, uma fonte externa ou embutida transforma a corrente alternada em corrente contínua de baixa tensão. Entretanto, cada equipamento tem suas especificidades, e muitas vezes não é possível simplesmente trocar essas fontes sem levar em conta a tensão, a corrente ou a potência elétrica de saída.</p><p>Considere um equipamento de resistência elétrica R<sub>C</sub> que funciona corretamente apenas em um dado valor de tensão. Porém, a única fonte de alimentação disponível fornece uma tensão 20% superior à tensão recomendada. Para adaptar essa fonte ao aparelho, a associação de um resistor de proteção R<sub>P</sub>, de potência adequada, se faz necessária.</p><p>A configuração adequada do circuito e o valor do resistor de proteção, em relação ao valor da resistência do equipamento, são:</p><p class="q-fonte">As alternativas originais são esquemas de circuito; aqui elas aparecem descritas em texto.</p>',
+        enunciado: '<p>Em sua maioria, os equipamentos eletrônicos domésticos demandam baixa potência elétrica em corrente contínua. Para alimentá-los, uma fonte externa ou embutida transforma a corrente alternada em corrente contínua de baixa tensão. Entretanto, cada equipamento tem suas especificidades, e muitas vezes não é possível simplesmente trocar essas fontes sem levar em conta a tensão, a corrente ou a potência elétrica de saída.</p><p>Considere um equipamento de resistência elétrica R<sub>C</sub> que funciona corretamente apenas em um dado valor de tensão. Porém, a única fonte de alimentação disponível fornece uma tensão 20% superior à tensão recomendada. Para adaptar essa fonte ao aparelho, a associação de um resistor de proteção R<sub>P</sub>, de potência adequada, se faz necessária.</p><p>A configuração adequada do circuito e o valor do resistor de proteção, em relação ao valor da resistência do equipamento, são:</p>',
         alternativas: {
           A: 'R<sub>P</sub> em série com o equipamento, com R<sub>P</sub> = 1,2 · R<sub>C</sub>.',
           B: 'R<sub>P</sub> em série com o equipamento, com R<sub>P</sub> = 2,2 · R<sub>C</sub>.',
@@ -128,10 +128,60 @@ window.MISSOES['fis-01'] = {
     },
     {
       ano: 'ENEM 2020',
-      enunciado: '<p>Um estudante tem uma fonte de tensão com corrente contínua que opera em tensão fixa de 12 V. Como precisa alimentar equipamentos que operam em tensões menores, ele emprega quatro resistores de 100 Ω para construir um divisor de tensão. Obtém-se este divisor associando os resistores em série, entre os pontos A, B, C, D e E, nessa ordem (um resistor entre A e B, outro entre B e C, outro entre C e D e outro entre D e E), com a fonte ligada entre A e E. Os aparelhos podem ser ligados entre os pontos A, B, C, D e E, dependendo da tensão especificada.</p><p>Ele tem um equipamento que opera em 9,0 V com uma resistência interna de 10 kΩ.</p><p>Entre quais pontos do divisor de tensão esse equipamento deve ser ligado para funcionar corretamente e qual será o valor da intensidade da corrente nele estabelecida?</p><p class="q-fonte">A figura original foi substituída pela descrição da montagem.</p>',
+      enunciado: '<p>Um estudante tem uma fonte de tensão com corrente contínua que opera em tensão fixa de 12 V. Como precisa alimentar equipamentos que operam em tensões menores, ele emprega quatro resistores de 100 Ω para construir um divisor de tensão. Obtém-se este divisor associando os resistores em série, entre os pontos A, B, C, D e E, nessa ordem (um resistor entre A e B, outro entre B e C, outro entre C e D e outro entre D e E), com a fonte ligada entre A e E. Os aparelhos podem ser ligados entre os pontos A, B, C, D e E, dependendo da tensão especificada.</p><p>Ele tem um equipamento que opera em 9,0 V com uma resistência interna de 10 kΩ.</p><p>Entre quais pontos do divisor de tensão esse equipamento deve ser ligado para funcionar corretamente e qual será o valor da intensidade da corrente nele estabelecida?</p>',
       alternativas: { A: 'Entre A e C; 30 mA.', B: 'Entre B e E; 30 mA.', C: 'Entre A e D; 1,2 mA.', D: 'Entre B e E; 0,9 mA.', E: 'Entre A e E; 0,9 mA.' },
       correta: 'D',
       comentario: 'Os quatro resistores em série somam 400 Ω, e cada um fica com 3 V. Os 9 V pedem um trecho de três resistores, como de B a E. A corrente no equipamento é 9 ÷ 10 000 = 0,9 mA. A alternativa B usa a corrente do divisor (12/400 = 30 mA), e não a do aparelho.'
+    },
+    {
+      ano: 'ENEM · Base TRI',
+      enunciado: '<p>Durante uma tempestade com descargas atmosféricas intensas, recomenda-se que pessoas em áreas abertas permaneçam no interior de veículos fechados de carroceria metálica, sem tocar nas partes de metal. Esse mesmo princípio físico é empregado em laboratórios de precisão, nos quais equipamentos sensíveis são envolvidos por malhas metálicas aterradas para evitar interferências eletromagnéticas externas.</p><p>A proteção obtida no interior da carroceria metálica ou da malha condutora deve-se ao fato de que</p>',
+      alternativas: {
+        A: 'os pneus de borracha isolam completamente o carro do solo, impedindo que a descarga elétrica atinja o veículo.',
+        B: 'as cargas elétricas se distribuem pela superfície externa do condutor metálico, mantendo nulo o campo elétrico em seu interior.',
+        C: 'os prótons livres do metal migram para o centro da carroceria e neutralizam a corrente elétrica da descarga.',
+        D: 'o ar aprisionado dentro do veículo transforma-se em supercondutor e desvia a corrente elétrica para fora.',
+        E: 'o metal absorve toda a carga elétrica da descarga e a converte imediatamente em campo magnético uniforme interno.'
+      },
+      correta: 'B',
+      comentario: 'Trata-se da blindagem eletrostática (gaiola de Faraday): os elétrons livres do condutor se redistribuem na superfície externa e cancelam o campo elétrico interno. A alternativa A é o mito clássico dos pneus — um raio que atravessou quilômetros de ar não é barrado por centímetros de borracha —, e C erra ao dizer que prótons se movem.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Uma família de quatro pessoas toma, cada uma, um banho diário de 15 minutos utilizando um chuveiro elétrico ligado a uma rede de 220 V. O aparelho possui uma chave seletora com duas posições: "Inverno" (5 500 W) e "Verão" (3 300 W). Para reduzir os gastos na conta de energia elétrica, a família decide manter a chave na posição "Verão" durante todo um mês de 30 dias.</p><p>Considerando a tarifa de R$ 0,80 por kWh, qual será a economia mensal obtida e o que ocorreu com a resistência elétrica do chuveiro ao mudar de "Inverno" para "Verão"?</p>',
+      alternativas: {
+        A: 'R$ 52,80, pois a resistência elétrica do chuveiro aumentou.',
+        B: 'R$ 52,80, pois a resistência elétrica do chuveiro diminuiu.',
+        C: 'R$ 13,20, pois a resistência elétrica do chuveiro aumentou.',
+        D: 'R$ 79,20, pois a resistência elétrica do chuveiro diminuiu.',
+        E: 'R$ 132,00, pois a resistência elétrica do chuveiro aumentou.'
+      },
+      correta: 'A',
+      comentario: 'Os quatro banhos somam 4 × 15 min = 1 hora por dia, ou 30 h em 30 dias. A redução de potência é 5 500 − 3 300 = 2 200 W = 2,2 kW. A energia economizada vale ΔE = 2,2 × 30 = 66 kWh, que a R$ 0,80/kWh corresponde a R$ 52,80. Como a tensão é fixa (220 V) e P = V²/R, reduzir a potência exige aumentar a resistência elétrica (B inverte essa relação, e C esquece de multiplicar pelas 4 pessoas).'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Em uma bancada de testes, um técnico levantou as curvas características de tensão elétrica (V) em função da corrente elétrica (i) para dois resistores ôhmicos, A e B, conforme apresentado no gráfico.</p><p>Em seguida, o técnico associa esses dois resistores em <b>paralelo</b> e liga o conjunto a uma fonte de tensão contínua constante de 30 V.</p><p>Nessa associação em paralelo, a potência elétrica total dissipada pelo conjunto de resistores é igual a</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Curvas características dos resistores A e B',
+        xLabel: 'Corrente elétrica i (A)',
+        yLabel: 'Tensão elétrica V (V)',
+        x: [0, 1, 2, 3, 4],
+        series: [
+          { label: 'Resistor A', data: [0, 10, 20, 30, 40] },
+          { label: 'Resistor B', data: [0, 15, 30, 45, 60] }
+        ]
+      },
+      alternativas: {
+        A: '36 W.',
+        B: '90 W.',
+        C: '150 W.',
+        D: '120 W.',
+        E: '60 W.'
+      },
+      correta: 'C',
+      comentario: 'Pelo gráfico, R_A = V/i = 40/4 = 10 Ω e R_B = 60/4 = 15 Ω. Em paralelo sob 30 V, ambos recebem 30 V: a corrente em A é 30/10 = 3,0 A e em B é 30/15 = 2,0 A (também visível direto no gráfico em V = 30 V!). A corrente total é 5,0 A e a potência total é P = V · i = 30 × 5,0 = 150 W. A alternativa A (36 W) corresponde à associação em série (R_eq = 25 Ω), enquanto B e E são as potências individuais.'
     }
   ]
 };

@@ -177,6 +177,27 @@
         alternativas: { A: '4', B: '8', C: '14', D: '21', E: '30' },
         correta: 'D',
         comentario: 'A 60 km/h, os gráficos dão 10 km/m³ (GNV) e 8 km/L (gasolina). Cada metade tem 120 km: 12 m³ × R$ 2 = R$ 24 de GNV e 15 L × R$ 3 = R$ 45 de gasolina. Diferença: R$ 21.'
+      },
+      {
+        ano: 'ENEM · 780+',
+        enunciado: '<p>Uma biblioteca registrou a quantidade de livros emprestados no mês por seus 120 leitores ativos, conforme o gráfico de barras abaixo. Para atingir a meta institucional de média exatamente igual a 3,0 livros por leitor, a coordenação vai promover uma campanha de incentivo com um novo grupo de leitores cadastrados, em que cada novo leitor retirará exatamente 5 livros, mantendo-se os registros dos 120 leitores atuais.</p><p>Quantos novos leitores precisam participar dessa campanha para atingir a meta, e qual será a nova mediana de livros emprestados por leitor após a inclusão desse grupo?</p>',
+        grafico: {
+          tipo: 'bar',
+          titulo: 'Distribuição dos 120 leitores por livros emprestados',
+          xLabel: 'Livros emprestados',
+          yLabel: 'Número de leitores',
+          x: ['1', '2', '3', '4', '5'],
+          y: [30, 40, 20, 20, 10]
+        },
+        alternativas: {
+          A: '12 leitores, e a nova mediana será 2.',
+          B: '20 leitores, e a nova mediana será 2.',
+          C: '30 leitores, e a nova mediana será 3.',
+          D: '30 leitores, e a nova mediana será 2.',
+          E: '60 leitores, e a nova mediana será 3.'
+        },
+        correta: 'C',
+        comentario: 'Total inicial de livros: 1·30 + 2·40 + 3·20 + 4·20 + 5·10 = 300 livros para 120 leitores. Com n novos leitores retirando 5 livros cada: (300 + 5n)/(120 + n) = 3 → 300 + 5n = 360 + 3n → 2n = 60 → n = 30 leitores. O novo total passa a 150 leitores (posições centrais 75 e 76). Acumulando: 30 (1 livro), 70 (até 2 livros) e 90 (até 3 livros); logo as posições 75 e 76 caem em 3 livros. A alternativa A divide o déficit de 60 livros por 5 sem incluir os novos leitores no denominador, e a D esquece de atualizar a mediana.'
       }
     ]
   };

@@ -147,6 +147,13 @@ window.MISSOES['geo-04'] = {
       alternativas: { A: 'expansão do setor extrativista.', B: 'incremento da atividade agrícola.', C: 'diversificação da matriz energética.', D: 'fortalecimento da pesquisa científica.', E: 'monitoramento do fluxo alfandegário.' },
       correta: 'D',
       comentario: 'A assimetria está no tipo de produto: básico contra industrializado de alto valor. Mais extração (A) ou mais lavoura (B) aprofundam o problema. Pesquisa científica é o que permite produzir e exportar valor agregado.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Criado em 1945, o Conselho de Segurança das Nações Unidas é o único órgão da ONU com poder de aprovar resoluções vinculantes sobre paz e segurança internacionais. Sua estrutura mantém cinco membros permanentes com direito de veto — Estados Unidos, Rússia, China, França e Reino Unido —, deixando sem representação permanente regiões inteiras como a América Latina e a África. Desde a década de 2000, países reunidos no chamado G4 (Brasil, Alemanha, Índia e Japão) articulam propostas de ampliação desse núcleo decisório.</p><p>A principal crítica dirigida à estrutura atual do Conselho de Segurança da ONU, expressa por articulações como a do G4, refere-se à</p>',
+      alternativas: { A: 'manutenção de uma hierarquia decisória herdada do pós-Segunda Guerra em um mundo multipolar.', B: 'ausência de mecanismos jurídicos que reconheçam o voto igualitário na Assembleia Geral.', C: 'subordinação das decisões militares da ONU às normas comerciais da União Europeia.', D: 'exclusão das potências nucleares europeias da condição de membros permanentes.', E: 'substituição do sistema multilateral por uma única moeda administrada pelo BRICS.' },
+      correta: 'A',
+      comentario: 'O núcleo permanente com poder de veto reflete os vencedores da Segunda Guerra Mundial (1945) e não acompanha o peso demográfico, econômico e geopolítico atual em uma ordem multipolar. A alternativa B erra porque na Assembleia Geral cada país já tem direito a um voto igual; D erra porque França e Reino Unido ocupam assentos permanentes.'
     }
   ]
 };

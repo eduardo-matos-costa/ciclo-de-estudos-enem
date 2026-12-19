@@ -167,6 +167,32 @@ window.MISSOES['por-03'] = {
       },
       correta: 'E',
       comentario: 'Ordens mendicantes, jograis, peregrinos, vagabundos, correios com selos: "graças a tudo isso" a circulação era intensa. A A isola a velocidade, que o próprio texto relativiza (um cavalo fazia 30 km por dia).'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p><b>Como o cérebro faz faxina durante o sono</b></p><p>Durante décadas, acreditou-se que dormir servia apenas para poupar energia e consolidar memórias. Na última década, porém, neurocientistas descobriram um sistema de limpeza cerebral batizado de sistema glinfático. Enquanto estamos acordados, o intenso trabalho dos neurônios produz resíduos metabólicos que se acumulam no espaço entre as células. Ao adormecermos profundamente, as células de sustentação do cérebro se contraem ligeiramente, abrindo canais por onde o líquido cefalorraquidiano circula com muito mais vazão.</p><p>Para explicar o processo a leigos, pesquisadores costumam compará-lo à lavagem das ruas de uma metrópole durante a madrugada: quando o trânsito diminui, os caminhões-pipa conseguem percorrer avenidas que ficam congestionadas de dia. Quando o sono é cronicamente reduzido, essa limpeza fica incompleta, o que ajuda a explicar por que noites maldormidas afetam a atenção, o humor e, em longo prazo, aumentam o risco de doenças neurodegenerativas.</p><p class="q-fonte">Texto elaborado para treino de divulgação científica no padrão ENEM.</p><p>Nesse texto de divulgação científica, o recurso da comparação com a lavagem das ruas de uma metrópole tem a função principal de</p>',
+      alternativas: {
+        A: 'comprovar estatisticamente a relação entre privação de sono e doenças neurodegenerativas.',
+        B: 'criticar o ritmo acelerado das grandes cidades como a principal causa da insônia moderna.',
+        C: 'tornar compreensível ao leitor não especialista um mecanismo fisiológico complexo.',
+        D: 'substituir a terminologia científica por expressões informais para entreter o público.',
+        E: 'demonstrar que o cérebro interrompe totalmente sua atividade elétrica durante a madrugada.'
+      },
+      correta: 'C',
+      comentario: 'Na divulgação científica, a analogia traduz o funcionamento técnico (fluxo do líquido cefalorraquidiano no sistema glinfático) para uma cena cotidiana sem abrir mão da precisão. Não há dados estatísticos (A), nem crítica ao ritmo urbano (B); o texto mantém termos técnicos como "sistema glinfático" e "líquido cefalorraquidiano" (D) e não diz que a atividade elétrica cessa (E).'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Até a década de 1980, era comum que eletrodomésticos viessem acompanhados de diagramas elétricos no manual para facilitar consertos em oficinas de bairro. Hoje, a situação se inverteu em grande parte da indústria de eletrônicos: baterias são coladas à carcaça, parafusos padronizados deram lugar a peças exclusivas e atualizações de sistema deixam aparelhos de três ou quatro anos lentos demais para tarefas básicas. Em muitos casos, o orçamento de um reparo oficial chega a 70% do preço de um modelo novo.</p><p>Diante desse cenário, parlamentos europeus e associações de consumidores passaram a discutir leis pelo "direito ao reparo", que obrigam fabricantes a disponibilizar peças de reposição por até dez anos e a informar na embalagem um índice de reparabilidade. Segundo relatório da ONU, o mundo gerou 62 milhões de toneladas de resíduos eletrônicos em 2022, volume que cresce cinco vezes mais rápido do que a reciclagem formal desses equipamentos.</p><p class="q-fonte">Texto elaborado para treino de interpretação de texto informativo no padrão ENEM.</p><p>Sem adotar tom explicitamente opinativo, o encadeamento dos dados e fatos apresentados no texto evidencia uma crítica ao(à)</p>',
+      alternativas: {
+        A: 'modelo produtivo que encurta a vida útil dos aparelhos e amplia o lixo eletrônico.',
+        B: 'desinteresse das oficinas de bairro em se atualizar para consertar novas tecnologias.',
+        C: 'ineficiência das leis europeias na regulação do comércio internacional de eletrônicos.',
+        D: 'incapacidade dos consumidores de compreender diagramas elétricos presentes nos manuais.',
+        E: 'custo elevado dos materiais reciclados empregados na fabricação de baterias modernas.'
+      },
+      correta: 'A',
+      comentario: 'Ao contrastar o passado (manuais com diagramas) com o presente (baterias coladas, reparo caro, atualizações que deixam aparelhos lentos) e fechar com o dado da ONU sobre 62 milhões de toneladas de resíduos eletrônicos, o texto denuncia o modelo de encurtamento da vida útil dos produtos (obsolescência) e seu impacto ambiental. B, C, D e E atribuem causas ou julgamentos ausentes do texto.'
     }
   ]
 };

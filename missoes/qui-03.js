@@ -73,7 +73,7 @@ window.MISSOES['qui-03'] = {
     {
       questao: {
         ano: 'ENEM 2017',
-        enunciado: '<p>O ácido acetilsalicílico, AAS (massa molar igual a 180 g/mol), é sintetizado a partir da reação do ácido salicílico (massa molar igual a 138 g/mol) com anidrido acético, usando-se ácido sulfúrico como catalisador, conforme a equação química:</p><p class="q-eq">C₇H₆O₃ + C₄H₆O₃ → C₉H₈O₄ + C₂H₄O₂</p><p class="q-fonte">Ácido salicílico + anidrido acético → AAS + ácido acético. Na prova original aparecem as fórmulas estruturais.</p><p>Após a síntese, o AAS é purificado e o rendimento final é de aproximadamente 50%. Devido às suas propriedades farmacológicas (antitérmico, analgésico, anti-inflamatório e antitrombótico), o AAS é utilizado como medicamento na forma de comprimidos, nos quais se emprega tipicamente uma massa de 500 mg dessa substância.</p><p>Uma indústria farmacêutica pretende fabricar um lote de 900 mil comprimidos, de acordo com as especificações do texto. Qual é a massa de ácido salicílico, em kg, que deve ser empregada para esse fim?</p>',
+        enunciado: '<p>O ácido acetilsalicílico, AAS (massa molar igual a 180 g/mol), é sintetizado a partir da reação do ácido salicílico (massa molar igual a 138 g/mol) com anidrido acético, usando-se ácido sulfúrico como catalisador, conforme a equação química:</p><p class="q-eq">C₇H₆O₃ + C₄H₆O₃ → C₉H₈O₄ + C₂H₄O₂</p><p class="q-fonte">Ácido salicílico (C₇H₆O₃) + anidrido acético (C₄H₆O₃) → AAS (C₉H₈O₄) + ácido acético (C₂H₄O₂).</p><p>Após a síntese, o AAS é purificado e o rendimento final é de aproximadamente 50%. Devido às suas propriedades farmacológicas (antitérmico, analgésico, anti-inflamatório e antitrombótico), o AAS é utilizado como medicamento na forma de comprimidos, nos quais se emprega tipicamente uma massa de 500 mg dessa substância.</p><p>Uma indústria farmacêutica pretende fabricar um lote de 900 mil comprimidos, de acordo com as especificações do texto. Qual é a massa de ácido salicílico, em kg, que deve ser empregada para esse fim?</p>',
         alternativas: { A: '293', B: '345', C: '414', D: '690', E: '828' },
         correta: 'D'
       },
@@ -142,6 +142,13 @@ window.MISSOES['qui-03'] = {
       alternativas: { A: '2,7 kg.', B: '3,0 kg.', C: '4,1 kg.', D: '4,5 kg.', E: '5,0 kg.' },
       correta: 'E',
       comentario: '9,3 kg de Nb = 100 mol. A proporção 10 Al para 6 Nb dá 166,7 mol de Al = 4,5 kg. Com o excesso de 10%: 4,5 × 1,1 ≈ 5,0 kg. A alternativa D é de quem esqueceu o excesso; a A é de quem usou proporção 1 para 1.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>A cal virgem (CaO), amplamente utilizada na construção civil e na correção da acidez de solos agrícolas, é produzida industrialmente pela calcinação de rocha calcária, conforme a equação balanceada:</p><p class="q-eq">CaCO₃(s) → CaO(s) + CO₂(g)</p><p>Em um lote de produção, um forno industrial recebe 500 kg de rocha calcária com 80% de pureza em CaCO₃, operando com rendimento de 75%. Considere as massas molares: CaCO₃ = 100 g/mol; CaO = 56 g/mol; CO₂ = 44 g/mol.</p><p>A massa de cal virgem (CaO) efetivamente produzida nesse lote é igual a</p>',
+      alternativas: { A: '132 kg.', B: '168 kg.', C: '210 kg.', D: '224 kg.', E: '299 kg.' },
+      correta: 'B',
+      comentario: 'Pureza age na entrada: 80% de 500 kg = 400 kg de CaCO₃ puro, o que equivale a 4,0 kmol (400 ÷ 100). Pela proporção 1 : 1, o rendimento teórico seria 4,0 kmol de CaO = 4,0 × 56 = 224 kg. Como a pergunta é quanto de produto sai, multiplica-se pelo rendimento na saída: 224 × 0,75 = 168 kg. Os distratores correspondem a calcular CO₂ (A), ignorar a pureza (C), ignorar o rendimento (D) ou dividir pelo rendimento em vez de multiplicar (E).'
     }
   ]
 };

@@ -1,5 +1,5 @@
 /* Missão · Física 06 · Energia, trabalho e potência
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas). */
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto, tabela ou gráfico por dados). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['fis-06'] = {
   id: 'fis-06',
@@ -142,6 +142,27 @@ window.MISSOES['fis-06'] = {
       alternativas: { A: '8', B: '10', C: '80', D: '100', E: '1 000' },
       correta: 'A',
       comentario: 'Horas de cruzeiro: 80% de 1 000 = 800 h. Dose: 800 × 2 μSv = 1 600 μSv = 1,6 mSv. Em radiografias: 1,6 ÷ 0,2 = 8. Quem esquece os 80% acha 10.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Em uma linha de testes industriais, um carrinho de massa 8,0 kg, inicialmente em repouso sobre um trilho horizontal sem atrito, é impulsionado por um atuador pneumático que aplica uma força horizontal variável na mesma direção e sentido do deslocamento. O gráfico mostra a intensidade da força aplicada F (em N) em função do deslocamento d (em m).</p><p>Ao final dos 10 m de percurso, o trabalho total realizado pela força e a velocidade escalar atingida pelo carrinho valem, respectivamente,</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Força aplicada em função do deslocamento',
+        xLabel: 'Deslocamento d (m)',
+        yLabel: 'Força F (N)',
+        x: [0, 2, 4, 6, 8, 10],
+        y: [0, 12, 24, 24, 12, 0]
+      },
+      alternativas: {
+        A: '48 J e 3,5 m/s.',
+        B: '144 J e 12 m/s.',
+        C: '144 J e 6,0 m/s.',
+        D: '240 J e 7,7 m/s.',
+        E: '144 J e 36 m/s.'
+      },
+      correta: 'C',
+      comentario: 'Em um gráfico F × d, o trabalho é igual à área sob a curva: um trapézio de base maior 10 m, base menor 2 m (de 4 m a 6 m) e altura 24 N, resultando em W = (10 + 2) × 24 ÷ 2 = 144 J. Pelo teorema trabalho–energia cinética, como o carrinho partiu do repouso sem atrito: W = m · v² / 2 ⇒ 144 = 8,0 · v² / 2 ⇒ v² = 36 ⇒ v = 6,0 m/s. A alternativa D multiplica F_máx × d_total (24 × 10 = 240 J), e E esquece de extrair a raiz quadrada.'
     }
   ]
 };

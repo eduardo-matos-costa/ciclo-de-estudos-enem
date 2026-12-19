@@ -173,6 +173,18 @@ window.MISSOES['red-c4'] = {
       },
       correta: 'B',
       comentario: 'A escada pede, para 200, "repertório diversificado de recursos coesivos". Correto, mas sempre igual, é repertório pouco diversificado, típico de 120 ou 160.'
+    },
+    {
+      ano: 'Diagnóstico · ambiguidade na referenciação',
+      enunciado: '<p>Leia o trecho abaixo e identifique o problema de coesão:</p><blockquote>O prefeito se reuniu com o secretário de educação após a denúncia dos professores sobre a falta de merenda. Em seguida, ele afirmou à imprensa que sua gestão revisaria todos os contratos.</blockquote>',
+      alternativas: {
+        A: 'Referenciação ambígua: o pronome "ele" pode retomar tanto "o prefeito" quanto "o secretário de educação".',
+        B: 'Conectivo temporal inadequado em "Em seguida", que deveria ser substituído por "Portanto".',
+        C: 'Excesso de paragrafação, que fragmenta a continuidade entre as frases.',
+        D: 'Repetição excessiva da mesma palavra ao longo dos dois períodos.'
+      },
+      correta: 'A',
+      comentario: 'Quando há dois referentes masculinos singulares antes do pronome ("o prefeito" e "o secretário"), o uso de "ele" gera ambiguidade e obriga o leitor a reler a frase. Para manter a coesão clara, o ideal é retomar o referente com uma expressão precisa, como "o chefe do Executivo municipal" ou "o titular da pasta".'
     }
   ]
 };

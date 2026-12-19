@@ -149,6 +149,13 @@ window.MISSOES['geo-06'] = {
       alternativas: { A: 'Promover a ocupação rural.', B: 'Favorecer a liberdade religiosa.', C: 'Descentralizar a gestão pública.', D: 'Incentivar a pluralidade cultural.', E: 'Assegurar a integridade territorial.' },
       correta: 'E',
       comentario: 'Região de fronteira, com recursos estratégicos e maioria de outra etnia: aumentar a presença Han reforça o controle de Pequim sobre o território. A política reduz a diversidade local, o que derruba B e D.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p><b>Evolução de indicadores demográficos selecionados no Brasil (IBGE)</b></p><table class="q-tab"><tr><th>Indicador</th><th>2000</th><th>2023</th><th>Projeção para 2050</th></tr><tr><td>Taxa de fecundidade (filhos por mulher)</td><td>2,4</td><td>1,57</td><td>1,5</td></tr><tr><td>Esperança de vida ao nascer (anos)</td><td>70,4</td><td>76,4</td><td>81,1</td></tr><tr><td>Participação de pessoas com 60 anos ou mais</td><td>8,7%</td><td>15,6%</td><td>30,0%</td></tr></table><p>A dinâmica demográfica expressa pelos indicadores do IBGE aponta o encerramento gradual do bônus demográfico brasileiro e impõe ao Estado o desafio de</p>',
+      alternativas: { A: 'conter uma explosão de nascimentos mediante políticas antinatalistas obrigatórias.', B: 'reduzir os investimentos em saúde crônica devido ao rejuvenescimento da base etária.', C: 'reestruturar a previdência social e as políticas públicas de cuidados de longa duração.', D: 'reverter o envelhecimento populacional impedindo o acesso feminino ao ensino superior.', E: 'ampliar a razão de dependência infantil como estratégia para equilibrar as contas públicas.' },
+      correta: 'C',
+      comentario: 'A fecundidade abaixo da taxa de reposição (2,1) combinada à maior esperança de vida faz o percentual de idosos quase dobrar até 2050, elevando a razão de dependência idosa. Isso exige adaptar a previdência (menos contribuintes por aposentado), a atenção a doenças crônicas e o cuidado de longa duração. A e B contradizem frontalmente os números da tabela.'
     }
   ]
 };

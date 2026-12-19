@@ -143,6 +143,13 @@ window.MISSOES['his-03'] = {
       alternativas: { A: 'adotar currículo e método padronizado.', B: 'rejeitar ideologias e costumes orientais.', C: 'possuir organização e função mercantil.', D: 'transmitir técnicas e valores ecumênicos.', E: 'agregar tradição e conhecimento científico.' },
       correta: 'E',
       comentario: 'O texto trata a universidade como instituição que atravessou os séculos (tradição) e como a grande realização intelectual do período (conhecimento). Nada fala em padronização, comércio ou rejeição do Oriente.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p><b>Estrutura social aproximada da pólis de Atenas (século V a.C.)</b></p><table class="q-tab"><tr><th>Grupo social</th><th>Condição jurídica</th><th>Participação na Eclésia (Assembleia)</th></tr><tr><td>Cidadãos (homens adultos, filhos de pais atenienses)</td><td>Livres, com direito à posse de terra</td><td>Plena (cerca de 10% a 15% dos habitantes)</td></tr><tr><td>Mulheres e crianças de famílias cidadãs</td><td>Livres, sob tutela masculina</td><td>Excluídas das decisões políticas</td></tr><tr><td>Metecos (estrangeiros residentes)</td><td>Livres, sujeitos a tributos e serviço militar</td><td>Excluídos; proibidos de possuir terras</td></tr><tr><td>Escravizados</td><td>Propriedade privada ou pública; base produtiva</td><td>Sem direitos civis nem políticos</td></tr></table><p>A análise da estrutura social ateniense apresentada no quadro evidencia que o funcionamento da democracia direta na pólis clássica apoiava-se no(a)</p>',
+      alternativas: { A: 'universalização do sufrágio entre todos os habitantes livres do território.', B: 'separação entre cidadania política e critérios de origem familiar.', C: 'coexistência entre participação direta restrita e trabalho compulsório.', D: 'substituição da assembleia popular por representantes eleitos por renda.', E: 'equiparação jurídica entre estrangeiros residentes e proprietários locais.' },
+      correta: 'C',
+      comentario: 'O quadro mostra que apenas uma minoria (homens adultos filhos de atenienses) exercia a democracia direta, enquanto mulheres, metecos e escravizados ficavam fora das decisões e o trabalho escravo sustentava a produção. A e E erram porque mulheres e metecos eram livres mas excluídos; D confunde democracia direta com representativa.'
     }
   ]
 };

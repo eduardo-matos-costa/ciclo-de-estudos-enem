@@ -187,6 +187,18 @@ window.MISSOES['red-c2'] = {
       },
       correta: 'C',
       comentario: 'Desrespeitar os direitos humanos zera só a Competência 5; as outras quatro continuam sendo avaliadas. Identificação fora do lugar, texto de até 7 linhas e outro tipo textual zeram a prova inteira.'
+    },
+    {
+      ano: 'Diagnóstico · repertório produtivo',
+      enunciado: '<p>Tema: <b>"Desafios para a valorização de comunidades e povos tradicionais no Brasil"</b>. Leia o trecho de um desenvolvimento:</p><blockquote>A Constituição Federal de 1988, em seu artigo 215, assegura a todos o pleno exercício dos direitos culturais e determina a proteção às manifestações indígenas, afro-brasileiras e de outros grupos participantes do processo civilizatório. Entretanto, quando terras quilombolas aguardam décadas por titulação e saberes tradicionais ficam fora das escolas, essa garantia legal deixa de se cumprir na prática, perpetuando a invisibilidade dessas comunidades.</blockquote><p>Como a C2 avalia o uso do repertório nesse trecho?</p>',
+      alternativas: {
+        A: 'Repertório de bolso, porque a Constituição Federal não pode ser citada na redação do ENEM.',
+        B: 'Cópia dos textos motivadores, o que trava automaticamente a C2 em 80 pontos.',
+        C: 'Tangenciamento, porque cita povos quilombolas em vez de falar apenas de indígenas.',
+        D: 'Repertório legitimado, pertinente e produtivo, pois a norma constitucional é explicada e articulada ao recorte do tema.'
+      },
+      correta: 'D',
+      comentario: 'A Constituição pode sim ser usada como repertório produtivo — o que a torna "de bolso" é citá-la de forma vaga e genérica. Aqui, o trecho especifica o artigo 215 (proteção às manifestações culturais) e o contrasta diretamente com a falta de titulação quilombola e a ausência desses saberes nas escolas, articulando o repertório ao tema.'
     }
   ]
 };

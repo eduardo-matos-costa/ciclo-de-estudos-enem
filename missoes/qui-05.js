@@ -82,7 +82,7 @@ window.MISSOES['qui-05'] = {
     {
       questao: {
         ano: 'ENEM 2020',
-        enunciado: '<p>Um microempresário do ramo de cosméticos utiliza óleos essenciais e quer produzir um creme com fragrância de rosas. O principal componente do óleo de rosas tem cadeia poli-insaturada e hidroxila em carbono terminal. O catálogo dos óleos essenciais apresenta, para escolha da essência, estas estruturas químicas.</p><p class="q-fonte">Na prova as cinco estruturas vêm desenhadas. Aqui elas aparecem descritas:</p><ul><li><b>1</b>: cadeia aberta com duas ligações duplas, terminando em CH₂OH.</li><li><b>2</b>: cadeia aberta com duas ligações duplas, terminando em CHO.</li><li><b>3</b>: anel com OH ligado a um carbono do meio do anel.</li><li><b>4</b>: anel aromático com OH ligado direto ao anel.</li><li><b>5</b>: estrutura com anel aromático e um grupo CHO.</li></ul><p>Qual substância o empresário deverá utilizar?</p>',
+        enunciado: '<p>Um microempresário do ramo de cosméticos utiliza óleos essenciais e quer produzir um creme com fragrância de rosas. O principal componente do óleo de rosas tem cadeia poli-insaturada e hidroxila em carbono terminal. O catálogo dos óleos essenciais apresenta, para escolha da essência, cinco opções com as seguintes características estruturais:</p><ul><li><b>1</b>: cadeia aberta com duas ligações duplas, terminando em CH₂OH.</li><li><b>2</b>: cadeia aberta com duas ligações duplas, terminando em CHO.</li><li><b>3</b>: anel com OH ligado a um carbono do meio do anel.</li><li><b>4</b>: anel aromático com OH ligado direto ao anel.</li><li><b>5</b>: estrutura com anel aromático e um grupo CHO.</li></ul><p>Qual substância o empresário deverá utilizar?</p>',
         alternativas: { A: '1', B: '2', C: '3', D: '4', E: '5' },
         correta: 'A'
       },
@@ -125,17 +125,58 @@ window.MISSOES['qui-05'] = {
   praticar: [
     {
       ano: 'ENEM 2023',
-      enunciado: '<p>O descarte de detergentes comuns nos esgotos domésticos forma uma camada de espuma que impede a entrada de oxigênio na água. Os microrganismos que vivem nessas águas não são capazes de quebrar moléculas ramificadas, o que gera desequilíbrio ambiental nos rios. Na prova, a fórmula mostra um tensoativo de detergente não biodegradável: uma cadeia carbônica cheia de ramificações ligada a um anel aromático, que por sua vez carrega o grupo sulfonato (SO₃⁻ Na⁺).</p><p>Qual modificação química na estrutura desse tensoativo o tornaria um detergente biodegradável?</p>',
+      enunciado: '<p>O descarte de detergentes comuns nos esgotos domésticos forma uma camada de espuma que impede a entrada de oxigênio na água. Os microrganismos que vivem nessas águas não são capazes de quebrar moléculas ramificadas, o que gera desequilíbrio ambiental nos rios. Um tensoativo típico de detergente não biodegradável possui uma cadeia carbônica longa e altamente ramificada ligada a um anel aromático que carrega o grupo polar sulfonato (—SO₃⁻ Na⁺).</p><p>Qual modificação química na estrutura desse tensoativo o tornaria um detergente biodegradável?</p>',
       alternativas: { A: 'Retirar a parte polar da molécula.', B: 'Eliminar as insaturações do anel aromático.', C: 'Trocar o grupo aniônico por um grupo neutro.', D: 'Alterar o grupo aniônico por um grupo catiônico.', E: 'Modificar a cadeia carbônica para cadeia normal.' },
       correta: 'E',
       comentario: 'O próprio texto dá a causa: os microrganismos não quebram cadeias ramificadas. Basta torná-la normal. Mexer na parte polar (A, C, D) estraga justamente o que faz o detergente funcionar.'
     },
     {
       ano: 'ENEM 2024',
-      enunciado: '<p>A nimesulida é um fármaco pouco solúvel em água, utilizado como anti-inflamatório, analgésico e antitérmico. Ela pode ser convertida em uma espécie eletricamente carregada, de maior solubilidade em água, pelo tratamento com uma base de Brönsted-Lowry, isto é, uma espécie capaz de capturar um próton (H⁺). Na prova, a figura mostra a estrutura com os grupamentos indicados: sulfonamida (N–H ligado a um grupo SO₂), metila (CH₃), éter (–O– entre dois anéis), fenila (anel aromático) e nitro (NO₂).</p><p class="q-fonte">GONÇALVES, A. A. et al. Química Nova, n. 3, 2013 (adaptado).</p><p>Na estrutura desse fármaco, o grupamento capaz de reagir com a base de Brönsted-Lowry é o grupo</p>',
+      enunciado: '<p>A nimesulida é um fármaco pouco solúvel em água, utilizado como anti-inflamatório, analgésico e antitérmico. Ela pode ser convertida em uma espécie eletricamente carregada, de maior solubilidade em água, pelo tratamento com uma base de Brönsted-Lowry, isto é, uma espécie capaz de capturar um próton (H⁺). Em sua estrutura molecular estão presentes cinco grupamentos principais: sulfonamida (—NH— ligado a um grupo —SO₂—), metila (—CH₃), éter (—O— ligando dois anéis aromáticos), fenila (anel aromático) e nitro (—NO₂).</p><p class="q-fonte">GONÇALVES, A. A. et al. Química Nova, n. 3, 2013 (adaptado).</p><p>Na estrutura desse fármaco, o grupamento capaz de reagir com a base de Brönsted-Lowry é o grupo</p>',
       alternativas: { A: 'sulfonamida.', B: 'metila.', C: 'fenila.', D: 'nitro.', E: 'éter.' },
       correta: 'A',
       comentario: 'A base captura H⁺, então o grupo precisa ter um hidrogênio ácido para ceder. Só o N–H da sulfonamida serve, tornado ácido pelos dois oxigênios vizinhos do grupo SO₂. Nitro e éter nem têm hidrogênio; os H de metila e fenila não são ácidos.'
+    },
+    {
+      ano: 'ENEM · Base TRI',
+      enunciado: '<p>Quatro compostos orgânicos de massas molares muito próximas — pentano (C₅H₁₂, 72 g/mol), butanona (C₄H₈O, 72 g/mol), butan-1-ol (C₄H₁₀O, 74 g/mol) e ácido propanoico (C₃H₆O₂, 74 g/mol) — apresentam pontos de ebulição drasticamente distintos à pressão de 1 atm, conforme mostra o gráfico.</p><p>A diferença superior a 100 °C entre o ponto de ebulição do pentano e o do ácido propanoico, apesar das massas molares quase idênticas, é explicada principalmente</p>',
+      grafico: {
+        tipo: 'bar',
+        titulo: 'Ponto de ebulição a 1 atm (°C) de compostos com M entre 72 e 74 g/mol',
+        xLabel: 'Substância',
+        yLabel: 'Ponto de ebulição (°C)',
+        x: ['Pentano', 'Butanona', 'Butan-1-ol', 'Ác. propanoico'],
+        y: [36, 80, 118, 141]
+      },
+      alternativas: {
+        A: 'pelo maior número de átomos de carbono presentes na cadeia do ácido propanoico.',
+        B: 'pela formação de ligações de hidrogênio intensas entre moléculas do ácido propanoico, enquanto o pentano interage apenas por forças de dipolo induzido.',
+        C: 'pelo rompimento das ligações covalentes entre carbono e oxigênio durante a ebulição do ácido propanoico.',
+        D: 'pelo caráter predominantemente iônico do ácido propanoico puro no estado líquido.',
+        E: 'pela incapacidade da butanona e do butan-1-ol de estabelecerem interações intermoleculares polares.'
+      },
+      correta: 'B',
+      comentario: 'Com massas molares praticamente iguais, quem decide o ponto de ebulição é a força intermolecular. O ácido propanoico possui grupo —COOH que forma ligações de hidrogênio muito intensas (inclusive dímeros), elevando seu ponto de ebulição a 141 °C; o pentano é apolar e interage só por dipolo induzido (36 °C). Na ebulição rompem-se interações intermoleculares, nunca ligações covalentes (C), e o pentano tem mais carbonos que o ácido propanoico (A).'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Na indústria de alimentos, muitos aromatizantes artificiais são ésteres obtidos por reação de esterificação entre um ácido carboxílico e um álcool, sob catálise ácida. O flavorizante responsável pelo aroma característico de abacaxi é sintetizado a partir da reação entre o ácido butanoico (CH₃—CH₂—CH₂—COOH) e o etanol (CH₃—CH₂—OH), com eliminação de água.</p><p>A fórmula estrutural condensada e o nome IUPAC do éster formado nessa síntese são, respectivamente,</p>',
+      alternativas: {
+        A: 'CH₃—CH₂—COO—CH₂—CH₂—CH₃ e propanoato de propila.',
+        B: 'CH₃—COO—CH₂—CH₂—CH₂—CH₃ e etanoato de butila.',
+        C: 'CH₃—CH₂—CH₂—COO—CH₂—CH₃ e butanoato de etila.',
+        D: 'CH₃—CH₂—CH₂—O—CH₂—CH₃ e etoxipropano.',
+        E: 'CH₃—CH₂—CH₂—CO—CH₂—CH₃ e hexan-3-ona.'
+      },
+      correta: 'C',
+      comentario: 'Na esterificação, o ácido carboxílico entra com a parte acila (que leva o sufixo "-oato"): ácido butanoico (4 carbonos) origina "butanoato" (CH₃—CH₂—CH₂—COO—). O álcool entra com o radical alquila ("de ...ila"): etanol (2 carbonos) origina "de etila" (—CH₂—CH₃). Resultado: CH₃—CH₂—CH₂—COO—CH₂—CH₃, butanoato de etila. A alternativa B inverte ácido e álcool; D e E trocam éster por éter e cetona.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>A atividade biológica de diversos fármacos e substâncias naturais depende da disposição tridimensional de seus átomos. A tabela reúne cinco compostos orgânicos representados por suas fórmulas estruturais condensadas.</p><table class="q-tab"><tr><th>Composto</th><th>Fórmula estrutural condensada</th></tr><tr><td>I</td><td>CH₂=CH—CH₂—CH₃</td></tr><tr><td>II</td><td>CH₃—CH=CH—CH₃</td></tr><tr><td>III</td><td>CH₃—CH(OH)—COOH</td></tr><tr><td>IV</td><td>CH₃—CH(Cl)—CH=CH—CH₃</td></tr><tr><td>V</td><td>(CH₃)₂C=CH—CH(OH)—CH₃</td></tr></table><p>Qual composto da tabela apresenta, simultaneamente, isomeria geométrica (cis-trans) e isomeria óptica?</p>',
+      alternativas: { A: 'I', B: 'II', C: 'III', D: 'IV', E: 'V' },
+      correta: 'D',
+      comentario: 'Para ter isomeria geométrica (cis-trans), cada carbono da dupla C=C precisa ter dois ligantes diferentes entre si; para ter isomeria óptica, a molécula precisa de carbono quiral (sp³ ligado a quatro grupos diferentes). Em IV (CH₃—CH(Cl)—CH=CH—CH₃), cada carbono da dupla liga-se a H e a um grupo carbônico distinto (tem cis-trans) e o carbono do grupo —CH(Cl)— liga-se a —H, —Cl, —CH₃ e —CH=CH—CH₃ (é quiral). Em V há carbono quiral, mas um dos carbonos da dupla possui duas metilas iguais, eliminando a isomeria geométrica; II tem só geométrica; III tem só óptica; I não tem nenhuma.'
     }
   ]
 };

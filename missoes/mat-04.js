@@ -157,6 +157,13 @@ window.MISSOES['mat-04'] = {
       alternativas: { A: '4 000π', B: '2 000π', C: '4 000/π', D: '1 000/π', E: '500/π' },
       correta: 'D',
       comentario: 'Embalagem 1: r = 10/(2π) = 5/π e V = π · (25/π²) · 20 = 500/π. Embalagem 2: r = 20/(2π) = 10/π e V = π · (100/π²) · 10 = 1 000/π. A mais larga ganha, porque o raio entra ao quadrado.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Em um evento, um suco será servido a partir de uma jarra com formato interno de cilindro circular reto, de raio 4 cm e altura 18 cm, inicialmente cheia até a borda. O suco será despejado em taças cujo interior tem formato de cone circular reto (com o vértice voltado para baixo), de raio da abertura 4 cm e altura 12 cm. Por padrão do serviço, cada taça é preenchida apenas até a <b>metade de sua altura</b>, medida a partir do vértice inferior.</p><p>A quantidade máxima de taças que podem ser servidas dessa forma com uma única jarra cheia é</p>',
+      alternativas: { A: '4.', B: '9.', C: '12.', D: '18.', E: '36.' },
+      correta: 'E',
+      comentario: 'Volume da jarra: V = π · 4² · 18 = 288π cm³. Na taça cheia até metade da altura (h′ = 6 cm), por semelhança de cones o raio da superfície do líquido cai pela metade (r′ = 2 cm), logo o volume servido em cada taça é V′ = (1/3)π · 2² · 6 = 8π cm³ (exatamente (1/2)³ = 1/8 dos 64π cm³ da taça inteira). Assim, 288π ÷ 8π = 36 taças. A alternativa B supõe que metade da altura equivale a metade do volume; a C esquece o fator 1/3 do cone; a D usa razão de área (1/4) em vez de volume (1/8).'
     }
   ]
 };

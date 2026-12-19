@@ -148,6 +148,13 @@ window.MISSOES['his-05'] = {
       alternativas: { A: 'restrição de gênero.', B: 'exclusão de imigrantes.', C: 'comprovação de domicílio.', D: 'exigência da alfabetização.', E: 'obrigatoriedade do sufrágio.' },
       correta: 'D',
       comentario: 'A Lei Saraiva passou a exigir que o eleitor soubesse ler e escrever, num país de maioria analfabeta. As mulheres (A) já estavam excluídas antes, então isso não explica a queda.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p><b>Legislação imperial sobre o trabalho escravizado no Brasil (1850–1888)</b></p><table class="q-tab"><tr><th>Ano e Lei</th><th>Medida principal</th><th>Limite ou compensação prevista</th></tr><tr><td>1850 · Eusébio de Queirós</td><td>Proibiu efetivamente o tráfico atlântico de africanos</td><td>Manteve intacta a escravidão interna e incentivou o tráfico interprovincial</td></tr><tr><td>1871 · Ventre Livre</td><td>Declarou livres os filhos nascidos de mulheres escravizadas</td><td>Permitiu ao senhor explorar o trabalho do menor até os 21 anos ou receber indenização</td></tr><tr><td>1885 · Sexagenários</td><td>Concedeu liberdade aos escravizados com mais de 60 anos</td><td>Exigiu mais três anos de serviço a título de indenização ao proprietário</td></tr><tr><td>1888 · Lei Áurea</td><td>Extinguiu formalmente a escravidão em todo o Império</td><td>Não previu distribuição de terras, indenização aos libertos nem políticas de inserção</td></tr></table><p>A análise do percurso legislativo apresentado no quadro revela que o Estado imperial conduziu o fim da escravidão buscando</p>',
+      alternativas: { A: 'antecipar a abolição imediata antes do surgimento de pressões sociais.', B: 'assegurar a redistribuição de terras agrícolas aos trabalhadores libertos.', C: 'revogar a propriedade escrava por iniciativa unilateral da Coroa em 1850.', D: 'eliminar as desigualdades raciais mediante políticas públicas de escolarização.', E: 'postergar a emancipação plena de modo a resguardar os interesses senhoriais.' },
+      correta: 'E',
+      comentario: 'A sequência mostra um processo gradualista que prolongou o cativeiro por 38 anos após o fim do tráfico, libertando primeiro parcelas menos rentáveis e prevendo compensações aos senhores. Quando a Lei Áurea veio em 1888, sob pressão abolicionista e fugas em massa, não incluiu reforma agrária nem integração social (eliminando B e D).'
     }
   ]
 };

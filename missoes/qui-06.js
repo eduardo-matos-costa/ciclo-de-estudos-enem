@@ -127,10 +127,25 @@ window.MISSOES['qui-06'] = {
     },
     {
       ano: 'ENEM 2024',
-      enunciado: '<p>As condições de operação de um motor a combustão, como a razão da mistura ar/combustível no cilindro, influenciam na composição dos gases lançados pelo escapamento. Na prova, um gráfico mostra como variam as quantidades de CO, CO₂, hidrocarbonetos (HC), NO e O₂ conforme a razão ar/combustível de um motor a gasolina. Aqui o gráfico foi omitido: use o raciocínio sobre excesso de ar, sabendo que a proporção ideal para a gasolina pura fica perto de 14,7.</p><p class="q-fonte">RANGEL, M. C.; CARVALHO, M. F. A. Química Nova, v. 26, 2003 (adaptado).</p><p>Na condição de razão ar/combustível igual a 18, haverá uma emissão</p>',
+      enunciado: '<p>As condições de operação de um motor a combustão, como a razão da mistura ar/combustível no cilindro, influenciam na composição dos gases lançados pelo escapamento. O gráfico apresenta a variação relativa das emissões de CO₂, O₂, NO, hidrocarbonetos (HC) e CO de um motor a gasolina em função da razão ar/combustível, cuja proporção estequiométrica ideal fica próxima de 14,7.</p><p class="q-fonte">RANGEL, M. C.; CARVALHO, M. F. A. Química Nova, v. 26, 2003 (adaptado).</p><p>Na condição de razão ar/combustível igual a 18, haverá uma emissão</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Emissão relativa de gases no escapamento × razão ar/combustível',
+        xLabel: 'Razão ar/combustível (massa)',
+        yLabel: 'Concentração relativa (%)',
+        suave: true,
+        x: ['10', '12', '14,7', '16', '18'],
+        series: [
+          { label: 'CO₂', data: [55, 75, 95, 90, 82] },
+          { label: 'O₂', data: [2, 4, 12, 38, 68] },
+          { label: 'NO', data: [12, 32, 72, 85, 45] },
+          { label: 'HC', data: [70, 38, 12, 10, 14] },
+          { label: 'CO', data: [85, 50, 8, 3, 2] }
+        ]
+      },
       alternativas: { A: 'baixa de O₂ e alta de NO.', B: 'baixa de NO e alta de HC.', C: 'baixa de CO e alta de CO₂.', D: 'baixa de HC e alta de CO.', E: 'baixa de CO₂ e alta de HC.' },
       correta: 'C',
-      comentario: 'Razão 18 é mistura pobre: sobra ar. Com oxigênio de sobra a combustão fica completa, então o CO cai a quase zero e o CO₂ fica alto. A alternativa A erra porque, com ar em excesso, o O₂ no escapamento é alto.'
+      comentario: 'Na razão 18 (mistura pobre, com excesso de ar), o gráfico confirma que a combustão tende a ser completa: o CO cai a valores muito baixos e o CO₂ permanece alto. A alternativa A erra porque, com ar em excesso, o O₂ no escapamento é alto; B e E erram porque HC também está baixo nessa condição.'
     },
     {
       ano: 'ENEM 2022',
@@ -138,6 +153,44 @@ window.MISSOES['qui-06'] = {
       alternativas: { A: 'N₂', B: 'NH₃', C: 'NH₄⁺', D: 'NO₂⁻', E: 'NO₃⁻' },
       correta: 'C',
       comentario: 'pH menor significa mais H⁺. A amônia é base e captura esse H⁺: NH₃ + H⁺ → NH₄⁺. É uma questão de ácido-base disfarçada de ciclo do nitrogênio, o padrão do assunto.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Uma equipe ambiental monitorou a qualidade da água ao longo de 10 km de um rio que recebe, em um único ponto, despejo contínuo de esgoto doméstico sem tratamento. Foram medidas a concentração de oxigênio dissolvido (OD) e a demanda bioquímica de oxigênio (DBO), em mg/L, conforme representado no gráfico.</p><p>A queda acentuada do oxigênio dissolvido entre os quilômetros 2 e 4 e o ponto em que ocorre o despejo de esgoto correspondem, respectivamente, a</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Perfil de OD e DBO ao longo do curso do rio',
+        xLabel: 'Distância ao longo do rio (km)',
+        yLabel: 'Concentração (mg/L)',
+        suave: true,
+        x: ['0', '2', '4', '6', '8', '10'],
+        series: [
+          { label: 'OD (mg/L)', data: [9.0, 8.0, 2.0, 3.5, 6.5, 8.5] },
+          { label: 'DBO (mg/L)', data: [2.0, 18.0, 11.0, 6.0, 3.0, 2.0] }
+        ]
+      },
+      alternativas: {
+        A: 'consumo de O₂ por microrganismos aeróbios decompositores da matéria orgânica e ao quilômetro 2.',
+        B: 'aumento da fotossíntese de algas aquáticas e ao quilômetro 4.',
+        C: 'reação química direta entre o O₂ e sais minerais inertes e ao quilômetro 10.',
+        D: 'oxidação fotoquímica do ozônio dissolvido na água e ao quilômetro 6.',
+        E: 'evaporação completa do O₂ por inversão térmica e ao quilômetro 0.'
+      },
+      correta: 'A',
+      comentario: 'A DBO mede o oxigênio necessário para degradar a matéria orgânica biodegradável: seu pico máximo (18 mg/L no km 2) indica exatamente o ponto de despejo do esgoto. Logo a jusante (entre km 2 e km 4), os microrganismos aeróbios consomem intensamente o O₂ dissolvido para decompor essa carga orgânica, derrubando o OD até o mínimo de 2,0 mg/L antes da recuperação por reaeração.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Termelétricas movidas a carvão mineral emitem dióxido de enxofre (SO₂), um dos principais responsáveis pela intensificação da chuva ácida. Para mitigar esse impacto, lavadores de gases injetam suspensão de carbonato de cálcio (CaCO₃) nas chaminés, retendo o enxofre na forma de sulfito de cálcio sólido:</p><p class="q-eq">CaCO₃(s) + SO₂(g) → CaSO₃(s) + CO₂(g)</p><p>Considere uma chaminé que gera 320 kg de SO₂ por hora e um lavador capaz de remover 90% desse gás. Dados: massas molares SO₂ = 64 g/mol e CaCO₃ = 100 g/mol.</p><p>A massa de CaCO₃ puro consumida por hora e a análise química correta sobre esse processo são, respectivamente,</p>',
+      alternativas: {
+        A: '500 kg; o CaCO₃ atua como agente oxidante sobre o enxofre do SO₂.',
+        B: '450 kg; o sistema elimina completamente qualquer emissão de gases de efeito estufa pela usina.',
+        C: '288 kg; o SO₂ é um óxido neutro que apenas se dissolve fisicamente na água.',
+        D: '500 kg; o SO₂ é um óxido ácido neutralizado por um sal de caráter básico.',
+        E: '450 kg; o SO₂ é um óxido ácido neutralizado por um sal de caráter básico, mas o processo ainda libera CO₂.'
+      },
+      correta: 'E',
+      comentario: 'Com 90% de eficiência, a massa de SO₂ efetivamente reagida por hora é 0,90 × 320 = 288 kg. Em mol: 288 kg ÷ 64 g/mol = 4,5 kmol de SO₂. Como a estequiometria é 1 : 1, consomem-se 4,5 kmol de CaCO₃ = 4,5 × 100 = 450 kg (descartando A e D, que esquecem o fator 90%). Quimicamente, o SO₂ (óxido de ametal) é um óxido ácido neutralizado pelo CaCO₃ (sal de caráter básico), sem mudança de nox do enxofre (+4 nos dois lados), e a própria equação mostra que há liberação de CO₂, descartando a promessa absoluta da alternativa B.'
     }
   ]
 };

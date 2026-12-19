@@ -132,14 +132,14 @@ window.MISSOES['qui-04'] = {
     },
     {
       ano: 'ENEM 2018',
-      enunciado: '<p>Em 1938 o arqueólogo alemão Wilhelm König encontrou no Museu Nacional do Iraque um objeto que poderia ter sido usado como uma pilha. Datado de cerca de 200 a.C., ele é constituído de um pequeno vaso de barro no qual foram instalados um tubo de cobre, uma barra de ferro (aparentemente corroída por ácido) e uma tampa de betume. Na prova, a figura mostra o vaso em corte: a barra de ferro dentro do tubo de cobre, com vestígio de ácido no fundo e a tampa de betume em cima. Considere os potenciais-padrão de redução: E°(Fe²⁺|Fe) = −0,44 V; E°(H⁺|H₂) = 0,00 V; e E°(Cu²⁺|Cu) = +0,34 V.</p><p>Nessa suposta pilha, qual dos componentes atuaria como cátodo?</p>',
+      enunciado: '<p>Em 1938 o arqueólogo alemão Wilhelm König encontrou no Museu Nacional do Iraque um objeto que poderia ter sido usado como uma pilha. Datado de cerca de 200 a.C., ele é constituído de um pequeno vaso de barro no qual foram instalados um tubo de cobre, uma barra de ferro (aparentemente corroída por ácido) e uma tampa de betume. No interior do vaso, a barra de ferro posiciona-se dentro do tubo de cobre, com vestígio de ácido no fundo do recipiente e a tampa de betume vedando a abertura superior. Considere os potenciais-padrão de redução: E°(Fe²⁺|Fe) = −0,44 V; E°(H⁺|H₂) = 0,00 V; e E°(Cu²⁺|Cu) = +0,34 V.</p><p>Nessa suposta pilha, qual dos componentes atuaria como cátodo?</p>',
       alternativas: { A: 'A tampa de betume.', B: 'O vestígio de ácido.', C: 'A barra de ferro.', D: 'O tubo de cobre.', E: 'O vaso de barro.' },
       correta: 'D',
       comentario: 'O ferro está corroído, ou seja, oxidou: é o ânodo. O cátodo é o outro eletrodo metálico, o cobre, que também tem o maior potencial. Betume e barro não conduzem.'
     },
     {
       ano: 'ENEM 2019',
-      enunciado: '<p>Grupos de pesquisa em todo o mundo vêm buscando soluções inovadoras para a geração de energia elétrica. Entre elas, destacam-se as baterias de zinco-ar, que combinam o oxigênio atmosférico e o metal zinco em um eletrólito aquoso de caráter alcalino. Na prova, o esquema mostra um eletrodo de zinco de um lado, um eletrodo poroso por onde entra O₂ do outro, uma membrana separadora no meio e o eletrólito alcalino com íons OH⁻; junto ao zinco aparece a espécie Zn(OH)₄²⁻.</p><p class="q-fonte">LI, Y.; DAI, H. Chemical Society Reviews, v. 43, n. 15, 2014 (adaptado).</p><p>No funcionamento da bateria, a espécie química formada no ânodo é</p>',
+      enunciado: '<p>Grupos de pesquisa em todo o mundo vêm buscando soluções inovadoras para a geração de energia elétrica. Entre elas, destacam-se as baterias de zinco-ar, que combinam o oxigênio atmosférico e o metal zinco em um eletrólito aquoso de caráter alcalino. Nesse dispositivo, um eletrodo metálico de zinco e um eletrodo poroso por onde entra gás O₂ são separados por uma membrana imersa no eletrólito alcalino contendo íons OH⁻. Junto ao eletrodo de zinco forma-se a espécie solúvel Zn(OH)₄²⁻, enquanto no eletrodo de ar o O₂ interage com a água do eletrólito.</p><p class="q-fonte">LI, Y.; DAI, H. Chemical Society Reviews, v. 43, n. 15, 2014 (adaptado).</p><p>No funcionamento da bateria, a espécie química formada no ânodo é</p>',
       alternativas: { A: 'H₂(g).', B: 'O₂(g).', C: 'H₂O(l).', D: 'OH⁻(aq).', E: 'Zn(OH)₄²⁻(aq).' },
       correta: 'E',
       comentario: 'No ânodo o zinco se oxida. Em meio básico, o Zn²⁺ formado não fica livre: junta-se a hidroxilas e forma Zn(OH)₄²⁻. O OH⁻ se forma no cátodo, onde o O₂ se reduz.'
@@ -150,6 +150,19 @@ window.MISSOES['qui-04'] = {
       alternativas: { A: '0,02 g.', B: '0,04 g.', C: '2,40 g.', D: '35,5 g.', E: '71,0 g.' },
       correta: 'D',
       comentario: '3 h = 10 800 s. Q = 10 × 10 800 = 108 000 C, que ÷ 96 500 ≈ 1,12 mol de elétrons. O Cu²⁺ precisa de 2 elétrons: 0,56 mol de Cu × 63,5 ≈ 35,5 g. Esquecer o 2 dá 71 g.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Cascos de navios e dutos metálicos de aço (liga à base de ferro) sofrem corrosão acelerada em contato com água salgada e oxigênio dissolvido. Para proteger essas estruturas, utilizam-se técnicas eletroquímicas baseadas nos potenciais-padrão de redução apresentados na tabela.</p><table class="q-tab"><tr><th>Semirreação de redução</th><th>E° (V)</th></tr><tr><td>Mg²⁺(aq) + 2 e⁻ → Mg(s)</td><td>−2,37</td></tr><tr><td>Zn²⁺(aq) + 2 e⁻ → Zn(s)</td><td>−0,76</td></tr><tr><td>Fe²⁺(aq) + 2 e⁻ → Fe(s)</td><td>−0,44</td></tr><tr><td>Sn²⁺(aq) + 2 e⁻ → Sn(s)</td><td>−0,14</td></tr><tr><td>Cu²⁺(aq) + 2 e⁻ → Cu(s)</td><td>+0,34</td></tr></table><p>Para garantir proteção catódica ao aço mesmo quando parte de sua superfície permanece exposta à água salgada, qual procedimento é eletroquimicamente correto?</p>',
+      alternativas: {
+        A: 'Fixar placas de cobre ao casco, pois o maior potencial de redução do cobre faz com que ele se oxide no lugar do ferro.',
+        B: 'Fixar blocos metálicos de magnésio ou de zinco em contato elétrico com o aço, pois ambos têm menor potencial de redução que o ferro e atuam como ânodo de sacrifício.',
+        C: 'Revestir o aço com estanho, pois, mesmo se o revestimento sofrer riscos profundos, o estanho continuará se oxidando preferencialmente no lugar do ferro.',
+        D: 'Isolar eletricamente blocos de zinco do casco de aço com borracha, impedindo a transferência de elétrons entre os dois metais.',
+        E: 'Adicionar íons Mg²⁺ à água ao redor do casco, pois esses íons doam elétrons diretamente ao ferro para impedir sua oxidação.'
+      },
+      correta: 'B',
+      comentario: 'Na proteção catódica por metal de sacrifício, conecta-se eletricamente ao ferro um metal de potencial de redução menor (menos nobre), que se oxida preferencialmente (ânodo) e obriga o ferro a atuar como cátodo. Tanto o magnésio (−2,37 V) quanto o zinco (−0,76 V) têm E° menor que o ferro (−0,44 V). Cobre (+0,34 V) e estanho (−0,14 V) têm E° maior e, quando expostos junto ao ferro, aceleram a corrosão dele. Íons Mg²⁺ (E) já estão oxidados e não podem doar elétrons.'
     }
   ]
 };

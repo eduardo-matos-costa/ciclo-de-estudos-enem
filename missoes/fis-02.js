@@ -1,5 +1,5 @@
 /* Missão · Física 02 · Termologia
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas). */
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto, tabela ou gráfico por dados). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['fis-02'] = {
   id: 'fis-02',
@@ -128,7 +128,7 @@ window.MISSOES['fis-02'] = {
   praticar: [
     {
       ano: 'ENEM 2024',
-      enunciado: '<p>Aquecedores solares são equipamentos utilizados para o aquecimento de água pelo calor do Sol. São compostos por coletores solares, nos quais ocorre o aquecimento da água, e por um reservatório térmico, em que é armazenada a água quente para ser utilizada posteriormente. No esquema do equipamento, o coletor fica abaixo do reservatório: a água fria desce do reservatório para o coletor, e a água aquecida sobe do coletor para o reservatório, que tem isolamento térmico.</p><p>O processo pelo qual ocorre transferência de calor dos coletores solares para o reservatório térmico é a</p><p class="q-fonte">A figura original foi substituída pela descrição do esquema.</p>',
+      enunciado: '<p>Aquecedores solares são equipamentos utilizados para o aquecimento de água pelo calor do Sol. São compostos por coletores solares, nos quais ocorre o aquecimento da água, e por um reservatório térmico, em que é armazenada a água quente para ser utilizada posteriormente. Nesses sistemas por circulação natural, o coletor fica instalado abaixo do reservatório: a água fria desce do reservatório para o coletor, e a água aquecida sobe do coletor para o reservatório, que possui isolamento térmico.</p><p>O processo pelo qual ocorre transferência de calor dos coletores solares para o reservatório térmico é a</p>',
       alternativas: { A: 'difusão.', B: 'absorção.', C: 'condução.', D: 'irradiação.', E: 'convecção.' },
       correta: 'E',
       comentario: 'A água aquecida fica menos densa e sobe; a fria desce. O próprio fluido circula levando a energia: convecção. A irradiação age antes, do Sol até o coletor, e não é o trecho perguntado.'
@@ -146,6 +146,41 @@ window.MISSOES['fis-02'] = {
       alternativas: { A: 'II.', B: 'III.', C: 'IV.', D: 'V.', E: 'VI.' },
       correta: 'C',
       comentario: 'A energia útil sai como trabalho do gás empurrando o pistão, o que acontece na expansão (etapa IV). A etapa III só introduz calor, e a V descarta calor para a fonte fria.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Em um laboratório de controle de qualidade, uma amostra de 200 g de uma substância pura, inicialmente sólida a −20 °C, foi aquecida continuamente por uma fonte térmica que fornece calor à taxa constante de 600 cal/min, sem perdas para o ambiente. A curva de aquecimento registrada está representada no gráfico.</p><p>Com base nos dados do gráfico, o calor latente de fusão e o calor específico na fase líquida dessa substância são, respectivamente,</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Curva de aquecimento da amostra (200 g)',
+        xLabel: 'Tempo (min)',
+        yLabel: 'Temperatura (°C)',
+        zero: false,
+        x: [0, 2, 4, 6, 8, 10, 12, 14, 16],
+        y: [-20, 0, 0, 0, 0, 0, 15, 30, 45]
+      },
+      alternativas: {
+        A: '24 cal/g e 0,40 cal/(g·°C).',
+        B: '30 cal/g e 0,40 cal/(g·°C).',
+        C: '24 cal/g e 0,30 cal/(g·°C).',
+        D: '18 cal/g e 0,60 cal/(g·°C).',
+        E: '48 cal/g e 0,20 cal/(g·°C).'
+      },
+      correta: 'A',
+      comentario: 'O patamar horizontal a 0 °C representa a fusão e dura de t = 2 min até t = 10 min (Δt = 8 min). O calor absorvido na fusão é Q = 8 × 600 = 4 800 cal, logo L = 4 800 ÷ 200 = 24 cal/g (quem pega de 0 a 10 min acha 30 cal/g, letra B). Na fase líquida (10 min a 16 min, Δt = 6 min), o calor fornecido é Q = 6 × 600 = 3 600 cal para variar ΔT = 45 °C: c = 3 600 ÷ (200 × 45) = 0,40 cal/(g·°C). A alternativa C confunde com o calor específico da fase sólida (0,30 cal/g·°C).'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Um cilindro de aço indeformável utilizado em mergulho autônomo contém ar comprimido à pressão de 180 atm quando armazenado em uma sala climatizada a 27 °C. Por descuido, o cilindro é deixado dentro de um veículo fechado ao sol, onde a temperatura do gás atinge 77 °C. Sabe-se que a válvula de segurança do cilindro é calibrada para abrir caso a pressão interna ultrapasse 200 atm.</p><p>Considerando o ar como um gás ideal e desprezando a dilatação térmica do cilindro, o que ocorre com a pressão interna e com a válvula de segurança nessa situação?</p>',
+      alternativas: {
+        A: 'A pressão cai para 154 atm e a válvula permanece fechada.',
+        B: 'A pressão sobe para 210 atm e a válvula abre para aliviar o excesso.',
+        C: 'A pressão sobe para 195 atm e a válvula permanece fechada.',
+        D: 'A pressão sobe para 230 atm e a válvula abre para aliviar o excesso.',
+        E: 'A pressão sobe para 513 atm e a válvula abre para aliviar o excesso.'
+      },
+      correta: 'B',
+      comentario: 'Como o volume do cilindro é constante (transformação isovolumétrica), vale P₁/T₁ = P₂/T₂ com temperatura obrigatória em kelvin: T₁ = 27 + 273 = 300 K e T₂ = 77 + 273 = 350 K. Assim, P₂ = 180 × (350/300) = 210 atm. Como 210 atm supera o limite de 200 atm, a válvula abre. A alternativa E é a pegadinha clássica de calcular 180 × (77/27) ≈ 513 atm usando graus Celsius.'
     }
   ]
 };

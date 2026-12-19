@@ -178,6 +178,32 @@ window.MISSOES['por-06'] = {
       },
       correta: 'A',
       comentario: '"De todos os grandes amores. De todos os pequenos. De todas as juras…": a repetição de "todos" acumula os casos e constrói a ideia de que todas as relações chegam ao mesmo fim. É repetição como recurso de progressão, e não como falha.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Em 1919, a pequena cidade cearense de Sobral tornou-se o palco de uma expedição científica internacional para observar um eclipse solar total. As fotografias registradas naquela manhã comprovaram o desvio da luz das estrelas ao passar perto do Sol, confirmando a teoria da relatividade geral formulada por Albert Einstein quatro anos antes. <b>O feito</b> projetou o município nordestino na história da física moderna e transformou o físico alemão em celebridade mundial.</p><p>Mais de um século depois, o Museu do Eclipse, instalado na praça onde os telescópios foram montados, preserva instrumentos e relatos daquele episódio. Ao visitar <b>o espaço</b>, estudantes descobrem que a ciência brasileira participou diretamente de uma das maiores viradas conceituais do século XX.</p><p class="q-fonte">Texto elaborado para treino de coesão referencial no padrão ENEM.</p><p>Na organização coesiva do texto, as expressões em destaque contribuem para a progressão sem repetições excessivas porque</p>',
+      alternativas: {
+        A: '"O feito" retoma exclusivamente o nome de Albert Einstein, enquanto "o espaço" refere-se ao Sol.',
+        B: '"O feito" anuncia o Museu do Eclipse, enquanto "o espaço" retoma a teoria da relatividade geral.',
+        C: '"O feito" sintetiza a comprovação do desvio da luz no eclipse, enquanto "o espaço" retoma o Museu do Eclipse.',
+        D: '"O feito" substitui o termo "expedição" por sinonímia direta, enquanto "o espaço" equivale ao século XX.',
+        E: '"O feito" e "o espaço" retomam ambos o mesmo referente: a cidade cearense de Sobral.'
+      },
+      correta: 'C',
+      comentario: '"O feito" é um nome genérico resumitivo que encapsula toda a façanha narrada antes (as fotografias no eclipse comprovarem o desvio da luz e confirmarem a relatividade). Já "o espaço" retoma diretamente "o Museu do Eclipse", mencionado na frase anterior ("Ao visitar o espaço..."). A, B, D e E apontam referentes trocados.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Os programas de incentivo à leitura nas bibliotecas comunitárias enfrentam restrições orçamentárias severas desde a última década. <b>Ainda que</b> o acervo físico nem sempre seja renovado com a frequência desejada, as rodas de conversa e oficinas de escrita mantêm o público jovem mobilizado durante todo o ano. Os mediadores sabem que, sem verba estável, a expansão das unidades fica limitada; <b>por conseguinte</b>, articulam parcerias com escolas e editoras independentes para garantir novos títulos às estantes.</p><p class="q-fonte">Texto elaborado para treino de coesão sequencial no padrão ENEM.</p><p>Considerando as relações lógico-semânticas estabelecidas no parágrafo, as expressões destacadas introduzem, respectivamente, ideias de</p>',
+      alternativas: {
+        A: 'condição e oposição.',
+        B: 'causa e explicação.',
+        C: 'finalidade e adição.',
+        D: 'proporção e ressalva.',
+        E: 'concessão e conclusão.'
+      },
+      correta: 'E',
+      comentario: '"Ainda que" introduz uma concessão: admite um obstáculo real (acervo nem sempre renovado) que não impede a realização do fato principal (o público jovem segue mobilizado). Já "por conseguinte" equivale a "portanto/logo" e introduz uma conclusão/consequência lógica (diante da falta de verba estável, articulam parcerias). Trocar essas relações mudaria completamente o sentido do trecho.'
     }
   ]
 };

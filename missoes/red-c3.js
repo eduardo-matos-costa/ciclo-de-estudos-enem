@@ -179,6 +179,18 @@ window.MISSOES['red-c3'] = {
       alternativas: { A: '200', B: '160', C: '120', D: '0' },
       correta: 'C',
       comentario: 'A escada diz: informações "limitadas aos argumentos dos textos motivadores" travam em 120. Sem repertório próprio, não há indícios de autoria para subir a 160.'
+    },
+    {
+      ano: 'Diagnóstico · consistência argumentativa',
+      enunciado: '<p>Tema: <b>"Caminhos para combater a intolerância religiosa no Brasil"</b>. Leia o trecho de um parágrafo de desenvolvimento:</p><blockquote>O Estado brasileiro é laico, o que garante a liberdade de crença a todos os cidadãos, independentemente da religião. Por isso, para evitar conflitos nas escolas públicas, o ideal seria proibir qualquer menção a matrizes religiosas minoritárias em sala de aula e ensinar apenas os valores da religião majoritária no país.</blockquote><p>Qual é a principal falha desse trecho na avaliação da C3?</p>',
+      alternativas: {
+        A: 'Ausência de conectivo conclusivo entre o primeiro e o segundo períodos.',
+        B: 'Excesso de exemplos concretos que tornam o parágrafo longo demais.',
+        C: 'Repetição literal da mesma frase sem acréscimo de informações.',
+        D: 'Contradição interna: a segunda frase nega o princípio da laicidade e da liberdade de crença defendido na primeira.'
+      },
+      correta: 'D',
+      comentario: 'A primeira frase invoca o Estado laico e a liberdade de crença igualitária, mas a segunda usa "Por isso" para defender o oposto (proibir matrizes minoritárias e privilegiar a majoritária). A contradição quebra a coerência argumentativa e derruba a C3 para o nível de informações contraditórias (além de ferir direitos humanos se levada à proposta).'
     }
   ]
 };

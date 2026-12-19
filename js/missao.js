@@ -64,7 +64,7 @@
         h = '<div class="sec"><div class="olho">Onde a prova derruba</div><h2>As ' + mis.pegadinhas.length + ' confusões que custam ponto</h2>' + mis.pegadinhas.map(function (p, i) { return '<details class="peg"' + (i === 0 ? ' open' : '') + '><summary>' + p[0] + '</summary><div>' + p[1] + '</div></details>'; }).join('') +
           (mis.checagem ? '<div class="card"><h3>Checagem de 30 segundos antes de marcar</h3><ul class="check" style="padding:0;margin:0">' + mis.checagem.map(function (c) { return '<li>' + c + '</li>'; }).join('') + '</ul></div>' : '') + '</div>';
       } else if (k === 'praticar') {
-        h = '<div class="sec"><div class="olho">Hora de praticar · sem consulta</div><h2>' + mis.praticar.length + (mis.rotuloPratica || (mis.materia === 'red' ? ' exercícios de diagnóstico' : ' questões do ENEM')) + '</h2>' + (mis.avisoPratica ? '<p class="mute">' + mis.avisoPratica + '</p>' : '') + '<div class="placar" id="placar">' + mis.praticar.map(function () { return '<i></i>'; }).join('') + '</div><div class="card" style="margin-top:14px"><div id="pq"></div><div id="pn"></div></div></div>';
+        h = '<div class="sec"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><div class="olho">Hora de praticar · sem consulta · teclas A–E + Enter</div><h2 style="margin-bottom:4px">' + mis.praticar.length + (mis.rotuloPratica || (mis.materia === 'red' ? ' exercícios de diagnóstico' : ' questões do ENEM')) + '</h2></div><span class="timer-q" id="qTimer">⏱ 00:00 · meta 3:00</span></div>' + (mis.avisoPratica ? '<p class="mute">' + mis.avisoPratica + '</p>' : '') + '<div class="placar" id="placar">' + mis.praticar.map(function () { return '<i></i>'; }).join('') + '</div><div class="card" style="margin-top:14px"><div id="pq"></div><div id="pn"></div></div></div>';
       }
       return h;
     }
@@ -82,7 +82,7 @@
     }
     function resolvido(r, i) {
       var pbox = document.getElementById('rp' + i);
-      A.questao(document.getElementById('rq' + i), r.questao, { semComentario: true }, function (ok) {
+      A.questao(document.getElementById('rq' + i), r.questao, { semComentario: true, semTeclado: true }, function (ok) {
         var k = 0;
         pbox.innerHTML = '<div class="feedback ' + (ok ? 'ok' : 'no') + '"><b>' + (ok ? '✓ Acertou! Confira se o seu caminho foi o mesmo.' : '✕ A resposta é ' + r.questao.correta + '. Veja o caminho passo a passo.') + '</b></div><div class="passos-res"></div><div class="acoes"><button class="btn sec2 maisp">Ver o 1º passo</button></div>';
         var lista = pbox.querySelector('.passos-res'), bt = pbox.querySelector('.maisp');
@@ -94,15 +94,49 @@
         };
       });
     }
+    var timerId = null;
+    function pararTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+    function iniciarTimer() {
+      pararTimer();
+      var seg = 0, el = document.getElementById('qTimer');
+      if (!el) return;
+      el.className = 'timer-q';
+      el.textContent = '⏱ 00:00 · meta 3:00';
+      timerId = setInterval(function () {
+        if (!el.isConnected) return pararTimer();
+        seg++;
+        var m = Math.floor(seg / 60), sc = seg % 60;
+        el.textContent = '⏱ ' + (m < 10 ? '0' : '') + m + ':' + (sc < 10 ? '0' : '') + sc + ' · meta 3:00';
+        el.className = 'timer-q' + (seg >= 240 ? ' over' : seg >= 180 ? ' warn' : '');
+      }, 1000);
+    }
     function questaoPratica() {
       var qs = mis.praticar, i = pratica.i;
       var marcas = document.querySelectorAll('#placar i');
+      iniciarTimer();
       A.questao(document.getElementById('pq'), qs[i], { rotulo: 'Questão ' + (i + 1) + ' de ' + qs.length }, function (ok) {
+        pararTimer();
         pratica.res[i] = ok; marcas[i].className = ok ? 'ok' : 'no';
         if (!ok) E.addErro(A.S, mis.id, i); else if (A.S.erros[mis.id + ':' + i]) E.revisar(A.S, mis.id + ':' + i, true);
         A.salvar();
         var ult = i + 1 >= qs.length;
-        document.getElementById('pn').innerHTML = '<div class="acoes"><button class="btn" id="pnx">' + (ult ? 'Ver resultado →' : 'Próxima questão →') + '</button></div>';
+        var motivoHtml = !ok ? (
+          '<div class="motivos" id="motivoBox"><div class="olho">Por que você errou esta questão? (opcional · ajuda a calibrar suas revisões)</div>' +
+          '<div class="acoes">' + Object.keys(E.MOTIVOS).map(function (k) {
+            return '<button type="button" class="motivo-btn" data-mt="' + k + '">' + E.MOTIVOS[k] + '</button>';
+          }).join('') + '</div></div>'
+        ) : '';
+        document.getElementById('pn').innerHTML = motivoHtml + '<div class="acoes"><button class="btn" id="pnx">' + (ult ? 'Ver resultado →' : 'Próxima questão →') + '</button></div>';
+        if (!ok) {
+          Array.prototype.forEach.call(document.querySelectorAll('#motivoBox [data-mt]'), function (b) {
+            b.onclick = function () {
+              var mt = b.getAttribute('data-mt');
+              E.motivoErro(A.S, mis.id, i, mt); A.salvar();
+              Array.prototype.forEach.call(document.querySelectorAll('#motivoBox [data-mt]'), function (x) { x.classList.toggle('sel', x === b); });
+              A.toast('Causa registrada: ' + E.MOTIVOS[mt]);
+            };
+          });
+        }
         document.getElementById('pnx').onclick = function () { if (ult) resultado(); else { pratica.i++; document.getElementById('pn').innerHTML = ''; questaoPratica(); window.scrollTo({ top: 120, behavior: 'smooth' }); } };
       });
     }
@@ -133,13 +167,30 @@
     var s = A.S, dev = E.errosDevidos(s), todas = Object.keys(s.erros);
     var futuras = todas.filter(function (k) { return dev.indexOf(k) < 0; }).sort(function (a, b) { return s.erros[a].prox.localeCompare(s.erros[b].prox); });
     var revFeita = s.ciclo.volta && s.ciclo.volta.feitos.indexOf('rev') >= 0;
-    var lista = futuras.slice(0, 10).map(function (k) { var e = s.erros[k], r = E.rotulo(e.m); return '<div class="assunto"><span class="n">' + E.br(e.prox).slice(0, 5) + '</span><span class="t" style="color:' + r.cor + '">' + r.materia + ' <span style="color:var(--tinta)">· ' + A.esc(r.titulo) + ' · questão ' + (e.q + 1) + '</span></span><span class="tag">' + ((e.est || 0) + 1) + 'ª revisão</span></div>'; }).join('');
+    var lista = futuras.slice(0, 10).map(function (k) {
+      var e = s.erros[k], r = E.rotulo(e.m);
+      var tagMt = e.mt && E.MOTIVOS[e.mt] ? ' <span class="tag">' + E.MOTIVOS[e.mt] + '</span>' : '';
+      return '<div class="assunto"><span class="n">' + E.br(e.prox).slice(0, 5) + '</span><span class="t" style="color:' + r.cor + '">' + r.materia + ' <span style="color:var(--tinta)">· ' + A.esc(r.titulo) + ' · questão ' + (e.q + 1) + '</span>' + tagMt + '</span><span class="tag">' + ((e.est || 0) + 1) + 'ª revisão</span></div>';
+    }).join('');
+
+    var mot = s.motivos || {};
+    var totMot = Object.keys(E.MOTIVOS).reduce(function (p, k) { return p + (mot[k] || 0); }, 0);
+    var coresMot = { conteudo: '#3D5A98', interpretacao: '#E4572E', desatencao: '#E8A33D', tempo: '#8E5BB5' };
+    var cardMotivos = totMot ? (
+      '<div class="card sec"><h3>Diagnóstico: por que você tem errado?</h3><p class="mute" style="font-size:.82rem;margin-top:-6px">Baseado nas ' + totMot + ' causas marcadas durante a prática.</p>' +
+      Object.keys(E.MOTIVOS).map(function (k) {
+        var n = mot[k] || 0, pct = Math.round(100 * n / totMot);
+        return '<div class="area-linha" style="grid-template-columns:145px minmax(0,1fr) 85px"><b>' + E.MOTIVOS[k] + '</b><div class="barra" style="--c:' + coresMot[k] + '"><i style="width:' + pct + '%"></i></div><span>' + pct + '% (' + n + ')</span></div>';
+      }).join('') + '</div>'
+    ) : '';
+
     A.shell('<div class="sec"><div class="olho">Caderno de erros</div><h1>' + (dev.length ? dev.length + ' questões para revisar hoje' : 'Nada vencido hoje ✨') + '</h1><p class="mute">Toda questão que você erra volta <b>3 dias</b> depois. Cada acerto empurra a próxima revisão: <b>7</b>, depois <b>21</b> e depois <b>45 dias</b>. Acertou as quatro revisões, ela sai do caderno. Errou, volta para 3 dias.</p>' +
       '<div class="acoes">' + (dev.length ? '<button class="btn" id="comecar">Começar revisão →</button>' : (!revFeita ? '<button class="btn" id="marcar">Marcar a revisão da volta como feita</button>' : '<span class="tag ok">✓ revisão desta volta feita</span>')) + '</div></div>' +
+      cardMotivos +
       (dev.length ? '' : '<div class="card"><h3>Sem questões vencidas?</h3><p class="mute">Use o bloco de revisão para reler a Dica do Prof e as pegadinhas das missões que você já fez. Dez minutos bastam.</p></div>') +
       '<div class="card"><h3>Próximas revisões (' + futuras.length + ')</h3>' + (lista || '<p class="mute">Nenhuma questão agendada.</p>') + '</div>', 'erros');
     var c = document.getElementById('comecar'); if (c) c.onclick = function () { revisao(dev); };
-    var mk = document.getElementById('marcar'); if (mk) mk.onclick = function () { E.marcarFeito(s, 'rev'); E.garantirVolta(s); A.salvar(); A.toast('Revisão marcada como feita'); A.views.erros(); };
+    var mk = document.getElementById('marcar'); if (mk) mk.onclick = function () { E.marcarFeito(s, 'rev'); E.registrarEstudo(s); E.garantirVolta(s); A.salvar(); A.toast('Revisão marcada como feita'); A.views.erros(); };
   };
   function revisao(chaves) {
     var s = A.S, ids = {}, i = 0, ac = 0;
@@ -170,7 +221,7 @@
         });
       }
       function fim() {
-        E.marcarFeito(s, 'rev'); E.garantirVolta(s); A.salvar();
+        E.marcarFeito(s, 'rev'); E.registrarEstudo(s); E.garantirVolta(s); A.salvar();
         A.shell('<div class="sec resultado"><div class="card"><div class="olho">Revisão concluída</div><div class="grande">' + ac + '/' + chaves.length + '</div><p>As certas avançam no caderno; as erradas voltam em 3 dias.</p><div class="acoes" style="justify-content:center"><a class="btn" href="#/">Voltar ao início</a></div></div></div>', 'erros');
         if (ac === chaves.length) A.confete();
       }

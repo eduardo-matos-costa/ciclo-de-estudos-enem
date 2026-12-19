@@ -148,6 +148,13 @@ window.MISSOES['geo-05'] = {
       alternativas: { A: 'separação pelo tipo de solo.', B: 'exportação da colheita sazonal.', C: 'priorização da tecnologia moderna.', D: 'adequação pelo tempo da natureza.', E: 'intensificação da atividade pecuária.' },
       correta: 'D',
       comentario: 'O ciclo inteiro acompanha a chuva: plantar e colher nos meses úmidos, pastorear nos secos. A produção se adapta ao tempo da natureza. Não há tecnologia (C) nem exportação (B) em jogo.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p><b>Estrutura dos estabelecimentos agropecuários no Brasil (Censo Agropecuário IBGE, 2017)</b></p><table class="q-tab"><tr><th>Segmento</th><th>Fatia dos estabelecimentos</th><th>Fatia da área total</th><th>Fatia do pessoal ocupado no campo</th></tr><tr><td>Agricultura familiar</td><td>77%</td><td>23%</td><td>67%</td></tr><tr><td>Agricultura não familiar</td><td>23%</td><td>77%</td><td>33%</td></tr></table><p>O cruzamento dos indicadores do Censo Agropecuário de 2017 evidencia que o espaço agrário brasileiro caracteriza-se pela</p>',
+      alternativas: { A: 'concentração fundiária associada à elevada capacidade de absorção de trabalho pela agricultura familiar.', B: 'predominância de pequenas propriedades na ocupação da maior parte da extensão territorial rural.', C: 'equiparação entre o tamanho médio dos imóveis familiares e dos empreendimentos patronais.', D: 'incapacidade da agricultura familiar de gerar ocupação produtiva em comparação ao setor patronal.', E: 'superação histórica do latifúndio em decorrência da mecanização promovida pela Revolução Verde.' },
+      correta: 'A',
+      comentario: 'Os dados revelam duas faces simultâneas: 23% dos estabelecimentos (não familiares) concentram 77% da área agrícola, expressando forte concentração fundiária; já os 77% de estabelecimentos familiares, mesmo em apenas 23% da área, respondem por 67% das pessoas ocupadas no campo. B e D invertem diretamente as colunas da tabela.'
     }
   ]
 };

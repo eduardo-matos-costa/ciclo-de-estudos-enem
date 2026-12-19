@@ -193,6 +193,19 @@ window.MISSOES['por-01'] = {
       },
       correta: 'A',
       comentario: 'O primeiro parágrafo traz o que a técnica "pretende" (dispensar aprendizagem, varrer o passado). O segundo vira a chave com "na realidade, é o contrário": cada técnica exige "uma longa iniciação numa nova linguagem". D e E repetem a pretensão da técnica, que o autor desmonta.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p><b>O preço da pressa nas telas</b></p><p>Por mais que os defensores da leitura exclusivamente digital apontem com razão a praticidade de carregar centenas de obras no bolso e a facilidade de buscar termos em segundos, reduzir a experiência de leitura à velocidade de acesso é confundir consumo de informação com compreensão profunda. Estudos sobre leitura de textos longos mostram que, no papel, a fixação espacial das páginas ajuda o leitor a reconstruir a sequência dos argumentos; na tela, o hábito de rolar rapidamente o texto favorece a leitura fragmentada, marcada por saltos e interrupções constantes.</p><p>Não se trata, portanto, de declarar guerra aos dispositivos eletrônicos, que democratizaram o acesso a acervos antes restritos, mas de reconhecer que cada suporte molda o ritmo do pensamento. Se a escola abrir mão da leitura demorada em nome da agilidade digital, formará leitores velozes para encontrar dados e despreparados para acompanhar raciocínios complexos.</p><p class="q-fonte">Texto elaborado para treino de estratégia argumentativa no padrão ENEM.</p><p>Para fortalecer seu posicionamento sem parecer radical, o autor emprega como estratégia argumentativa a</p>',
+      alternativas: {
+        A: 'ironia, ao ridicularizar quem utiliza dispositivos eletrônicos para ler textos longos.',
+        B: 'concessão, ao reconhecer vantagens da leitura digital antes de sustentar sua crítica.',
+        C: 'enumeração, ao listar diferentes gêneros literários prejudicados pela tela.',
+        D: 'pergunta retórica, ao convidar o leitor a escolher entre o livro impresso e o digital.',
+        E: 'citação de autoridade, ao nomear pesquisadores que condenam o uso de telas na escola.'
+      },
+      correta: 'B',
+      comentario: 'A abertura "Por mais que os defensores... apontem com razão a praticidade..." e a ressalva "que democratizaram o acesso" concedem méritos ao lado contrário antes de defender a tese principal (o risco da leitura fragmentada). Não há ironia (A), nem lista de gêneros literários (C), nem interrogação (D), nem nomeação de especialistas (E).'
     }
   ]
 };

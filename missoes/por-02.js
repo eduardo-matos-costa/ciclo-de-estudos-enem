@@ -1,142 +1,140 @@
 /* Missão · Português 02 · Gêneros textuais e multimodalidade
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas).
-   Questões com imagem: a imagem original não é reproduzida; o site traz uma descrição dela. */
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto, tabela ou gráfico por dados). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['por-02'] = {
   id: 'por-02',
   materia: 'por',
   titulo: 'Gêneros textuais e multimodalidade',
-  gancho: 'Reconhecer para que serve o texto que está na sua frente, e o que a imagem acrescenta à palavra.',
+  gancho: 'Reconhecer para que serve o texto que está na sua frente, e o que os recursos visuais e gráficos acrescentam à palavra.',
   minutos: 35,
 
   abertura: {
-    incidencia: 'O segundo assunto que mais cai em Linguagens; metade das questões depende de imagem',
-    porque: 'A prova gosta de gêneros que circulam na vida real: cartaz de campanha, anúncio, tirinha, crônica de jornal, prefácio. A pergunta raramente é "qual é o gênero", porque isso costuma estar na cara. Ela pede a <b>função social</b> do texto naquele contexto, ou o <b>efeito</b> que a combinação de texto e imagem produz.',
+    incidencia: '28,0% das questões de Linguagens (Nota 10/10 · Base TRI): o assunto de maior incidência da prova',
+    porque: 'A prova gosta de gêneros que circulam na vida real: cartaz de campanha, anúncio, notícia, crônica de jornal, prefácio, bilhete e infográfico. A pergunta raramente é "qual é o gênero", porque isso costuma estar evidente. Ela pede a <b>função social</b> do texto naquele contexto, a diferença entre gênero e tipo textual, ou o <b>efeito de sentido</b> produzido pela combinação de recursos verbais e gráficos/visuais.',
     estudar: [
       'Gênero e tipo textual: a diferença que a prova cobra sem avisar',
-      'A relação entre o verbal e o não verbal',
-      'As marcas dos gêneros mais cobrados, com a crônica na frente',
-      'Função social: para que o texto existe',
-      'Ironia construída pelo contraste entre imagem e legenda'
+      'A relação entre o verbal e o não verbal (recursos visuais, tipográficos e espaciais)',
+      'As marcas dos gêneros mais cobrados, com a crônica e as campanhas na frente',
+      'Função social e suporte: para que o texto existe e onde circula',
+      'Ironia construída pelo contraste entre o dito e o recurso gráfico ou contextual'
     ],
     formulas: [
-      ['gênero = para que serve', 'crônica, cartaz, prefácio, bula'],
-      ['tipo = como se organiza', 'narrar, descrever, argumentar, expor, instruir'],
-      ['reforço · complemento · contraste', 'as 3 relações entre imagem e texto']
+      ['gênero = para que serve', 'crônica, cartaz, prefácio, bula, notícia, bilhete'],
+      ['tipo = como se organiza', 'narrar, descrever, argumentar, expor, instruir (injuntivo)'],
+      ['reforço · complemento · contraste', 'as 3 relações entre elementos verbais e visuais/gráficos'],
+      ['suporte e assinatura', 'rodapé institucional e veículo revelam quem fala e com que propósito']
     ],
-    napratica: 'Num cartaz de 2019 sobre refugiados, a foto é de um par de tênis sujos de lama e o texto convida a calçar os sapatos de um refugiado. Nenhum dos dois sozinho entrega a resposta; juntos, eles constroem a ideia de se colocar no lugar do outro.'
+    napratica: 'Em campanhas de utilidade pública, recursos gráficos simples — como uma palavra riscada e corrigida por cima, contrastes de fonte e a assinatura de um órgão público no rodapé — constroem metade do sentido antes mesmo da última frase.'
   },
 
   teoria: [
     {
       titulo: 'Gênero não é tipo',
-      html: '<p><b>Gênero textual</b> é uma forma de texto que a sociedade reconhece e usa para alguma coisa: receita, bula, cartaz, crônica, prefácio, edital. <b>Tipo textual</b> é o modo de organização por dentro, e são só cinco:</p>' +
+      html: '<p><b>Gênero textual</b> é uma forma de texto que a sociedade reconhece e usa para cumprir uma finalidade concreta: receita, bula, cartaz, crônica, prefácio, edital, notícia. <b>Tipo textual</b> é o modo de organização interna do discurso, e são apenas cinco:</p>' +
         '<table class="tab"><tr><th>Tipo</th><th>O que faz</th><th>Marca</th></tr>' +
-        '<tr><td>Narrativo</td><td>conta fatos em sequência</td><td>verbo de ação no passado, personagem</td></tr>' +
-        '<tr><td>Descritivo</td><td>apresenta características</td><td>adjetivo, verbo de estado</td></tr>' +
-        '<tr><td>Argumentativo</td><td>defende uma posição</td><td>tese, conectivo de causa e conclusão</td></tr>' +
-        '<tr><td>Expositivo</td><td>apresenta informação</td><td>definição, dado, explicação</td></tr>' +
-        '<tr><td>Injuntivo</td><td>orienta alguém a agir</td><td>imperativo ou infinitivo</td></tr></table>' +
+        '<tr><td>Narrativo</td><td>conta fatos em sequência</td><td>verbo de ação no passado, personagem, tempo e espaço</td></tr>' +
+        '<tr><td>Descritivo</td><td>apresenta características</td><td>adjetivo, verbo de estado, detalhamento</td></tr>' +
+        '<tr><td>Argumentativo</td><td>defende uma posição</td><td>tese, conectivo de causa, oposição e conclusão</td></tr>' +
+        '<tr><td>Expositivo</td><td>apresenta informação ou conceito</td><td>definição, dado, explicação impessoal</td></tr>' +
+        '<tr><td>Injuntivo</td><td>orienta alguém a agir</td><td>verbos no imperativo ou infinitivo (manual, bula, campanha)</td></tr></table>' +
         '<p>Um gênero mistura tipos: uma crônica pode narrar no 1º parágrafo, descrever no 2º e argumentar no 3º, e continua crônica o tempo todo.</p>' +
-        '<div class="alerta"><b>O tema não define o gênero.</b> Um texto sobre futebol pode ser notícia, crônica, anúncio, letra de canção ou verbete. Quem responde pelo assunto cai no distrator.</div>' +
-        '<p><b>O suporte ajuda:</b> muro, rede social, jornal, primeira página de livro. Quando o enunciado diz onde o texto circulava, essa informação não está lá por acaso.</p>',
+        '<div class="alerta"><b>O tema não define o gênero.</b> Um texto sobre água ou futebol pode ser notícia, crônica, anúncio, manual ou verbete. Quem responde pelo assunto cai no distrator.</div>' +
+        '<p><b>O suporte ajuda:</b> muro, rede social, jornal, porta de geladeira, primeiras páginas de um livro. Quando o enunciado informa onde o texto circula, essa pista nunca está lá por acaso.</p>',
       guarde: 'Gênero responde "para que serve e onde circula". Tipo responde "como está organizado por dentro".'
     },
     {
-      titulo: 'O que a imagem faz que a palavra não faria',
-      html: '<p>Texto <b>multimodal</b> combina linguagens: cartaz, anúncio, tirinha, capa de revista, infográfico, meme. A prova quase nunca pede que você descreva a imagem; ela pede o que a <b>combinação</b> produz.</p>' +
+      titulo: 'Multimodalidade: o que o visual e o gráfico fazem junto à palavra',
+      html: '<p>Texto <b>multimodal</b> combina mais de uma linguagem: cartaz, anúncio, tirinha, capa de revista, infográfico, tabela, meme. A prova quase nunca pede uma descrição neutra dos elementos visuais; ela pede o efeito que a <b>combinação</b> produz.</p>' +
         '<table class="tab"><tr><th>Relação</th><th>Como funciona</th></tr>' +
-        '<tr><td>Reforço</td><td>a imagem repete e amplifica o texto</td></tr>' +
-        '<tr><td>Complemento</td><td>a imagem traz informação que o texto não dá; nenhuma parte se sustenta sozinha</td></tr>' +
-        '<tr><td>Contraste</td><td>a imagem contradiz o texto, e desse choque nascem ironia, humor ou crítica</td></tr></table>' +
-        '<p><b>O contraste é onde mora quase toda a ironia da prova.</b> Quando a legenda diz uma coisa e a cena mostra outra, a crítica está no espaço entre as duas.</p>' +
-        '<p><b>Elemento não verbal é mais que a figura:</b> cor, enquadramento, tamanho da letra, posição na página e até um texto riscado e corrigido por cima carregam sentido.</p>' +
-        '<div class="exemplo"><b>Ordem de leitura:</b> primeiro o comando; depois a imagem inteira, incluindo cantos e rodapé; só então o texto verbal. Logotipo no rodapé diz quem fala: órgão público, agência da ONU, ONG.</div>',
-      guarde: 'Pergunte o que a imagem acrescenta. Nada: reforço. Informação nova: complemento. O oposto do texto: procure ironia.'
+        '<tr><td>Reforço</td><td>o elemento visual/gráfico repete e amplifica o texto verbal</td></tr>' +
+        '<tr><td>Complemento</td><td>cada linguagem traz parte da informação; nenhuma parte sozinha entrega o sentido completo</td></tr>' +
+        '<tr><td>Contraste</td><td>o recurso visual, tipográfico ou a nota final contradiz o texto principal, gerando ironia, humor ou crítica</td></tr></table>' +
+        '<p><b>O contraste é onde mora quase toda a ironia da prova.</b> Quando a manchete ou o slogan afirma uma coisa e o detalhe gráfico ou a letra miúda revela outra, a crítica nasce exatamente nesse choque.</p>' +
+        '<p><b>Elemento não verbal vai muito além de ilustração:</b> cor, tamanho da fonte, caixa alta, itálico, disposição em colunas, logotipo institucional e até uma palavra <b>riscada e corrigida</b> carregam sentido próprio.</p>' +
+        '<div class="exemplo"><b>Ordem de leitura:</b> primeiro o comando; depois a peça inteira — incluindo título, destaques gráficos, cantos e rodapé; só então compare as alternativas. O rodapé identifica quem fala: órgão público, ONG, marca comercial ou veículo jornalístico.</div>',
+      guarde: 'Pergunte o que o recurso visual/gráfico acrescenta. Nada de novo: reforço. Informação faltante: complemento. O oposto do texto: procure ironia ou crítica.'
     },
     {
       titulo: 'Os gêneros que mais caem',
-      html: '<p><b>A crônica é a campeã</b>: apareceu em todas as provas recentes. É um texto curto, de jornal ou revista, que parte de um episódio pequeno do cotidiano para chegar a uma reflexão maior. Tem tom de conversa, admite primeira pessoa, mistura narração e opinião e costuma terminar sem conclusão fechada.</p>' +
+      html: '<p><b>A crônica é a campeã</b>: apareceu em todas as provas recentes. É um texto curto, nascido no jornal ou na revista, que parte de um episódio banal do cotidiano para chegar a uma reflexão maior. Tem tom de conversa, admite primeira pessoa, mistura narração e opinião e costuma terminar sem moral fechada.</p>' +
         '<table class="tab"><tr><th>Gênero</th><th>Para que existe</th><th>Marcas</th></tr>' +
-        '<tr><td>Crônica</td><td>refletir sobre o cotidiano em pouco espaço</td><td>tom conversado, episódio banal, jornal</td></tr>' +
-        '<tr><td>Cartaz de campanha</td><td>sensibilizar ou orientar sobre uma causa</td><td>imagem forte, frase curta, logotipo de instituição</td></tr>' +
-        '<tr><td>Anúncio</td><td>convencer a consumir ou aderir</td><td>apelo direto, marca, imperativo</td></tr>' +
-        '<tr><td>Tirinha</td><td>humor ou crítica em poucos quadros</td><td>desfecho inesperado no último quadro</td></tr>' +
+        '<tr><td>Crônica</td><td>refletir sobre o cotidiano em pouco espaço</td><td>tom conversado, episódio banal, jornal/revista</td></tr>' +
+        '<tr><td>Cartaz de campanha</td><td>sensibilizar ou orientar sobre uma causa social</td><td>frase curta, apelo direto, destaque gráfico, assinatura institucional</td></tr>' +
+        '<tr><td>Anúncio publicitário</td><td>convencer a consumir produto ou aderir a serviço</td><td>marca comercial, persuasão, imperativo</td></tr>' +
+        '<tr><td>Notícia</td><td>informar fato recente com objetividade</td><td>lide (o quê, quem, quando, onde), 3ª pessoa</td></tr>' +
         '<tr><td>Prefácio</td><td>apresentar o livro antes da leitura</td><td>fala <i>sobre</i> a obra e abre o volume</td></tr>' +
-        '<tr><td>Bilhete</td><td>comunicar algo breve a alguém próximo</td><td>informalidade, suporte improvisado</td></tr></table>' +
-        '<p><b>O prefácio confunde</b> porque fala do livro estando dentro dele. Ele pode até ser em quadrinhos: o que o define é a função de apresentar a obra.</p>',
-      guarde: 'Pergunte o que aconteceria se aquele texto não existisse. A resposta é a função social, que é o que a prova cobra.'
+        '<tr><td>Bilhete</td><td>comunicar algo breve a alguém próximo</td><td>informalidade, concisão, suporte cotidiano</td></tr></table>' +
+        '<p><b>O prefácio confunde</b> porque fala do livro estando dentro dele — e pode assumir formatos criativos (carta, diálogo, poema ou quadrinhos): o que o define é sempre a <b>função de apresentar a obra</b>.</p>',
+      guarde: 'Pergunte o que aconteceria se aquele texto não existisse. A resposta é a função social, que é exatamente o que o ENEM cobra.'
     }
   ],
 
   dica: {
     itens: [
-      ['Para que, e não sobre o que', 'O tema é armadilha, porque o mesmo assunto cabe em dez gêneros. A finalidade separa cartaz de notícia e prefácio de resenha.'],
-      ['Comando, imagem, texto', 'Nessa ordem. Quem lê o texto primeiro chega na imagem com a resposta pronta e passa reto pelo detalhe que decide.'],
-      ['Legenda que contradiz a cena é ironia', 'Ninguém errou: a distância entre os dois é o recurso. A alternativa certa nomeia o que está sendo criticado nesse espaço.'],
-      ['Logotipo no rodapé é assinatura', 'Ele diz quem fala, e elimina sozinho a alternativa que atribui a peça a outro emissor.']
+      ['Para que, e não sobre o que', 'O tema é armadilha, porque o mesmo assunto cabe em dez gêneros. A finalidade separa cartaz institucional de anúncio comercial e prefácio de resenha.'],
+      ['Comando, estrutura inteira, detalhes', 'Leia o comando primeiro e observe a peça completa — inclusive destaques tipográficos, palavras riscadas e rodapé — antes de julgar as alternativas.'],
+      ['Choque entre promessa e detalhe = ironia', 'Quando uma frase principal afirma algo grandioso e uma observação ou correção gráfica desmente aquilo, ninguém errou: a crítica mora nesse contraste.'],
+      ['Assinatura no rodapé decide a autoria', 'Saber se quem assina é um ministério, uma ONG ou uma empresa comercial elimina sozinho alternativas que atribuem à peça a finalidade errada.']
     ],
     mnemonico: 'Para que, e não sobre o quê.',
-    mnemonicoNota: 'A finalidade identifica o gênero. O tema não identifica nada.'
+    mnemonicoNota: 'A finalidade social identifica o gênero. O tema não identifica nada.'
   },
 
   resolvidos: [
     {
       questao: {
-        ano: 'ENEM 2019',
-        enunciado: '<div class="exemplo"><b>Descrição do cartaz</b> (a imagem original não é reproduzida aqui): fotografia de um par de tênis vazios, gastos e sujos de lama. O texto convida o leitor a <b>calçar os sapatos dos refugiados</b>. No rodapé, o logotipo do ACNUR, a agência da ONU para refugiados.</div><p class="q-fonte">Disponível em: www.acnur.org. Acesso em: 11 dez. 2018.</p><p>Nesse cartaz, o uso da imagem do calçado aliada ao texto verbal tem o objetivo de</p>',
+        ano: 'ENEM · Treino TRI',
+        enunciado: '<p>Leia o texto de uma peça de campanha educativa afixada em terminais de transporte público:</p><div class="exemplo" style="text-align:center"><p style="font-size:1.15em;margin-bottom:6px"><b>NÃO DEIXE PARA <del>AMANHÃ</del> <span style="text-decoration:underline">DEPOIS DO ACIDENTE</span> O QUE VOCÊ PODE REVISAR HOJE.</b></p><p>Freios, pneus e faróis em dia salvam quem viaja com você e quem cruza o seu caminho. Faça a manutenção preventiva antes de pegar a estrada.</p><p class="q-fonte" style="margin-top:8px">Campanha Nacional de Educação no Trânsito · Ministério dos Transportes / SENATRAN.</p></div><p>Nessa peça de campanha, a combinação da rasura gráfica na palavra "amanhã" com o texto verbal e a assinatura institucional tem a finalidade de</p>',
         alternativas: {
-          A: 'criticar as difíceis condições de vida dos refugiados.',
-          B: 'revelar a longa trajetória percorrida pelos refugiados.',
-          C: 'incentivar a campanha de doações para os refugiados.',
-          D: 'denunciar a situação de carência vivida pelos refugiados.',
-          E: 'simbolizar a necessidade de adesão à causa dos refugiados.'
+          A: 'divulgar promoções comerciais de oficinas mecânicas em período de férias.',
+          B: 'narrar uma experiência pessoal de acidente rodoviário em tom confessional.',
+          C: 'explicar o funcionamento técnico dos sistemas hidráulicos de frenagem.',
+          D: 'questionar a validade dos provérbios populares na comunicação cotidiana.',
+          E: 'conscientizar motoristas sobre a urgência da revisão preventiva, reforçando que adiar cuidados pode ter consequências graves.'
         },
         correta: 'E'
       },
       passos: [
-        'O comando pede o efeito da <b>combinação</b> ("imagem aliada ao texto"), e não de cada parte isolada.',
-        '"Calçar os sapatos de alguém" é a expressão consagrada para <b>se colocar no lugar do outro</b>: um gesto de identificação.',
-        'A imagem devolve a metáfora em forma visual: os tênis gastos mostram a caminhada difícil, e estão vazios, prontos para serem calçados.',
-        'O rodapé traz uma agência de proteção, e não uma campanha de arrecadação: a finalidade é sensibilizar.',
-        'Elimine pelo verbo: criticar, revelar e denunciar expõem um problema que o cartaz não mostra; incentivar doação exigiria um pedido de contribuição. Sobra <b>simbolizar</b>.'
+        'Observe o recurso gráfico-verbal: a campanha retoma um ditado conhecido ("não deixe para amanhã...") e <b>risca</b> "amanhã" para substituí-lo por "depois do acidente".',
+        'A substituição gera impacto imediato: mostra que, no trânsito, adiar a manutenção não é simples preguiça — pode ser irreversível.',
+        'Confira o rodapé: assinatura do Ministério dos Transportes / SENATRAN confirma gênero de <b>campanha educativa de utilidade pública</b>, eliminando finalidade comercial (A).',
+        'Elimine também B (não há narração pessoal), C (não é texto técnico expositivo) e D (o provérbio é usado para sensibilizar, não criticado).'
       ],
-      atalho: 'A relação aqui é de complemento: a foto sozinha seria só um par de tênis usados, e a frase sozinha seria uma metáfora conhecida. Juntas, viram um convite concreto.'
+      atalho: 'Palavra riscada e substituída + verbo no imperativo ("Faça") + assinatura de órgão público = campanha educativa voltada à mudança de comportamento.'
     },
     {
       questao: {
-        ano: 'ENEM 2021',
-        enunciado: '<div class="exemplo"><b>Descrição da tirinha de Henfil</b>, da década de 1970 (a imagem original não é reproduzida aqui): ao longo dos quadros, a personagem anuncia, uma atrás da outra, várias renúncias na própria vida: deixa de lado prazer, lazer, aparência, convívio e projetos pessoais. No último quadro, a legenda chama tudo aquilo de <b>"mais um capítulo na luta da mulher por sua emancipação"</b>.</div><p class="q-fonte">HENFIL. Disponível em: https://medium.com. Acesso em: 29 out. 2018 (adaptado).</p><p>Nessa tirinha, produzida na década de 1970, os recursos verbais e não verbais sinalizam a finalidade de</p>',
+        ano: 'ENEM · Treino TRI',
+        enunciado: '<p>Leia o anúncio fictício publicado em uma coluna de humor crítico de jornal:</p><div class="exemplo"><p><b>SUPERPLANO "LIBERDADE TOTAL"*</b></p><p>Viaje quando quiser, trabalhe de qualquer lugar do planeta e aproveite 100% do seu tempo livre!**</p><p style="font-size:0.82em;margin-top:10px">*Válido apenas fora do expediente estendido de 12 horas diárias.<br>**Exceto quando houver mensagens urgentes do chefe no aplicativo durante fins de semana e feriados.</p></div><p>Nesse texto, o efeito de humor e crítica social é construído principalmente pelo(a)</p>',
         alternativas: {
-          A: 'reforçar a luta por direitos civis.',
-          B: 'explicitar a autonomia feminina.',
-          C: 'ironizar as condições de igualdade.',
-          D: 'estimular a abdicação da vida social.',
-          E: 'criticar as obrigações da maternidade.'
+          A: 'uso de vocabulário técnico inacessível ao leitor comum de jornal.',
+          B: 'elogio irrestrito às vantagens do trabalho remoto contemporâneo.',
+          C: 'contraste irônico entre a promessa grandiosa em destaque e as restrições escondidas nas notas de rodapé.',
+          D: 'estruturação em formato de receita culinária com passos numerados.',
+          E: 'ausência de relação entre o título do anúncio e as informações com asterisco.'
         },
         correta: 'C'
       },
       passos: [
-        'Some o que a personagem diz: são renúncias em série. Todas <b>retiram</b> algo da vida dela.',
-        'Compare com a legenda: "emancipação" significa conquistar autonomia, o oposto exato da lista de renúncias.',
-        'Dizer o contrário do que se quer significar, criando choque entre o que se mostra e o nome dado àquilo, é <b>ironia</b>.',
-        'O alvo: se chamar renúncia de emancipação soa absurdo, a crítica recai sobre a ideia de que a igualdade já teria sido alcançada.'
+        'Compare os dois níveis tipográficos da peça: o título em caixa alta e negrito promete "liberdade total" e "100% do tempo livre".',
+        'As notas em fonte menor, puxadas pelos asteriscos (* e **), anulam completamente a promessa ao impor expediente de 12 horas e plantão no fim de semana.',
+        'Esse choque entre o destaque publicitário e a "letra miúda" configura <b>contraste irônico</b> — parodiando anúncios reais para criticar a sobrecarga do trabalho hiperconectado.'
       ],
-      atalho: 'A e B tomam a legenda ao pé da letra. D lê a fala da personagem como conselho, quando ela é o objeto da crítica. E fica perto, mas o alvo está na palavra "emancipação", que trata de igualdade.'
+      atalho: 'Promessa em destaque grande + desmentido na letra miúda = contraste multimodal que gera ironia e crítica.'
     }
   ],
 
   pegadinhas: [
-    ['Responder pelo tema do texto', 'Refugiados, maternidade, bilhetes: o assunto puxa alternativas plausíveis por associação. A pergunta é sobre função, efeito ou gênero.'],
-    ['Tomar a legenda irônica ao pé da letra', 'Quando o verbal afirma o contrário do que a imagem mostra, ler só um dos dois entrega a resposta errada.'],
-    ['Confundir gênero com tipo textual', 'Narrativo, descritivo e argumentativo são tipos. Crônica, cartaz e prefácio são gêneros. Se o comando pede um e a alternativa responde o outro, ela está fora.'],
-    ['Ignorar o rodapé da peça', 'Logotipo e assinatura dizem quem produziu o texto e com que finalidade. É o primeiro lugar que o candidato apressado pula.']
+    ['Responder pelo tema do texto', 'Trânsito, bilhetes, água, leitura: o assunto puxa alternativas plausíveis por associação. A pergunta é sobre função social, efeito do recurso ou gênero.'],
+    ['Tomar o texto irônico ao pé da letra', 'Quando a frase em destaque afirma o oposto do que a nota, a rasura ou o contexto mostram, ler só uma parte entrega a resposta errada.'],
+    ['Confundir gênero com tipo textual', 'Narrativo, descritivo, expositivo, argumentativo e injuntivo são tipos. Crônica, cartaz, notícia e prefácio são gêneros. Se o comando pede um e a alternativa responde o outro, ela está fora.'],
+    ['Ignorar o rodapé e o suporte da peça', 'Assinatura institucional, veículo de publicação e formatação dizem quem fala e com que intenção. É o primeiro detalhe que o candidato apressado pula.']
   ],
   checagem: [
-    'Respondi pela finalidade do texto, e não pelo tema?',
-    'Li a imagem inteira, inclusive rodapé e cantos?',
-    'Imagem e texto se reforçam, se completam ou se contradizem?',
-    'O comando pede gênero ou tipo textual?'
+    'Respondi pela finalidade social do texto, e não apenas pelo tema?',
+    'Li a peça inteira, inclusive destaques gráficos, notas e rodapé?',
+    'Os recursos verbais e gráficos se reforçam, se completam ou se contradizem?',
+    'O comando pede gênero textual ou tipo textual?'
   ],
 
   praticar: [
@@ -151,7 +149,7 @@ window.MISSOES['por-02'] = {
         E: 'apresenta a diversidade de usos no cotidiano.'
       },
       correta: 'E',
-      comentario: 'Bilhetes na geladeira para os coabitantes e post its no escritório para si mesma: dois usos bem diferentes do mesmo gênero. A A afirma formalidade, e o texto descreve o contrário.'
+      comentario: 'Bilhetes na porta da geladeira para os coabitantes e post-its no escritório para se comunicar consigo mesma: dois usos cotidianos bem distintos do mesmo gênero. A alternativa A contradiz o texto, que destaca informalidade e espontaneidade.'
     },
     {
       ano: 'ENEM 2022',
@@ -164,20 +162,46 @@ window.MISSOES['por-02'] = {
         E: 'público leitor exclusivo.'
       },
       correta: 'C',
-      comentario: 'Ao perguntar se a crônica é só "ser mais leve", "divertir" e "fazer passar uns minutos de leitura", Clarice questiona a brevidade e a leveza que o gênero impõe. A A inverte o texto: a crônica aproxima os interlocutores.'
+      comentario: 'Ao indagar se precisa "ser mais leve", "divertir" e "fazer passar uns minutos de leitura", Clarice questiona a brevidade e a leveza típicas da crônica jornalística. A alternativa A inverte o texto (a crônica aproxima o escritor do leitor) e a E contradiz a ideia de que o jornal é "aberto facilmente por todo o mundo".'
     },
     {
-      ano: 'ENEM 2021',
-      enunciado: '<div class="exemplo"><b>Descrição do texto</b> (a imagem original não é reproduzida aqui): página em quadrinhos que abre o livro <i>Artistas brasileiras</i>, de Aline Lemos. A autora aparece desenhada contando como o livro foi feito, com a mistura de trabalho manual e digital, e termina dizendo que, agora, o livro só precisa ser lido.</div><p class="q-fonte">LEMOS, A. Artistas brasileiras. Belo Horizonte: Miguilim, 2018.</p><p>O que assegura o reconhecimento desse texto em quadrinhos como prefácio é o(a)</p>',
+      ano: 'ENEM · Base TRI',
+      enunciado: '<p>Leia o texto que abre a primeira página do livro <i>Cidades que falam</i>, antes do primeiro capítulo:</p><blockquote>"Quando reuni as reportagens e entrevistas que compõem este volume, minha intenção foi montar um guia para quem caminha apressado pelas calçadas sem reparar nas histórias inscritas nos muros, nas placas e nos nomes das ruas. Entre capítulos curtos, mapas comentados e depoimentos de moradores, o leitor encontrará aqui um convite para olhar o bairro com calma. Agora que o percurso está pronto, só falta você virar a página e começar a caminhada."</blockquote><p class="q-fonte">Texto produzido para fins didáticos.</p><p>Considerando sua posição no volume e seu propósito comunicativo, o que assegura o reconhecimento desse texto como prefácio é o(a)</p>',
       alternativas: {
-        A: 'função de apresentação do livro.',
-        B: 'apelo emocional apoiado nas imagens.',
-        C: 'descrição do processo criativo da autora.',
-        D: 'referência à mescla dos trabalhos manual e digital.',
-        E: 'uso de elementos gráficos voltados para o público-alvo.'
+        A: 'função social de apresentar a obra e introduzir o leitor ao conteúdo que será lido em seguida.',
+        B: 'presença de vocabulário ligado à arquitetura urbana e à memória de bairros.',
+        C: 'emprego exclusivo da terceira pessoa para narrar acontecimentos fictícios.',
+        D: 'intenção de vender exemplares por meio de preços promocionais e descontos.',
+        E: 'exigência de resumir todos os argumentos técnicos como uma conclusão final.'
       },
       correta: 'A',
-      comentario: 'O que define o prefácio é a função de apresentar a obra a quem vai começar a leitura, e não o formato (aqui, quadrinhos). C e D descrevem elementos que existem na peça, mas não são o que define o gênero.'
+      comentario: 'O gênero prefácio define-se pela função social de apresentar o livro, situar sua proposta e abrir a leitura antes dos capítulos — independentemente do tema (cidades) ou do estilo escolhido. A alternativa B cai na pegadinha de classificar o gênero pelo tema.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Leia a peça de campanha de saúde pública divulgada em redes sociais e postos de atendimento:</p><div class="exemplo" style="text-align:center"><p style="font-size:1.1em;margin-bottom:6px"><b>DOAR SANGUE LEVA <span style="text-decoration:underline">40 MINUTOS</span>.<br>PARA QUEM RECEBE, VALE <del>UM DIA</del> UMA VIDA INTEIRA.</b></p><p>Uma única doação pode salvar até quatro pessoas. Procure o hemocentro da sua cidade e agende hoje mesmo.</p><p class="q-fonte" style="margin-top:8px">Rede Pública de Hemocentros · Sistema Único de Saúde (SUS).</p></div><p>Nessa campanha multimodal, os recursos gráfico-verbais utilizados — sublinhado, palavra riscada e imperativo — articulam-se com o objetivo de</p>',
+      alternativas: {
+        A: 'comprovar estatisticamente a redução de filas hospitalares em todo o país.',
+        B: 'sensibilizar o leitor e mobilizá-lo à ação, contrapondo o pequeno tempo investido ao impacto duradouro da doação.',
+        C: 'criticar o tempo excessivo de espera nos atendimentos oferecidos pelos hemocentros públicos.',
+        D: 'informar o leitor de forma neutra, sem buscar adesão ou mudança de atitude.',
+        E: 'promover planos privados de assistência médica por meio de testemunho pessoal.'
+      },
+      correta: 'B',
+      comentario: 'O destaque em "40 minutos" contrastado com a correção gráfica "<del>um dia</del> uma vida inteira" amplifica o valor do gesto diante do esforço mínimo, enquanto os verbos no imperativo ("Procure", "agende") e a assinatura do SUS convocam o cidadão a doar. A opção D erra ao chamar a peça de neutra.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Analise o quadro que reúne três textos distintos produzidos a partir do mesmo tema — a escassez de água nas grandes cidades:</p><table class="q-tab"><tr><th>Texto</th><th>Trecho</th><th>Veículo / Suporte</th></tr><tr><td><b>I</b></td><td>"O reservatório principal da região metropolitana atingiu 28% da capacidade ontem (12), segundo boletim da companhia de saneamento."</td><td>Portal de jornalismo diário</td></tr><tr><td><b>II</b></td><td>"Feche a torneira ao escovar os dentes. Reaproveite a água da máquina de lavar para limpar calçadas. Verifique vazamentos internos mensalmente."</td><td>Folheto distribuído na conta de água</td></tr><tr><td><b>III</b></td><td>"Bastou faltar água na torneira da pia para o prédio inteiro descobrir o nome dos vizinhos no elevador — a sede, afinal, tem o hábito irônico de consertar o que a pressa desconecta."</td><td>Coluna semanal de jornal</td></tr></table><p>A comparação entre os três textos do quadro evidencia que, apesar de compartilharem o mesmo tema, eles pertencem a gêneros diferentes porque variam em função social e mobilizam, respectivamente, sequências predominantes dos tipos</p>',
+      alternativas: {
+        A: 'injuntivo (I), narrativo (II) e expositivo (III).',
+        B: 'descritivo (I), argumentativo (II) e injuntivo (III).',
+        C: 'narrativo (I), expositivo (II) e descritivo (III).',
+        D: 'expositivo/informativo (I), injuntivo (II) e narrativo-reflexivo típico da crônica (III).',
+        E: 'argumentativo (I), descritivo (II) e injuntivo (III).'
+      },
+      correta: 'D',
+      comentario: 'O mesmo tema gera três gêneros distintos conforme a finalidade e o suporte: o Texto I é uma notícia (expositivo/informativo objetivo com dado e fonte); o Texto II é um folheto de orientação com verbos no imperativo ("Feche", "Reaproveite", "Verifique" = tipo injuntivo); o Texto III é uma crônica que parte de um episódio banal do cotidiano (falta d\'água no prédio) para construir uma reflexão irônica.'
     }
   ]
 };

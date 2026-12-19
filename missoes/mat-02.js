@@ -149,6 +149,13 @@ window.MISSOES['mat-02'] = {
       alternativas: { A: '(5,0 ; 5,5).', B: '(8,0 ; 8,5).', C: '(11,5 ; 12,5).', D: '(19,5 ; 20,5).', E: '(3,5 ; 4,0).' },
       correta: 'A',
       comentario: 'São 5 folhas por aluno: 1 150 × 5 = 5 750 folhas, o que exige 58 embalagens (não existe meia). Custo: 58 × 4 = R$ 232,00. Desconto: (232 − 220) ÷ 232 ≈ 5,17%.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Uma construtora construiu a maquete de uma cisterna na escala 1 : 50. Em uma demonstração, a cisterna da maquete foi completamente preenchida em 1 minuto e 40 segundos por uma torneira com vazão constante de 24 mL/s. Na obra real, a cisterna será abastecida por uma bomba com vazão constante de 500 L/min (considere 1 L = 1 000 mL).</p><p>O tempo necessário, em hora, para encher completamente a cisterna real com essa bomba é</p>',
+      alternativas: { A: '0,2.', B: '4,0.', C: '6,0.', D: '8,4.', E: '10,0.' },
+      correta: 'E',
+      comentario: 'Na maquete, 1 min 40 s = 100 s, logo o volume é 24 × 100 = 2 400 mL = 2,4 L. Como volume tem três dimensões, a escala volumétrica é 50³ = 125 000: o volume real vale 2,4 × 125 000 = 300 000 L. Com vazão de 500 L/min, leva 300 000 ÷ 500 = 600 min = 10,0 horas. A alternativa A usa k² (2 500) em vez de k³, e a D lê 1 min 40 s como 1,4 min (84 s).'
     }
   ]
 };

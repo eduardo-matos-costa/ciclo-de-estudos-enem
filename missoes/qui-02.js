@@ -82,7 +82,7 @@ window.MISSOES['qui-02'] = {
     {
       questao: {
         ano: 'ENEM 2022',
-        enunciado: '<p>O ácido tartárico é o principal ácido do vinho e está diretamente relacionado com sua qualidade. Na avaliação de um vinho branco em produção, uma analista neutralizou uma alíquota de 25,0 mL do vinho com NaOH a 0,10 mol L⁻¹, consumindo um volume igual a 8,0 mL dessa base. A reação para esse processo de titulação é representada pela equação química:</p><p class="q-eq">C₄H₆O₆ + 2 NaOH → Na₂C₄H₄O₆ + 2 H₂O</p><p class="q-fonte">Ácido tartárico: massa molar 150 g/mol. Na prova original aparecem também as fórmulas estruturais.</p><p>A concentração de ácido tartárico no vinho analisado é mais próxima de</p>',
+        enunciado: '<p>O ácido tartárico é o principal ácido do vinho e está diretamente relacionado com sua qualidade. Na avaliação de um vinho branco em produção, uma analista neutralizou uma alíquota de 25,0 mL do vinho com NaOH a 0,10 mol L⁻¹, consumindo um volume igual a 8,0 mL dessa base. A reação para esse processo de titulação é representada pela equação química:</p><p class="q-eq">C₄H₆O₆ + 2 NaOH → Na₂C₄H₄O₆ + 2 H₂O</p><p class="q-fonte">Dado: massa molar do ácido tartárico = 150 g/mol.</p><p>A concentração de ácido tartárico no vinho analisado é mais próxima de</p>',
         alternativas: { A: '1,8 g L⁻¹', B: '2,4 g L⁻¹', C: '3,6 g L⁻¹', D: '4,8 g L⁻¹', E: '9,6 g L⁻¹' },
         correta: 'B'
       },
@@ -151,6 +151,19 @@ window.MISSOES['qui-02'] = {
       alternativas: { A: 'H₂', B: 'Cl₂', C: 'CO', D: 'CO₂', E: 'HCl' },
       correta: 'E',
       comentario: 'Três pistas: diatômico de dois elementos diferentes (derruba H₂, Cl₂ e CO₂), ácido (mudou o indicador em meio básico e liberou CO₂ com carbonato, o que derruba o CO, que é neutro) e o PVC tem cloro. Só o HCl cumpre tudo.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Uma equipe de monitoramento ambiental coletou três amostras aquosas a 25 °C: a amostra I corresponde à água de chuva não poluída de uma reserva florestal (pH = 5,6); a amostra II foi recolhida próximo a uma termelétrica que queima carvão rico em enxofre (pH = 3,6); e a amostra III foi obtida após a adição controlada de óxido de cálcio (CaO) a um tanque de contenção, atingindo pH = 10,5. Em seguida, a amostra III foi testada com indicadores ácido-base cujas faixas de viragem constam na tabela.</p><table class="q-tab"><tr><th>Indicador</th><th>Faixa de viragem (pH)</th><th>Cor ácida → básica</th></tr><tr><td>Alaranjado de metila</td><td>3,1 a 4,4</td><td>vermelho → amarelo</td></tr><tr><td>Azul de bromotimol</td><td>6,2 a 7,6</td><td>amarelo → azul</td></tr><tr><td>Fenolftaleína</td><td>8,3 a 10,0</td><td>incolor → rosa</td></tr></table><p>Comparando as amostras, a concentração de íons H⁺ na amostra II em relação à amostra I e a cor assumida pela amostra III na presença de fenolftaleína são, respectivamente,</p>',
+      alternativas: {
+        A: '100 vezes maior e rosa.',
+        B: '2 vezes maior e rosa.',
+        C: '20 vezes maior e incolor.',
+        D: '100 vezes menor e rosa.',
+        E: '100 vezes maior e incolor.'
+      },
+      correta: 'A',
+      comentario: 'Como pH = −log₁₀[H⁺], cada unidade a menos no pH multiplica [H⁺] por 10. De pH 5,6 para 3,6 há uma queda de 2 unidades, logo [H⁺]II / [H⁺]I = 10² = 100 vezes maior (descartando B, que trata a escala como linear, e D, que inverte o sentido). Na amostra III, o CaO é um óxido básico (CaO + H₂O → Ca(OH)₂), elevando o pH a 10,5 — acima do limite superior da fenolftaleína (10,0), que exibe coloração rosa.'
     }
   ]
 };

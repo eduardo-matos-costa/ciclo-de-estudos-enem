@@ -148,6 +148,28 @@ window.MISSOES['qui-07'] = {
       alternativas: { A: '1', B: '2', C: '3', D: '4', E: '5' },
       correta: 'C',
       comentario: 'Some A dos dois lados: 235 + 1 = 236 à esquerda; 141 + 92 = 233 à direita, faltam 3, e cada nêutron tem A = 1. Confira Z: 92 + 0 = 56 + 36 + 0. Logo x = 3.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>O tecnécio-99m (⁹⁹ᵐTc) é o radioisótopo mais empregado em exames de cintilografia na medicina nuclear por emitir radiação gama de baixa energia e possuir meia-vida curta, reduzindo a exposição do paciente. Um hospital recebeu um lote desse radioisótopo e monitorou sua atividade radioativa (em MBq) ao longo das primeiras 24 horas, obtendo a curva de decaimento apresentada no gráfico.</p><p>Para que o rejeito desse lote possa ser descartado com segurança no sistema hospitalar comum, sua atividade deve cair para 10 MBq ou menos. A partir do instante t = 0 h, a meia-vida do tecnécio-99m e o tempo mínimo total necessário para atingir o limite seguro de descarte são, respectivamente,</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Decaimento radioativo de um lote de tecnécio-99m',
+        xLabel: 'Tempo (h)',
+        yLabel: 'Atividade radioativa (MBq)',
+        suave: true,
+        x: ['0', '6', '12', '18', '24'],
+        y: [640, 320, 160, 80, 40]
+      },
+      alternativas: {
+        A: '6 horas e 36 horas.',
+        B: '6 horas e 30 horas.',
+        C: '12 horas e 48 horas.',
+        D: '6 horas e 48 horas.',
+        E: '12 horas e 36 horas.'
+      },
+      correta: 'A',
+      comentario: 'Pelo gráfico, a atividade cai à metade (de 640 MBq para 320 MBq) em 6 horas, logo a meia-vida T = 6 h. Contando os pulos até atingir 10 MBq: 640 → 320 (6 h) → 160 (12 h) → 80 (18 h) → 40 (24 h) → 20 (30 h) → 10 MBq (36 h). São 6 meias-vidas (640 ÷ 2⁶ = 10), totalizando 6 × 6 = 36 horas. Em 30 horas (B), a atividade ainda é 20 MBq, acima do limite permitido.'
     }
   ]
 };

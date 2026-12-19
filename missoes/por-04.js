@@ -183,6 +183,19 @@ window.MISSOES['por-04'] = {
       },
       correta: 'B',
       comentario: 'A recuperação da língua aparece ligada à perseguição sofrida e à frase "É a nossa identidade": resistência étnica e memória cultural ao mesmo tempo. A A fica só na denúncia, que é o contexto, e não o caráter identitário que o comando pede.'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p><b>Quando o "juridiquês" vira barreira</b></p><p>Em uma audiência judicial, um juiz explicou a decisão usando termos como "indeferimento liminar da tutela antecipada" e "trânsito em julgado". Ao final, a trabalhadora que havia movido a ação perguntou à defensora pública se tinha ganhado ou perdido a causa. Situações como essa motivaram tribunais brasileiros a aderir a pactos pela linguagem simples, orientando magistrados e servidores a redigir resumos claros das sentenças, sem abrir mão da precisão técnica nos fundamentos jurídicos.</p><p>Para linguistas que acompanham a iniciativa, o vocabulário especializado de uma profissão cumpre papel legítimo entre pares, pois economiza explicações e evita ambiguidades conceituais. O problema surge quando esse registro restrito é mantido diante de interlocutores leigos, transformando uma variedade profissional em obstáculo ao exercício de direitos.</p><p class="q-fonte">Texto elaborado para treino de variação linguística e registro no padrão ENEM.</p><p>De acordo com o texto, o emprego do jargão jurídico na situação relatada revela que</p>',
+      alternativas: {
+        A: 'os termos técnicos do Direito devem ser banidos dos processos por empobrecerem a língua portuguesa.',
+        B: 'a falta de escolaridade da população impede o uso da norma-padrão nas repartições públicas.',
+        C: 'a variação profissional equivale a um erro gramatical quando comparada à linguagem cotidiana.',
+        D: 'a adequação do registro ao interlocutor é decisiva para garantir a eficácia comunicativa.',
+        E: 'a linguagem simples substitui os fundamentos jurídicos ao eliminar a precisão das decisões.'
+      },
+      correta: 'D',
+      comentario: 'O texto deixa claro que o jargão profissional é legítimo entre pares, mas torna-se inadequado diante de leigos — exatamente o eixo da variação situacional (adequação ao contexto e ao interlocutor). A e C tratam a variedade como erro ou empobrecimento; B culpa o falante; E contradiz o trecho "sem abrir mão da precisão técnica nos fundamentos jurídicos".'
     }
   ]
 };

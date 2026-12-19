@@ -188,6 +188,18 @@ window.MISSOES['red-c5'] = {
       },
       correta: 'B',
       comentario: 'A B ataca as duas causas discutidas: a distância (cartórios itinerantes) e a desinformação (campanhas). A A não conversa com o texto, a C é constatação, e a D é punitiva e não resolve a distância nem a falta de informação.'
+    },
+    {
+      ano: 'Diagnóstico · os cinco elementos',
+      enunciado: '<p>Leia a proposta de intervenção abaixo e identifique qual dos cinco elementos exigidos na C5 está <b>ausente</b>:</p><blockquote>Portanto, o Ministério da Educação — órgão responsável pelas políticas nacionais de ensino — deve ofertar formação continuada em Libras para docentes da rede pública, a fim de assegurar a inclusão efetiva de estudantes surdos em sala de aula.</blockquote>',
+      alternativas: {
+        A: 'Agente, pois não fica claro qual instituição executará a medida.',
+        B: 'Detalhamento, pois nenhum elemento da proposta recebe explicação adicional.',
+        C: 'Efeito, pois não há indicação do resultado esperado com a ação.',
+        D: 'Meio/modo, pois o trecho não explica como a formação será viabilizada.'
+      },
+      correta: 'D',
+      comentario: 'A proposta traz agente ("Ministério da Educação"), detalhamento do agente ("órgão responsável pelas políticas nacionais de ensino"), ação ("ofertar formação continuada em Libras...") e efeito ("a fim de assegurar a inclusão..."). Falta o meio/modo — por exemplo, "por meio de parcerias com universidades públicas e cursos gratuitos a distância".'
     }
   ]
 };

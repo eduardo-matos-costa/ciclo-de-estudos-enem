@@ -144,6 +144,13 @@ window.MISSOES['geo-02'] = {
       alternativas: { A: 'poluição dos rios locais.', B: 'identificação da área afetada.', C: 'destruição da vegetação nativa.', D: 'aparecimento de enfermidade endêmica.', E: 'surgimento de comunidades desabrigadas.' },
       correta: 'D',
       comentario: 'Os dois especialistas aceitam o desastre e a área atingida. Divergem só sobre uma coisa: se a tragédia explica o surto de febre amarela.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p><b>Comparação entre dois marcos da governança climática internacional</b></p><table class="q-tab"><tr><th>Acordo</th><th>Países com metas de redução</th><th>Formato dos compromissos</th><th>Limite observado na prática</th></tr><tr><td>Protocolo de Quioto (1997)</td><td>Apenas países industrializados (Anexo I)</td><td>Metas juridicamente obrigatórias de corte de emissões</td><td>Não ratificação pelos EUA e ausência de metas para grandes emissores emergentes</td></tr><tr><td>Acordo de Paris (2015)</td><td>Todos os países signatários</td><td>Contribuições Nacionalmente Determinadas (NDCs), definidas por cada país</td><td>Ampla adesão global, mas sem sanções rígidas em caso de descumprimento</td></tr></table><p>A transição do arranjo estabelecido em Quioto para o modelo adotado em Paris expressou a tentativa diplomática de</p>',
+      alternativas: { A: 'extinguir a atuação de países em desenvolvimento nas negociações climáticas.', B: 'substituir compromissos de descarbonização pela expansão de combustíveis fósseis.', C: 'ampliar a adesão internacional flexibilizando o desenho das metas nacionais.', D: 'isentar as economias industrializadas do financiamento à transição energética.', E: 'centralizar na ONU o poder de aplicar sanções militares contra grandes emissores.' },
+      correta: 'C',
+      comentario: 'Diante da baixa cobertura de Quioto, Paris estendeu o compromisso a todos os países (o que derruba A), mas permitiu que cada Estado definisse voluntariamente sua própria meta (NDC), ganhando adesão global em troca de menor poder de coerção. A ONU não possui sanções militares climáticas (eliminando E).'
     }
   ]
 };

@@ -1,5 +1,5 @@
 /* Missão · Física 04 · Cinemática e dinâmica
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas). */
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto, tabela ou gráfico por dados). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['fis-04'] = {
   id: 'fis-04',
@@ -135,6 +135,53 @@ window.MISSOES['fis-04'] = {
       },
       correta: 'A',
       comentario: 'As colisões duram o mesmo tempo, então tem força maior a que produz maior variação de quantidade de movimento. Com os pneus o carro inverte o sentido da velocidade (variação maior); nos blocos, só para. Já a energia dissipada é maior nos blocos, onde toda a energia cinética se perde.'
+    },
+    {
+      ano: 'ENEM · Base TRI',
+      enunciado: '<p>Em um depósito, um funcionário tenta empurrar um caixote de massa 50 kg em repouso sobre um piso horizontal plano, cujo coeficiente de atrito estático é 0,40 e o coeficiente de atrito cinético é 0,30. Inicialmente, ele aplica sozinho uma força horizontal de 150 N. Em seguida, com a ajuda de um colega, aplicam juntos uma força horizontal de 250 N no mesmo sentido.</p><p>Considerando g = 10 m/s², quais são, respectivamente, a intensidade da força de atrito no primeiro momento e a aceleração adquirida pelo caixote no segundo momento?</p>',
+      alternativas: {
+        A: '200 N e 1,0 m/s².',
+        B: '150 N e 2,0 m/s².',
+        C: '200 N e 2,0 m/s².',
+        D: '150 N e 1,0 m/s².',
+        E: '150 N e 5,0 m/s².'
+      },
+      correta: 'B',
+      comentario: 'A normal vale N = m · g = 50 × 10 = 500 N, logo o atrito estático máximo é F_e,máx = 0,40 × 500 = 200 N. Como 150 N é menor que 200 N, o caixote não se move e o atrito estático responde com exatamente 150 N (A e C caem na pegadinha de usar o valor máximo). Com 250 N, o caixote entra em movimento e passa a atuar o atrito cinético: F_c = 0,30 × 500 = 150 N. A resultante é 250 − 150 = 100 N e a aceleração vale a = 100 ÷ 50 = 2,0 m/s².'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>Em um teste operacional de transporte ferroviário urbano, um metrô parte do repouso de uma estação, acelera uniformemente até atingir sua velocidade de cruzeiro, mantém essa velocidade constante por um trecho e, em seguida, freia uniformemente até parar na estação seguinte. O gráfico apresenta a velocidade escalar do metrô em função do tempo durante todo o trajeto entre as duas estações.</p><p>A distância percorrida entre as estações e a velocidade escalar média do metrô nesse trajeto são, respectivamente,</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Velocidade escalar do metrô entre duas estações',
+        xLabel: 'Tempo t (s)',
+        yLabel: 'Velocidade v (m/s)',
+        x: [0, 10, 20, 30, 40, 50, 60, 70, 80],
+        y: [0, 10, 20, 20, 20, 20, 20, 10, 0]
+      },
+      alternativas: {
+        A: '800 m e 10 m/s.',
+        B: '1 000 m e 12,5 m/s.',
+        C: '1 200 m e 20 m/s.',
+        D: '1 200 m e 15 m/s.',
+        E: '1 600 m e 20 m/s.'
+      },
+      correta: 'D',
+      comentario: 'No gráfico v × t, a distância percorrida corresponde à área sob a curva (um trapézio de base maior 80 s, base menor 40 s e altura 20 m/s): Δs = (80 + 40) × 20 ÷ 2 = 1 200 m (ou 200 m na aceleração + 800 m no trecho constante + 200 m na frenagem). A velocidade média é v_m = 1 200 ÷ 80 = 15 m/s. A alternativa E calcula o retângulo inteiro 80 × 20, e C confunde velocidade média com a velocidade máxima.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Em uma rodovia plana e seca, um automóvel de massa 1 200 kg trafegava a 72 km/h quando colidiu na traseira de um utilitário de massa 1 800 kg que estava parado em um congestionamento. Com o impacto, os dois veículos ficaram engatados e deslizaram juntos sobre o asfalto até pararem completamente, sob ação de uma desaceleração constante de módulo 4,0 m/s².</p><p>Desprezando forças externas durante o curtíssimo intervalo da colisão, qual foi a velocidade do conjunto imediatamente após o impacto e qual a distância percorrida pelos veículos engatados até pararem?</p>',
+      alternativas: {
+        A: '20 m/s e 50 m.',
+        B: '12 m/s e 18 m.',
+        C: '10 m/s e 12,5 m.',
+        D: '8,0 m/s e 16 m.',
+        E: '8,0 m/s e 8,0 m.'
+      },
+      correta: 'E',
+      comentario: 'Primeiro converta a velocidade: 72 km/h ÷ 3,6 = 20 m/s. Pela conservação da quantidade de movimento na colisão inelástica: 1 200 × 20 = (1 200 + 1 800) · v ⇒ 24 000 = 3 000 · v ⇒ v = 8,0 m/s. Na frenagem até parar (v_f = 0), por Torricelli: 0² = 8,0² + 2 · (−4,0) · Δs ⇒ 8 · Δs = 64 ⇒ Δs = 8,0 m. A alternativa D esquece o fator 2 na equação de Torricelli, e C faz a média simples das velocidades.'
     }
   ]
 };

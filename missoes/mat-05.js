@@ -154,6 +154,21 @@ window.MISSOES['mat-05'] = {
       alternativas: { A: '10<sup>0,5</sup>', B: '10<sup>8</sup>', C: '10<sup>2,5</sup>/84', D: '10<sup>2,5</sup>/99', E: '25 × 10<sup>−2</sup>' },
       correta: 'A',
       comentario: 'P ≤ 10 → log[…] ≤ 2,5 → K · (t + 1)(19 − t) ≤ 10<sup>2,5</sup> para todo t de 0 a 10. A expressão (t + 1)(19 − t) é uma parábola com máximo em t = 9, onde vale 10 · 10 = 100. Então 100K ≤ 10<sup>2,5</sup> e K ≤ 10<sup>0,5</sup>. C e D vêm de testar só as pontas do intervalo.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Um produtor artesanal levantou a quantidade semanal de potes de mel que consegue vender em função do preço unitário p (em real). A relação é exatamente linear, como indica o gráfico abaixo. Para produzir os potes, ele tem um custo fixo semanal de R$ 500,00 e um custo variável de R$ 10,00 por pote fabricado.</p><p>Escolhendo o preço unitário que maximiza o resultado, qual é o lucro semanal máximo, em real, que esse produtor pode obter?</p>',
+      grafico: {
+        tipo: 'line',
+        titulo: 'Demanda semanal em função do preço',
+        xLabel: 'Preço unitário (R$)',
+        yLabel: 'Quantidade vendida (potes)',
+        x: [10, 20, 30, 40, 50],
+        y: [250, 200, 150, 100, 50]
+      },
+      alternativas: { A: '2 500,00.', B: '2 625,00.', C: '3 125,00.', D: '3 875,00.', E: '4 500,00.' },
+      correta: 'B',
+      comentario: 'Pelo gráfico, a cada R$ 10 de aumento no preço a venda cai 50 potes (taxa −5 potes/real), dando Q(p) = 300 − 5p. O lucro é L(p) = (p − 10)(300 − 5p) − 500 = −5p² + 350p − 3 500. O vértice ocorre em p = −350/(−10) = R$ 35,00 (justamente no meio entre R$ 30 e R$ 40), com Q(35) = 125 potes e lucro 125 × 25 − 500 = R$ 2 625,00. A alternativa A testa apenas os pontos marcados (R$ 30 e R$ 40 dão R$ 2 500,00); a C esquece o custo fixo de R$ 500,00.'
     }
   ]
 };

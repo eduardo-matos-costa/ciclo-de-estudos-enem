@@ -143,6 +143,13 @@ window.MISSOES['his-06'] = {
       alternativas: { A: 'pluralidade das demandas sociais.', B: 'homogeneidade das lutas religiosas.', C: 'unicidade das abordagens históricas.', D: 'superficialidade dos interesses políticos.', E: 'superioridade dos aspectos econômicos.' },
       correta: 'A',
       comentario: 'O Texto I vê um conflito só (Parlamento contra o rei). O Texto II cita camponeses, tecelões e crentes, cada um com sua demanda: pluralidade.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Em 1791, dois anos após a aprovação da Declaração dos Direitos do Homem e do Cidadão pela Assembleia Nacional Constituinte francesa, a dramaturga e ativista Olympe de Gouges publicou a <i>Declaração dos Direitos da Mulher e da Cidadã</i>. No artigo 1º, ela reescreveu o texto revolucionário afirmando que "a mulher nasce livre e permanece igual ao homem em direitos" e questionou por que metade da população seguia excluída da cidadania política em um regime que se proclamava fundado na razão e na lei comum.</p><p>Ao redigir esse manifesto em 1791, Olympe de Gouges expôs uma contradição do processo revolucionário francês caracterizada pelo(a)</p>',
+      alternativas: { A: 'defesa da restauração dos privilégios estamentais da nobreza.', B: 'rejeição integral dos princípios jurídicos formulados pelo Iluminismo.', C: 'reivindicação de estatização das propriedades privadas urbanas.', D: 'descompasso entre o discurso universalista de direitos e a exclusão política feminina.', E: 'apoio à manutenção do poder absoluto do monarca sobre a Assembleia.' },
+      correta: 'D',
+      comentario: 'Olympe de Gouges não rejeitou o ideário iluminista (o que derruba B) nem defendeu o Antigo Regime (eliminando A e E): ela usou a própria gramática universalista de 1789 para denunciar que a cidadania revolucionária excluía as mulheres.'
     }
   ]
 };

@@ -144,6 +144,13 @@ window.MISSOES['geo-03'] = {
       alternativas: { A: 'intensificação da participação na competitividade global.', B: 'contenção da especulação no mercado imobiliário.', C: 'democratização da habitação popular.', D: 'valorização das funções tradicionais.', E: 'priorização da gestão participativa.' },
       correta: 'A',
       comentario: '"Polo de serviços internacional" e comparação com waterfronts estrangeiros: o objetivo é competir entre cidades globais. As aspas em "revitalização" avisam que a fonte desconfia do termo, o que derruba C e E.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>Após a implantação de uma nova linha de metrô e de obras de drenagem em um bairro pericentral de grande metrópole brasileira, o preço médio do metro quadrado dobrou em menos de cinco anos. Enquanto moradores antigos de baixa renda foram gradualmente substituídos pelo aumento dos aluguéis, diversos terrenos vazios e galpões abandonados passaram a ser mantidos ociosos por proprietários à espera de valorização ainda maior, gerando vazios urbanos cercados por infraestrutura pública já instalada.</p><p>Com base no Estatuto da Cidade (Lei nº 10.257/2001), qual instrumento de política urbana atua diretamente para coibir a retenção especulativa desses imóveis vazios?</p>',
+      alternativas: { A: 'Concessão de isenção tributária permanente a terrenos ociosos no centro.', B: 'Transferência obrigatória da população de baixa renda para franjas rurais.', C: 'Canalização de córregos locais para abertura de novas vias expressas.', D: 'Aplicação do IPTU progressivo no tempo sobre propriedades subutilizadas.', E: 'Ampliação irrestrita do gabarito de altura para condomínios fechados de luxo.' },
+      correta: 'D',
+      comentario: 'O IPTU progressivo no tempo, previsto no Estatuto da Cidade, eleva ano a ano a alíquota sobre imóveis urbanos ociosos ou subutilizados que descumprem a função social definida no plano diretor, desestimulando a especulação imobiliária. As alternativas A e E fariam o oposto, premiando a retenção especulativa e a gentrificação.'
     }
   ]
 };

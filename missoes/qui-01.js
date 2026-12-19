@@ -1,46 +1,58 @@
-/* Missão · Química 01 · Tabela periódica e terras raras
-   Roteiro baseado na apostila de referência, com texto próprio. Questões oficiais do ENEM (públicas). */
+/* Missão · Química 01 · Atomística, tabela periódica e terras raras
+   Roteiro baseado na apostila de referência, com texto próprio. Questões estilo ENEM (100% texto, tabela ou gráfico por dados). */
 window.MISSOES = window.MISSOES || {};
 window.MISSOES['qui-01'] = {
   id: 'qui-01',
   materia: 'qui',
-  titulo: 'Tabela periódica e terras raras',
-  gancho: 'Por que dois elementos se comportam igual, e como prever isso sem decorar os 118.',
-  minutos: 35,
+  titulo: 'Atomística, tabela periódica e terras raras',
+  gancho: 'Como o átomo se organiza por dentro, por que elementos se comportam igual e como prever isso sem decorar os 118.',
+  minutos: 40,
 
   abertura: {
-    incidencia: 'O ENEM não entrega a tabela periódica desde 2015: a geografia dela precisa estar na cabeça',
-    porque: 'A prova não pede para decorar massa atômica, porque todo número que a conta precisa vem no enunciado. O que ela cobra é a posição: onde fica cada família e para que lado cresce cada propriedade. Os contextos se repetem: gás nobre quebrando a regra do octeto, eletronegatividade decidindo se a ligação é iônica, elemento estratégico (nióbio, terras raras) servindo de cenário e metal pesado em contexto ambiental.',
+    incidencia: 'O ENEM não entrega a tabela periódica desde 2015: modelos atômicos, distribuição eletrônica e geografia da tabela precisam estar na cabeça',
+    porque: 'A prova não pede para decorar massa atômica, porque todo número necessário vem no enunciado. O que ela cobra é a lógica interna do átomo e da tabela: qual modelo explica a cor dos fogos de artifício (Bohr), como montar a configuração de átomos e íons, onde fica cada família e para que lado cresce cada propriedade. Os contextos se repetem: salto quântico e espectro, gás nobre quebrando o octeto, eletronegatividade decidindo o caráter iônico, e elementos estratégicos como nióbio e terras raras.',
     estudar: [
-      'As duas âncoras de canto: flúor e frâncio',
-      'Achar período, bloco e grupo pela configuração eletrônica',
-      'Eletronegatividade e o caráter iônico de uma ligação',
-      'O que são as terras raras e por que é difícil separá-las',
-      'As famílias e a coluna de cada uma'
+      'Evolução dos modelos atômicos: Dalton, Thomson, Rutherford e Bohr (salto quântico)',
+      'Partículas subatômicas (Z, A, nêutrons), íons e relações (isótopos, isóbaros, isótonos e isoeletrônicos)',
+      'Distribuição eletrônica pelo diagrama de Pauling (incluindo cátions de transição) e localização na tabela',
+      'Propriedades periódicas com as duas âncoras de canto: flúor e frâncio',
+      'Aplicação estratégica: o que são terras raras, contração lantanídica e por que é difícil separá-las'
     ],
     formulas: [
+      ['A = Z + N', 'número de massa = prótons + nêutrons'],
       ['período', 'maior nível ocupado (e não o último subnível)'],
-      ['bloco s', 'grupo = elétrons no ns'],
-      ['bloco p', 'grupo = 12 + elétrons no np'],
-      ['bloco d', 'grupo = elétrons no ns + elétrons no (n−1)d'],
+      ['bloco s / p / d', 'grupo: ns; 12 + np; ns + (n−1)d'],
+      ['cátion de transição', 'retira elétrons primeiro da camada mais externa (ns)'],
       ['caráter iônico', 'cresce com a diferença de eletronegatividade']
     ],
-    napratica: 'A questão do nióbio e do tântalo parece mitologia grega e se resolve com uma frase: mesmo grupo, mesma química.'
+    napratica: 'Fogos de artifício cobram Bohr; íon metálico cobra retirar elétrons do maior nível; nióbio e tântalo se resolvem com uma frase: mesmo grupo, mesma química.'
   },
 
   teoria: [
     {
-      titulo: 'Como a tabela está organizada',
-      html: '<p>Os 118 elementos estão em ordem de <b>número atômico</b> (quantidade de prótons), e não de massa. Foi Moseley, em 1913, quem trocou o critério e acabou com as inversões que Mendeleev precisava forçar.</p>' +
-        '<ul><li><b>Período</b> (linha): o número de camadas ocupadas.</li><li><b>Grupo</b> (coluna): elementos com a mesma configuração de valência. É isso que dá química parecida, e é essa a resposta quando a prova pergunta por que dois elementos se comportam igual.</li><li><b>Bloco</b>: o subnível onde entra o último elétron. Bloco s nos grupos 1 e 2, p nos grupos 13 a 18, d nos de transição, f nos lantanídeos e actinídeos.</li></ul>' +
-        '<p class="q-eq">1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s 5f 6d 7p</p>' +
-        '<p class="mute">Ordem de preenchimento (diagrama de Pauling). Cabem 2 elétrons no s, 6 no p, 10 no d e 14 no f.</p>' +
-        '<div class="exemplo"><b>Ferro, Z = 26:</b> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. Maior nível = 4, então 4º período. Último subnível = d, então bloco d. Grupo = 2 (do 4s) + 6 (do 3d) = <b>grupo 8</b>.</div>',
-      guarde: 'Período é o número de camadas, não o número do último subnível. O ferro termina em 3d e é do 4º período.'
+      titulo: 'Modelos atômicos e estrutura do átomo',
+      html: '<p>Cada modelo atômico nasceu para explicar um experimento que o anterior não dava conta:</p>' +
+        '<table class="tab"><tr><th>Modelo</th><th>Ideia central</th><th>Fenômeno que explica</th></tr>' +
+        '<tr><td>Dalton (1808)</td><td>esfera maciça, indivisível e sem carga</td><td>conservação de massa e proporções fixas</td></tr>' +
+        '<tr><td>Thomson (1897)</td><td>esfera positiva com elétrons incrustados</td><td>tubos de raios catódicos e natureza elétrica da matéria</td></tr>' +
+        '<tr><td>Rutherford (1911)</td><td>núcleo minúsculo e positivo; grande espaço vazio</td><td>espalhamento de partículas alfa na folha de ouro</td></tr>' +
+        '<tr><td>Bohr (1913)</td><td>elétrons em níveis de energia quantizados</td><td>espectros atômicos, teste de chama e fogos de artifício</td></tr></table>' +
+        '<p>No modelo de <b>Bohr</b>, o elétron não irradia energia enquanto permanece em sua órbita estacionária. Ao absorver energia (calor ou eletricidade), salta para um nível mais externo (estado excitado); ao <b>retornar</b> ao nível de menor energia, emite um fóton de cor bem definida — é isso que dá cor ao sódio (amarelo), ao estrôncio (vermelho) e ao cobre (verde).</p>' +
+        '<ul><li><b>Número atômico (Z):</b> prótons (identidade do elemento). <b>Número de massa (A):</b> prótons + nêutrons (A = Z + N).</li><li><b>Íons:</b> cátion perdeu elétrons (carga +); ânion ganhou elétrons (carga −). Os prótons nunca mudam em reações químicas.</li><li><b>Semelhanças:</b> <b>isótopos</b> (mesmo Z), <b>isóbaros</b> (mesmo A), <b>isótonos</b> (mesmo N) e <b>isoeletrônicos</b> (mesmo número de elétrons).</li></ul>',
+      guarde: 'No salto quântico de Bohr, a luz é emitida no RETORNO do elétron ao nível de menor energia, nunca na ida.'
     },
     {
-      titulo: 'Propriedades periódicas: decore dois elementos, não seis setas',
-      html: '<p>Todas as propriedades vêm de uma causa só: a força com que o núcleo segura o elétron mais externo. Descendo no grupo, entra uma camada nova e o elétron fica mais longe, então a atração cai. Indo para a direita no período, entram prótons, mas o elétron novo fica na mesma camada, então a atração sobe e o átomo encolhe.</p>' +
+      titulo: 'Distribuição eletrônica e geografia da tabela',
+      html: '<p>Os 118 elementos estão em ordem crescente de <b>número atômico (Z)</b>, critério estabelecido por Moseley em 1913.</p>' +
+        '<ul><li><b>Período</b> (linha): maior nível (camada) ocupado.</li><li><b>Grupo</b> (coluna): elementos com a mesma configuração de valência, razão pela qual têm propriedades químicas semelhantes.</li><li><b>Bloco</b>: subnível do elétron mais energético — s (grupos 1 e 2), p (13 a 18), d (transição externa, 3 a 12) e f (lantanídeos e actinídeos).</li></ul>' +
+        '<p class="q-eq">1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s 5f 6d 7p</p>' +
+        '<p class="mute">Diagrama de Pauling (ordem crescente de energia). Capacidade: s = 2, p = 6, d = 10, f = 14.</p>' +
+        '<div class="exemplo"><b>Ferro (Z = 26) e seu cátion Fe²⁺:</b> átomo neutro = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. Maior nível = 4 (4º período); bloco d; grupo = 2 (do 4s) + 6 (do 3d) = <b>grupo 8</b>. Para formar <b>Fe²⁺</b>, os 2 elétrons saem da camada mais externa (<b>4s</b>), e não do 3d: fica <b>1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶</b>.</div>',
+      guarde: 'Período é o maior nível ocupado, e na formação de cátions os elétrons saem primeiro desse maior nível.'
+    },
+    {
+      titulo: 'Propriedades periódicas e aplicação: terras raras',
+      html: '<p>As propriedades periódicas nascem de uma causa só: a força com que o núcleo segura o elétron de valência. Descendo no grupo, entra camada nova e o raio aumenta (atração cai). Indo para a direita no período, entram prótons na mesma camada e o átomo encolhe (atração sobe).</p>' +
         '<table class="tab"><tr><th>Propriedade</th><th>Cresce para</th><th>Campeão</th></tr>' +
         '<tr><td>Raio atômico</td><td>baixo e esquerda</td><td>frâncio</td></tr>' +
         '<tr><td>Caráter metálico</td><td>baixo e esquerda</td><td>frâncio</td></tr>' +
@@ -48,30 +60,21 @@ window.MISSOES['qui-01'] = {
         '<tr><td>Eletronegatividade</td><td>cima e direita</td><td>flúor (3,98)</td></tr>' +
         '<tr><td>Afinidade eletrônica</td><td>cima e direita</td><td>cloro</td></tr>' +
         '<tr><td>Densidade</td><td>bordas para o centro</td><td>ósmio</td></tr></table>' +
-        '<p><b>As duas âncoras:</b> o <b>flúor</b>, no canto superior direito, é campeão de tudo que significa <i>puxar</i> elétron. O <b>frâncio</b>, no canto inferior esquerdo, é campeão de tudo que significa <i>soltar</i> elétron e ser grande. Gases nobres ficam fora da comparação de eletronegatividade.</p>' +
-        '<p>Na ligação, o que decide é a <b>diferença</b> de eletronegatividade: quanto maior, mais iônica. Metal alcalino com oxigênio ou halogênio é o caso mais iônico.</p>',
-      guarde: 'Diante de qualquer propriedade, pergunte se ela é de puxar ou de soltar elétron. A direção aparece sozinha.'
-    },
-    {
-      titulo: 'Terras raras: nem terras, nem raras',
-      html: '<p>Pela IUPAC são <b>17 elementos</b>: os 15 lantanídeos (do lantânio ao lutécio) mais o escândio e o ítrio, que formam íons 3+ de tamanho parecido e aparecem nos mesmos minérios.</p>' +
-        '<p>O nome erra duas vezes. "Terra" era como se chamava óxido na nomenclatura antiga. E elas não são raras: o cério é mais abundante na crosta que o cobre. O difícil é <b>separar</b> uma da outra, porque todas formam íons 3+ quase do mesmo tamanho.</p>' +
-        '<p>A causa é a <b>contração lantanídica</b>: ao longo da série, o elétron novo entra no subnível 4f, que é interno e protege mal. O núcleo ganha prótons sem compensação e o raio encolhe aos poucos do lantânio ao lutécio. O efeito chega aos vizinhos: zircônio e háfnio, e nióbio e tântalo, ficaram com raios quase iguais e foram confundidos por décadas.</p>' +
-        '<div class="exemplo"><b>Contexto que cai.</b> Segundo o Serviço Geológico dos EUA (fevereiro de 2026), o Brasil tem cerca de 11 milhões de toneladas de reservas de terras raras, o 2º maior volume do mundo, atrás da China, e produz perto de 0,5% do total global. Muita reportagem ainda repete o número antigo, 21 milhões.</div>' +
-        '<p>Não confunda <b>mineral crítico</b> com terra rara: lítio, nióbio, grafite e cobalto são críticos, mas nenhum é terra rara. Os actinídeos também não entram na lista.</p>',
-      guarde: 'Terra rara é fácil de achar. O caro é separar uma da outra.'
+        '<p><b>As duas âncoras:</b> o <b>flúor</b> (topo direito) simboliza <i>puxar</i> elétron; o <b>frâncio</b> (base esquerda) simboliza <i>soltar</i> elétron e ter raio grande. Na ligação química, quanto maior a <b>diferença de eletronegatividade</b>, maior o caráter iônico. Um salto brusco entre energias de ionização sucessivas (E₁, E₂, E₃...) revela quantos elétrons havia na camada de valência.</p>' +
+        '<div class="exemplo"><b>Aplicação · Terras raras:</b> pela IUPAC são <b>17 elementos</b> — os 15 lantanídeos (La a Lu, bloco f) mais escândio e ítrio. Não são raras (o cério é mais abundante que o cobre), mas são caras de <b>separar</b> porque formam íons 3+ de raios quase idênticos devido à <b>contração lantanídica</b> (os elétrons 4f blindam mal a carga nuclear). Esse efeito também iguala os raios de pares vizinhos do bloco d, como nióbio e tântalo. Segundo o USGS (2026), o Brasil detém a 2ª maior reserva mundial (~11 milhões de toneladas), atrás da China. Lítio, nióbio e cobalto são minerais críticos, não terras raras.</div>',
+      guarde: 'Flúor puxa, frâncio solta; salto na energia de ionização entrega o grupo; nas terras raras, a contração lantanídica torna a separação difícil.'
     }
   ],
 
   dica: {
     itens: [
-      ['As duas âncoras de canto', 'Flúor puxa, frâncio solta. Densidade e ponto de fusão não seguem os cantos: apontam para o miolo da tabela.'],
-      ['O raio manda em tudo', 'Elétron longe do núcleo sai fácil e é mal segurado. Raio grande significa energia de ionização baixa e eletronegatividade baixa.'],
-      ['Posição em dez segundos', 'Distribua pelo diagrama de Pauling: o maior nível dá o período, o último subnível dá o bloco, e os elétrons de valência dão o grupo.'],
-      ['Desconfie do mais famoso', 'Maior energia de ionização é do hélio, maior afinidade é do cloro, mais denso é o ósmio. Quando a alternativa traz o nome mais conhecido, confira.']
+      ['Cor na chama = Bohr', 'Se o enunciado citar fogos de artifício, lâmpada de sódio, néon ou espectro de emissão, pense em elétrons saltando entre níveis quantizados e emitindo luz no retorno.'],
+      ['Cátion de transição', 'Ao ionizar Fe, Cu, Zn ou Ti, tire os elétrons primeiro do subnível ns (camada externa), nunca do (n−1)d.'],
+      ['As duas âncoras de canto', 'Flúor puxa, frâncio solta. Raio grande significa energia de ionização baixa e eletronegatividade baixa.'],
+      ['Salto na energia de ionização', 'Se E₃ é cinco vezes maior que E₂, remover o 3º elétron invadiu a camada interna: o átomo tinha 2 elétrons de valência (grupo 2).']
     ],
     mnemonico: 'Bela Magra Casou com Estrangeiro Barrigudo e Rabugento.',
-    mnemonicoNota: 'Berílio, magnésio, cálcio, estrôncio, bário e rádio: a coluna 2 na ordem.'
+    mnemonicoNota: 'Berílio, magnésio, cálcio, estrôncio, bário e rádio: a coluna 2 (alcalinoterrosos) na ordem.'
   },
 
   resolvidos: [
@@ -108,16 +111,16 @@ window.MISSOES['qui-01'] = {
   ],
 
   pegadinhas: [
-    ['Usar a seta do raio para comparar íons', 'Sódio é maior que cloro como átomo. Mas o cátion Na⁺ é muito menor que o ânion Cl⁻: o sódio perdeu uma camada inteira e o cloreto ganhou elétron e inchou.'],
-    ['Tratar energia de ionização, eletronegatividade e afinidade como sinônimos', 'Crescem na mesma direção, mas energia de ionização e afinidade são medidas no átomo isolado (kJ/mol). Eletronegatividade é comparativa e só existe dentro de uma ligação.'],
-    ['Apostar no elemento mais famoso como campeão', 'A maior energia de ionização é do hélio, não do flúor; a maior afinidade é do cloro; o mais denso é o ósmio, não o ouro.'],
-    ['Achar que terras raras são só os lantanídeos', 'São 17: os 15 lantanídeos mais escândio e ítrio. Actinídeos não entram, e lítio ou nióbio são minerais críticos, não terras raras.']
+    ['Usar a seta do raio para comparar íons', 'Sódio é maior que cloro como átomo. Mas o cátion Na⁺ é muito menor que o ânion Cl⁻: o sódio perdeu uma camada inteira e o cloreto ganhou elétron e inchou. Entre espécies isoeletrônicas, vence o menor raio quem tem mais prótons.'],
+    ['Tirar elétron do subnível d ao formar cátion de transição', 'O último subnível preenchido (3d) é mais energético, mas o mais externo é o 4s. Ao formar Fe²⁺ ou Zn²⁺, os elétrons saem primeiro do 4s.'],
+    ['Achar que a luz em Bohr sai quando o elétron absorve energia', 'Na absorção, o elétron sobe para um nível mais externo sem emitir luz. A emissão do fóton colorido acontece apenas no retorno ao nível de menor energia.'],
+    ['Confundir mineral crítico com terra rara', 'Terras raras são 17: os 15 lantanídeos mais escândio e ítrio. Actinídeos não entram, e lítio, cobalto ou nióbio são minerais críticos, não terras raras.']
   ],
   checagem: [
-    'A pergunta é sobre semelhança química? Então é mesmo grupo.',
+    'O fenômeno envolve cor na chama ou espectro? Então é retorno de elétrons no modelo de Bohr.',
+    'Na distribuição de cátions, retirei elétrons da camada de maior número quântico principal?',
     'A propriedade é de puxar elétron (flúor) ou de soltar (frâncio)?',
-    'Estou comparando átomos ou íons?',
-    'A alternativa usou o elemento mais famoso como campeão?'
+    'Estou comparando átomos neutros ou espécies iônicas?'
   ],
 
   praticar: [
@@ -134,6 +137,53 @@ window.MISSOES['qui-01'] = {
       alternativas: { A: 'Densidade.', B: 'Condutância.', C: 'Eletronegatividade.', D: 'Estabilidade nuclear.', E: 'Temperatura de ebulição.' },
       correta: 'C',
       comentario: 'Para arrancar elétrons de um gás nobre é preciso o elemento que mais puxa elétron: o flúor, campeão de eletronegatividade. O próprio texto o chama de "ávido".'
+    },
+    {
+      ano: 'ENEM · Base TRI',
+      enunciado: '<p>Em espetáculos pirotécnicos, sais de diferentes metais são misturados à pólvora para produzir luzes de cores características: sais de estrôncio geram luz vermelha, sais de bário produzem luz verde e sais de sódio emitem luz amarela intensa. Esse mesmo princípio é usado no teste de chama em laboratórios de análise química.</p><p>O modelo atômico que explica corretamente a emissão dessas cores específicas e o mecanismo microscópico envolvido são, respectivamente,</p>',
+      alternativas: {
+        A: 'modelo de Bohr; retorno de elétrons excitados para níveis de menor energia com liberação de fótons de energia quantizada.',
+        B: 'modelo de Dalton; reorganização de esferas maciças indivisíveis de massas distintas sob aquecimento.',
+        C: 'modelo de Thomson; vibração de elétrons incrustados em uma esfera contínua de carga positiva.',
+        D: 'modelo de Rutherford; colisão direta de partículas alfa com os elétrons da camada de valência.',
+        E: 'modelo de Bohr; absorção de energia térmica acompanhada de emissão de prótons do núcleo atômico.'
+      },
+      correta: 'A',
+      comentario: 'No modelo de Bohr, os níveis de energia são quantizados. Ao aquecer o sal, os elétrons absorvem energia e passam a níveis mais externos (estado excitado); ao retornarem a níveis mais internos, emitem fótons cuja energia (e cor) corresponde exatamente à diferença entre os níveis de cada elemento. Prótons não saem do núcleo no teste de chama (E).'
+    },
+    {
+      ano: 'ENEM · Núcleo',
+      enunciado: '<p>O ferro (Z = 26) é um elemento de transição essencial para o transporte de oxigênio no organismo humano, atuando no grupo heme da hemoglobina principalmente na forma do cátion divalente Fe²⁺. Em solos e minerais, esse elemento também pode aparecer como ferro metálico ou como cátion Fe³⁺.</p><p>Considerando o diagrama de Pauling, a distribuição eletrônica correta do cátion Fe²⁺ e a localização do elemento ferro na tabela periódica são, respectivamente,</p>',
+      alternativas: {
+        A: '1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴; 3º período e grupo 8.',
+        B: '1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴; 4º período e grupo 8.',
+        C: '1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶; 3º período e grupo 6.',
+        D: '1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶; 4º período e grupo 8.',
+        E: '1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵; 4º período e grupo 6.'
+      },
+      correta: 'D',
+      comentario: 'O átomo neutro de ferro (Z = 26) tem distribuição 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶: maior nível = 4 (4º período) e bloco d com 2 + 6 = 8 (grupo 8). Ao formar Fe²⁺, os 2 elétrons são retirados da camada mais externa (4s²), resultando em 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ (24 elétrons). O distrator B comete o erro clássico de retirar elétrons do subnível 3d.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>As energias de ionização sucessivas (E₁, E₂, E₃ e E₄) correspondem à energia mínima necessária para remover, um a um, elétrons de um átomo isolado no estado gasoso. O gráfico apresenta os valores experimentais das quatro primeiras energias de ionização de um elemento representativo X pertencente ao 3º período da tabela periódica.</p><p>Com base no salto energético evidenciado no gráfico, o elemento X pertence ao grupo</p>',
+      grafico: {
+        tipo: 'bar',
+        titulo: 'Energias de ionização sucessivas do elemento X (kJ/mol)',
+        xLabel: 'Ordem de remoção do elétron',
+        yLabel: 'Energia de ionização (kJ/mol)',
+        x: ['E₁', 'E₂', 'E₃', 'E₄'],
+        y: [738, 1451, 7733, 10543]
+      },
+      alternativas: {
+        A: '1 e forma com o cloro (grupo 17) o composto iônico XCl.',
+        B: '2 e forma com o cloro (grupo 17) o composto iônico XCl₂.',
+        C: '13 e forma com o cloro (grupo 17) o composto iônico XCl₃.',
+        D: '14 e forma com o cloro (grupo 17) o composto molecular XCl₄.',
+        E: '16 e forma com o sódio (grupo 1) o composto iônico Na₂X.'
+      },
+      correta: 'B',
+      comentario: 'Há um salto brusco (mais de 5 vezes) entre E₂ (1 451 kJ/mol) e E₃ (7 733 kJ/mol). Isso indica que os dois primeiros elétrons pertenciam à camada de valência, enquanto o terceiro já precisou ser arrancado de uma camada interna mais próxima do núcleo (configuração de gás nobre). Logo, X possui 2 elétrons de valência (grupo 2 — no 3º período, trata-se do magnésio), formando o cátion X²⁺ e, com o íon Cl⁻ (grupo 17), o sal XCl₂. O distrator C engana quem associa o salto em E₃ a 3 elétrons de valência.'
     }
   ]
 };

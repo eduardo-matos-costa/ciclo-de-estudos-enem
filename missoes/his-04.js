@@ -143,6 +143,13 @@ window.MISSOES['his-04'] = {
       alternativas: { A: 'superação da soberania estatal.', B: 'defesa dos grupos vulneráveis.', C: 'redução da truculência belicista.', D: 'impunidade dos atos criminosos.', E: 'inibição dos choques civilizacionais.' },
       correta: 'B',
       comentario: 'A novidade foi colocar a pessoa, e os grupos vulneráveis, como sujeitos de direito internacional. A alternativa A superestima o documento: declaração não suspende a soberania de nenhum Estado.'
+    },
+    {
+      ano: 'ENEM · 780+',
+      enunciado: '<p>A partir da década de 1960, a Doutrina de Segurança Nacional, difundida em escolas militares das Américas, deslocou a noção clássica de defesa das fronteiras externas para a vigilância permanente contra o chamado "inimigo interno". Sob essa ótica, sindicatos, movimentos estudantis, partidos de oposição e organizações camponesas passaram a ser classificados como focos de subversão vinculados à disputa global entre os blocos liderados por Estados Unidos e União Soviética.</p><p>No contexto da Guerra Fria, a doutrina político-militar descrita foi mobilizada por regimes autoritários latino-americanos para</p>',
+      alternativas: { A: 'promover o não alinhamento diplomático frente às superpotências.', B: 'desmilitarizar a administração pública em favor de governos civis.', C: 'substituir o controle ideológico pela mediação de organismos da ONU.', D: 'legitimar a perseguição a opositores internos sob o argumento anticomunista.', E: 'defender a autodeterminação dos movimentos guerrilheiros da periferia.' },
+      correta: 'D',
+      comentario: 'Ao redefinir dissidentes políticos e movimentos sociais como "inimigo interno" ligado ao comunismo, a Doutrina de Segurança Nacional justificou a repressão, a censura e a suspensão de garantias democráticas nas ditaduras latino-americanas. As alternativas A e B invertem o alinhamento aos EUA e a militarização do Estado.'
     }
   ]
 };
